@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:06:34.163Z",
+  "updatedAt": "2026-12-25T02:04:12.502Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -12,7 +12,7 @@
       "event": "Venezuela leader end of 2026?",
       "yes": 99.3,
       "no": 0.7,
-      "volumeUsd": 6968381,
+      "volumeUsd": 6968652,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-leader-end-of-2026"
     },
@@ -140,8 +140,8 @@
       "id": "1098289",
       "question": "Will Nicolás Maduro be sentenced to less than 20 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 10.5,
-      "no": 89.5,
+      "yes": 10.8,
+      "no": 89.2,
       "volumeUsd": 130422,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -170,8 +170,8 @@
       "id": "1098291",
       "question": "Will Nicolás Maduro be sentenced to between 40 and 60 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 5.1,
-      "no": 94.9,
+      "yes": 5,
+      "no": 95,
       "volumeUsd": 32682,
       "endDate": "2027-12-31T00:00:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -210,8 +210,8 @@
       "id": "4155346",
       "question": "Venezuelan oil added to Strategic Petroleum Reserve by December 31?",
       "event": "Venezuelan oil added to Strategic Petroleum Reserve by...?",
-      "yes": 1.3,
-      "no": 98.7,
+      "yes": 1.4,
+      "no": 98.6,
       "volumeUsd": 9352,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuelan-oil-added-to-strategic-petroleum-reserve-byptptpt"
@@ -230,8 +230,8 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 33.5,
-      "no": 66.5,
+      "yes": 34,
+      "no": 66,
       "volumeUsd": 3558,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
@@ -287,22 +287,22 @@
       "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     },
     {
-      "id": "7988641",
-      "question": "Will Trump say \"Venezuela\" during his Christmas Eve calls to service members?",
-      "event": "What will Trump say during his Christmas Eve calls to service members?",
-      "yes": 99.5,
-      "no": 0.5,
-      "volumeUsd": 499,
-      "endDate": "2026-12-25T04:59:00Z",
-      "url": "https://polymarket.com/event/what-will-trump-say-during-his-christmas-eve-calls-to-service-members"
-    },
-    {
       "id": "6280845",
       "question": "Will Henrique Capriles win the next Venezuelan presidential election?",
       "event": "Next Venezuelan Presidential Election Winner",
       "yes": 5.4,
       "no": 94.6,
       "volumeUsd": 420,
+      "endDate": "2030-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
+    },
+    {
+      "id": "6280846",
+      "question": "Will Manuel Rosales win the next Venezuelan presidential election?",
+      "event": "Next Venezuelan Presidential Election Winner",
+      "yes": 3,
+      "no": 97,
+      "volumeUsd": 281,
       "endDate": "2030-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     }
