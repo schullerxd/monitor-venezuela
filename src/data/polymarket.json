@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:05:10.421Z",
+  "updatedAt": "2026-12-25T01:06:34.163Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -110,8 +110,8 @@
       "id": "2155243",
       "question": "Will Delcy Rodríguez be the de facto leader of Venezuela at the end of 2026?",
       "event": "Venezuela de facto leader end of 2026?",
-      "yes": 99.3,
-      "no": 0.7,
+      "yes": 99.4,
+      "no": 0.6,
       "volumeUsd": 139943,
       "endDate": "2026-12-31T00:00:00Z",
       "url": "https://polymarket.com/event/venezuela-de-facto-leader-end-of-2026"
