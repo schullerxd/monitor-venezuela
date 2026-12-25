@@ -20,6 +20,12 @@ Si Polymarket falla, se conserva el JSON anterior y el despliegue continúa. La 
 
 Al editar un JSON, cada elemento debe llevar `sources` (nombre, URL y tipo) y `updatedAt`. Si faltan, la compilación falla.
 
+### Fotos
+
+Un evento de las líneas de tiempo puede llevar una foto en el campo opcional `image`; el archivo va en `public/fotos/`. Usa solo imágenes de licencia libre, con autor, licencia y enlace al original, y marca `archive: true` si no es una foto del hecho. Si falta un dato del crédito, la compilación falla.
+
+Las fotos actuales proceden de Wikimedia Commons y se redujeron a 960 px. Cada una conserva su licencia original.
+
 GitHub puede retrasar los trabajos programados en horas de mucha carga.
 
 ## Desarrollo

@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { formatDate } from '@/lib/format';
 import type { TimelineEvent } from '@/lib/types';
+import { PhotoFigure } from './PhotoFigure';
 import { Filters, Sources } from './ui';
 
 const ALL = 'Todos';
@@ -35,6 +36,7 @@ export function Timeline({ events, label }: { events: TimelineEvent[]; label: st
               </summary>
               <div className="mt-2 max-w-3xl sm:pl-32">
                 <p className="text-sm leading-relaxed">{e.summary}</p>
+                {e.image && <PhotoFigure photo={e.image} />}
                 <Sources sources={e.sources} updated={formatDate(e.updatedAt)} />
               </div>
             </details>

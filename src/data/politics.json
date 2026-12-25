@@ -191,7 +191,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "maduro-2025.webp",
+        "width": 960,
+        "height": 953,
+        "alt": "Nicolás Maduro durante un acto oficial",
+        "caption": "Nicolás Maduro en noviembre de 2025, dos meses antes de su captura.",
+        "archive": true,
+        "author": "Presidencia de Venezuela",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Nicolas_Maduro_(04-11-2025).jpg"
+      }
     },
     {
       "id": "juramentacion",
@@ -211,7 +222,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "juramentacion.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "Delcy Rodríguez toma juramento en la Asamblea Nacional",
+        "caption": "Juramentación en la Asamblea Nacional, el 5 de enero de 2026.",
+        "archive": false,
+        "author": "Gobierno de Venezuela",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Delcy_Rodr%C3%ADguez_is_sworn_in_as_acting_president_of_Venezuela.png"
+      }
     },
     {
       "id": "hidrocarburos",
@@ -231,7 +253,18 @@
           "type": "análisis"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "refineria.webp",
+        "width": 960,
+        "height": 720,
+        "alt": "Tanque de la refinería de Puerto La Cruz visto desde la carretera",
+        "caption": "Refinería de Puerto La Cruz, en julio de 2023.",
+        "archive": true,
+        "author": "Guaiquerí",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Refiner%C3%ADa_de_Puerto_La_Cruz.jpg"
+      }
     },
     {
       "id": "amnistia",
@@ -251,7 +284,18 @@
           "type": "oficial"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "palacio-legislativo.webp",
+        "width": 720,
+        "height": 960,
+        "alt": "Fachada del Palacio Federal Legislativo",
+        "caption": "Palacio Federal Legislativo, sede de la Asamblea Nacional, en 2022.",
+        "archive": true,
+        "author": "SantanaZ",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Palacio_Federal_Legislativo,_2022.jpg"
+      }
     },
     {
       "id": "terremoto",
@@ -266,7 +310,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "rescate-la-guaira.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "Personas buscan supervivientes entre los escombros de un edificio",
+        "caption": "Búsqueda y rescate en La Guaira, el 28 de junio de 2026.",
+        "archive": false,
+        "author": "Cpl. Daniel Garcia, Marines de EE. UU.",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:LCF-24-_MRF_Search_%26_Resue_in_La_Guaira,_Venezuela_(9784428).jpg"
+      }
     },
     {
       "id": "dialogo",
@@ -281,22 +336,49 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "dialogo-junio.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "Jorge Rodríguez y Dinorah Figuera durante su encuentro",
+        "caption": "Jorge Rodríguez y Dinorah Figuera en el primer acercamiento, el 18 de junio de 2026 en Caracas, antes del diálogo formal.",
+        "archive": true,
+        "author": "Prensa de la Asamblea Nacional",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Jorge_Rodr%C3%ADguez_y_Dinorah_Figuera_en_2026.jpg"
+      }
     },
     {
       "id": "machado-regreso",
-      "date": "2026-10-26",
+      "date": "2026-10-25",
       "category": "Oposición",
       "title": "María Corina Machado regresa a Venezuela",
-      "summary": "Vuelve después de casi diez meses fuera. La fecha indicada es la de la publicación de la noticia.",
+      "summary": "Entra al país después de casi diez meses fuera y viaja hacia Caracas. Algunas fuentes sitúan su regreso en noviembre.",
       "sources": [
         {
           "name": "Bloomberg Línea",
           "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/maria-corina-machado-regresa-a-venezuela-entre-las-diferencias-de-washington-y-la-presion-por-elecciones/",
           "type": "prensa"
+        },
+        {
+          "name": "Wikipedia, artículo «Magalli Meda»",
+          "url": "https://en.wikipedia.org/wiki/Magalli_Meda",
+          "type": "análisis"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "machado-carabobo.webp",
+        "width": 755,
+        "height": 960,
+        "alt": "María Corina Machado rodeada de personas en una carretera",
+        "caption": "Machado en el peaje de Guacara, Carabobo, camino a Caracas el 25 de octubre de 2026.",
+        "archive": false,
+        "author": "SantanaZ",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Maria_Corina_Machado_en_Carabobo,_2026.jpg"
+      }
     },
     {
       "id": "ronda5",
@@ -331,7 +413,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "tsj.webp",
+        "width": 960,
+        "height": 720,
+        "alt": "Edificio del Tribunal Supremo de Justicia en Caracas",
+        "caption": "Sede del Tribunal Supremo de Justicia, en 2010.",
+        "archive": true,
+        "author": "Guillermo Ramos Flamerich",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:TSJ_-_Caracas,_2010.JPG"
+      }
     }
   ]
 }

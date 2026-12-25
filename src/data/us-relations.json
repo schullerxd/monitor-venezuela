@@ -331,7 +331,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "embajada.webp",
+        "width": 960,
+        "height": 636,
+        "alt": "Militares estadounidenses en la embajada en Caracas",
+        "caption": "El general Dan Caine con la guardia de la embajada de EE. UU. en Caracas, el 3 de junio de 2026.",
+        "archive": true,
+        "author": "James Mullen, Departamento de Guerra de EE. UU.",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:Chairman_of_the_Joint_Chiefs_of_Staff_Gen_Dan_Caine%E2%80%99s_Visit_to_Caracas_(9724360).jpg"
+      }
     },
     {
       "id": "delcy",
@@ -351,7 +362,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "delcy-cop31.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "Delcy Rodríguez en la cumbre COP31",
+        "caption": "Delcy Rodríguez en la COP31 de Antalya, en noviembre de 2026.",
+        "archive": true,
+        "author": "Xuthoria",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:COP31_-_Delcy_Rodr%C3%ADguez_02.jpg"
+      }
     },
     {
       "id": "barrett",
@@ -366,7 +388,18 @@
           "type": "análisis"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "barrett.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "Dos hombres de espaldas junto a un helicóptero en la cubierta de un buque",
+        "caption": "John Barrett visita el USS Fort Lauderdale en La Guaira, el 29 de junio de 2026.",
+        "archive": true,
+        "author": "Armada de EE. UU.",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:John_M_Barrett,_charg%C3%A9_d%E2%80%99affaires_for_the_U_S_Embassy_in_Venezuela,_tours_the_San_Antonio-class_amphibious_transport_dock_ship_USS_Fort_Lauderdale_(LPD_28)_in_La_Guaira,_Venezuela,_June_29,_2026_(9788490).jpg"
+      }
     },
     {
       "id": "gl58",
@@ -396,7 +429,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "jorge-rodriguez.webp",
+        "width": 768,
+        "height": 960,
+        "alt": "Retrato de Jorge Rodríguez",
+        "caption": "Jorge Rodríguez en septiembre de 2023.",
+        "archive": true,
+        "author": "duma.gov.ru",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2023_Jorge_Rodr%C3%ADguez_G%C3%B3mez.jpg"
+      }
     },
     {
       "id": "gl60",
@@ -416,7 +460,18 @@
           "type": "oficial"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "ayuda-la-guaira.webp",
+        "width": 960,
+        "height": 686,
+        "alt": "John Barrett conversa con personal de ayuda humanitaria",
+        "caption": "John Barrett con personal de ayuda en La Guaira, el 14 de julio de 2026.",
+        "archive": true,
+        "author": "Gunnery Sgt. Kevin Rivas, Marines de EE. UU.",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:LCACs_Deliver_Aid_to_Venezuela_(9810827).jpg"
+      }
     },
     {
       "id": "gl5bb",
@@ -431,7 +486,18 @@
           "type": "oficial"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "tesoro.webp",
+        "width": 960,
+        "height": 720,
+        "alt": "Edificio del Departamento del Tesoro en Washington",
+        "caption": "Departamento del Tesoro de EE. UU., del que depende la OFAC, en 2023.",
+        "archive": true,
+        "author": "Wisneyykarin",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg"
+      }
     },
     {
       "id": "daniella",
@@ -466,7 +532,18 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-25",
+      "image": {
+        "file": "barrett-tripulacion.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "John Barrett habla por el sistema de megafonía de un buque",
+        "caption": "John Barrett a bordo del USS Fort Lauderdale, el 6 de julio de 2026.",
+        "archive": true,
+        "author": "Cody Scott, Armada de EE. UU.",
+        "license": "dominio público",
+        "url": "https://commons.wikimedia.org/wiki/File:U_S_Charg%C3%A9_d%E2%80%99Affaires_John_Barrett_addresses_the_crew_of_the_San_Antonio-class_amphibious_transport_dock_ship_USS_Fort_Lauderdale_(9797323).jpg"
+      }
     }
   ]
 }

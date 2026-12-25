@@ -11,6 +11,24 @@ export interface Traceable {
   updatedAt: string;
 }
 
+/** Foto de licencia libre guardada en public/fotos/. El crédito es obligatorio. */
+export interface Photo {
+  /** Nombre del archivo en public/fotos/. */
+  file: string;
+  width: number;
+  height: number;
+  /** Descripción para quien no ve la imagen. */
+  alt: string;
+  /** Qué muestra y de cuándo es. */
+  caption: string;
+  /** true si no es del hecho que ilustra. */
+  archive: boolean;
+  author: string;
+  license: string;
+  /** Página original, con los datos de licencia. */
+  url: string;
+}
+
 export interface TimelineEvent extends Traceable {
   id: string;
   /** AAAA-MM-DD, o AAAA-MM si no se conoce el día. */
@@ -18,6 +36,7 @@ export interface TimelineEvent extends Traceable {
   category: string;
   title: string;
   summary: string;
+  image?: Photo;
 }
 
 export interface PoliticsData {
