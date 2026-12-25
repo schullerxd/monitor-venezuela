@@ -1,0 +1,71 @@
+export interface Source {
+  name: string;
+  url: string;
+  /** oficial | prensa | análisis | mercado | parte interesada */
+  type: string;
+}
+
+/** Todo dato publicado lleva fuentes y fecha: si faltan en el JSON, la compilación falla. */
+export interface Traceable {
+  sources: Source[];
+  updatedAt: string;
+}
+
+export interface TimelineEvent extends Traceable {
+  id: string;
+  /** AAAA-MM-DD, o AAAA-MM si no se conoce el día. */
+  date: string;
+  category: string;
+  title: string;
+  summary: string;
+}
+
+export interface PoliticsData {
+  updatedAt: string;
+  summary: string;
+  actors: (Traceable & { id: string; name: string; holder: string; status: string; summary: string })[];
+  diplomacy: (Traceable & { id: string; counterpart: string; status: string; summary: string })[];
+  timeline: TimelineEvent[];
+}
+
+export interface DebtChartData extends Traceable {
+  id: string;
+  label: string;
+  note: string;
+  /** Miles de millones de USD. */
+  items: { name: string; value: number }[];
+}
+
+export interface DebtData {
+  updatedAt: string;
+  summary: string;
+  indicators: (Traceable & { id: string; label: string; value: string; note: string })[];
+  charts: DebtChartData[];
+  bonds: (Traceable & { id: string; name: string; amount: string; status: string; summary: string })[];
+  legal: (Traceable & { id: string; name: string; court: string; status: string; summary: string })[];
+}
+
+export interface Market {
+  id: string;
+  question: string;
+  event: string;
+  yes: number;
+  no: number;
+  volumeUsd: number;
+  endDate: string | null;
+  url: string;
+}
+
+export interface PolymarketData {
+  updatedAt: string | null;
+  source: Source;
+  markets: Market[];
+}
+
+export interface UsRelationsData {
+  updatedAt: string;
+  summary: string;
+  sanctions: (Traceable & { id: string; name: string; status: string; summary: string })[];
+  licenses: (Traceable & { number: string; issuedAt: string; title: string; summary: string; sector: string })[];
+  timeline: TimelineEvent[];
+}

@@ -1,0 +1,472 @@
+{
+  "updatedAt": "2026-12-25",
+  "summary": "Washington y Caracas restablecieron relaciones en marzo. El programa de sanciones sigue vigente, con licencias generales que autorizan actividades concretas.",
+  "sanctions": [
+    {
+      "id": "programa",
+      "name": "Programa de sanciones",
+      "status": "Vigente",
+      "summary": "La OFAC mantiene el programa y sus órdenes ejecutivas. Lo que no esté cubierto por una licencia puede seguir prohibido.",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        },
+        {
+          "name": "Orinocorp",
+          "url": "https://orinocorp.com/en/venezuela-sanctions/",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pdvsa",
+      "name": "PDVSA y Gobierno de Venezuela",
+      "status": "Vigente con licencias",
+      "summary": "Siguen sujetos a restricciones; varias licencias autorizan operaciones determinadas.",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        },
+        {
+          "name": "Orinocorp",
+          "url": "https://orinocorp.com/en/venezuela-sanctions/",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "personas",
+      "name": "Personas sancionadas",
+      "status": "Exclusiones parciales",
+      "summary": "En 2026 salieron de la lista Delcy Rodríguez, Jorge Rodríguez y Daniella Cabello. Diosdado Cabello y Nicolás Maduro continúan en ella.",
+      "sources": [
+        {
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/us-removes-daniella-cabello-sanctions-list-while-her-father-diosdado-stays-blacklisted-603013",
+          "type": "prensa"
+        },
+        {
+          "name": "Sociedad Media",
+          "url": "https://www.sociedadmedia.com/us-removes-daniella-cabello-sanctions-list-venezuela/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "licenses": [
+    {
+      "number": "5BB",
+      "issuedAt": "2026-12-10",
+      "title": "Bono PDVSA 2020 (8,5 %)",
+      "summary": "Autoriza ciertas operaciones con el bono, pero solo a partir del 22 de enero de 2027.",
+      "sector": "Deuda",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "60A",
+      "issuedAt": "2026-10-16",
+      "title": "Ayuda por el terremoto",
+      "summary": "Transacciones relacionadas con las labores de socorro.",
+      "sector": "Humanitaria",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "46E",
+      "issuedAt": "2026-09-28",
+      "title": "Petróleo y petroquímicos",
+      "summary": "Ciertas actividades con petróleo o petroquímicos de origen venezolano.",
+      "sector": "Energía",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "48D",
+      "issuedAt": "2026-09-28",
+      "title": "Bienes y servicios",
+      "summary": "Suministro de determinados bienes y servicios a Venezuela.",
+      "sector": "Energía",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "49B",
+      "issuedAt": "2026-09-28",
+      "title": "Contratos contingentes de inversión",
+      "summary": "Negociar y firmar contratos contingentes para ciertas inversiones.",
+      "sector": "Inversión",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "52C",
+      "issuedAt": "2026-09-14",
+      "title": "Operaciones con PDVSA",
+      "summary": "Ciertas transacciones en las que participa PDVSA.",
+      "sector": "Energía",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "51D",
+      "issuedAt": "2026-09-02",
+      "title": "Carbón y minerales, incluido el oro",
+      "summary": "Ciertas actividades con minerales de origen venezolano.",
+      "sector": "Minería",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "55A",
+      "issuedAt": "2026-09-02",
+      "title": "Inversión minera",
+      "summary": "Negociar contratos contingentes en carbón y minerales.",
+      "sector": "Minería",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "47B",
+      "issuedAt": "2026-08-27",
+      "title": "Diluyentes",
+      "summary": "Venta a Venezuela de diluyentes de origen estadounidense.",
+      "sector": "Energía",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "50C",
+      "issuedAt": "2026-08-27",
+      "title": "Operaciones de petróleo y gas",
+      "summary": "Operaciones de entidades concretas: BP, Chevron, Eni, Maurel & Prom, Repsol y Shell.",
+      "sector": "Energía",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "58",
+      "issuedAt": "2026-05-05",
+      "title": "Asesoría para la deuda",
+      "summary": "Ciertos servicios al Gobierno ante una posible reestructuración de la deuda.",
+      "sector": "Deuda",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "57",
+      "issuedAt": "2026-04-14",
+      "title": "Servicios financieros",
+      "summary": "Operaciones con ciertos bancos venezolanos y personas del Gobierno.",
+      "sector": "Finanzas",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "number": "56",
+      "issuedAt": "2026-04-14",
+      "title": "Negociaciones comerciales",
+      "summary": "Negociar contratos contingentes con el Gobierno de Venezuela.",
+      "sector": "Inversión",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "op",
+      "date": "2026-01-03",
+      "category": "Seguridad",
+      "title": "Operación militar en Caracas",
+      "summary": "Estados Unidos captura a Nicolás Maduro y lo traslada bajo custodia.",
+      "sources": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/la-justicia-venezolana-declaro-la-asuncion-de-delcy-rodriguez-como-presidenta-interina-nid04012026",
+          "type": "prensa"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/03/30/us-embassy-in-venezuela-formally-resumes-operations-after-seven-year-closure",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "ene29",
+      "date": "2026-01-29",
+      "category": "Sanciones",
+      "title": "Nueva licencia el día de la reforma petrolera",
+      "summary": "La OFAC emite una licencia general relacionada con Venezuela mientras Caracas aprueba la apertura del sector.",
+      "sources": [
+        {
+          "name": "OFAC, 29 ene. 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20260129",
+          "type": "oficial"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://expansion.mx/mundo/2026/01/29/venezuela-abre-su-industria-petrolera-a-la-inversion-privada-eu-suaviza-las-sanciones",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "relaciones",
+      "date": "2026-03-05",
+      "category": "Diplomacia",
+      "title": "Acuerdo para restablecer relaciones",
+      "summary": "El Departamento de Estado anuncia que ambos países restablecerán relaciones diplomáticas y consulares, interrumpidas en 2019.",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/u-s-and-venezuela-agree-to-reestablish-diplomatic-ties-in-major-shift-after-maduros-ouster",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "embajada",
+      "date": "2026-03-30",
+      "category": "Diplomacia",
+      "title": "La embajada en Caracas reanuda operaciones",
+      "summary": "Estaba cerrada desde marzo de 2019. El comunicado señala que el edificio sigue en restauración antes de retomar los servicios consulares.",
+      "sources": [
+        {
+          "name": "Departamento de Estado",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/03/resumption-of-operations-at-u-s-embassy-caracas",
+          "type": "oficial"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/03/30/us-embassy-in-venezuela-formally-resumes-operations-after-seven-year-closure",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "delcy",
+      "date": "2026-04-01",
+      "category": "Sanciones",
+      "title": "Delcy Rodríguez sale de la lista de sancionados",
+      "summary": "El Tesoro retira las sanciones impuestas en 2018.",
+      "sources": [
+        {
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/us-lifts-sanctions-venezuelas-delcy-rodriguez-what-it-means-washington-caracas-oil-596285",
+          "type": "prensa"
+        },
+        {
+          "name": "Sociedad Media",
+          "url": "https://www.sociedadmedia.com/us-removes-daniella-cabello-sanctions-list-venezuela/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "barrett",
+      "date": "2026-04-23",
+      "category": "Diplomacia",
+      "title": "John Barrett, encargado de negocios",
+      "summary": "Sustituye a Laura Dogu, en el cargo desde enero.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_ambassadors_of_the_United_States_to_Venezuela",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "gl58",
+      "date": "2026-05-05",
+      "category": "Deuda",
+      "title": "Licencia 58 para asesorar la reestructuración",
+      "summary": "Autoriza ciertos servicios al Gobierno venezolano ante una posible reestructuración de la deuda.",
+      "sources": [
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "jorge",
+      "date": "2026-10-14",
+      "category": "Sanciones",
+      "title": "Jorge Rodríguez sale de la lista de sancionados",
+      "summary": "La exclusión alcanza al presidente de la Asamblea Nacional.",
+      "sources": [
+        {
+          "name": "Sociedad Media",
+          "url": "https://www.sociedadmedia.com/us-removes-daniella-cabello-sanctions-list-venezuela/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "gl60",
+      "date": "2026-10-16",
+      "category": "Sanciones",
+      "title": "Licencia 60A para la ayuda por el terremoto",
+      "summary": "La OFAC modifica la licencia que cubre las labores de socorro.",
+      "sources": [
+        {
+          "name": "OFAC, 16 oct. 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261016",
+          "type": "oficial"
+        },
+        {
+          "name": "OFAC · Programa Venezuela",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "gl5bb",
+      "date": "2026-12-10",
+      "category": "Deuda",
+      "title": "Nuevo aplazamiento sobre el bono PDVSA 2020",
+      "summary": "La licencia 5BB sustituye a la 5AA y mueve la fecha del 18 de diciembre de 2026 al 22 de enero de 2027.",
+      "sources": [
+        {
+          "name": "OFAC, 10 dic. 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261210",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "daniella",
+      "date": "2026-12-17",
+      "category": "Sanciones",
+      "title": "Daniella Cabello sale de la lista de sancionados",
+      "summary": "La OFAC retira a la ministra de Turismo sin detallar los motivos.",
+      "sources": [
+        {
+          "name": "OFAC, 17 dic. 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261217",
+          "type": "oficial"
+        },
+        {
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/us-removes-daniella-cabello-sanctions-list-while-her-father-diosdado-stays-blacklisted-603013",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "navidad",
+      "date": "2026-12-24",
+      "category": "Diplomacia",
+      "title": "La embajada pide avanzar en el plan de tres fases",
+      "summary": "En su mensaje de Navidad, Barrett reitera la hoja de ruta de estabilización, recuperación económica y transición política.",
+      "sources": [
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/24/john-barrett-mensaje-navidad-plan-tres-fases-venezuela/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ]
+}

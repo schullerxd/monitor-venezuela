@@ -1,0 +1,80 @@
+name: Actualizar datos y desplegar
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Cada 6 horas (UTC). El minuto 17 evita la congestión de las horas en punto.
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+# Un despliegue a la vez, sin cortar el que ya está en marcha.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # commit de los JSON
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Actualizar datos de Polymarket
+        run: npm run fetch-data
+
+      - name: Guardar cambios en los JSON
+        # Los push hechos con GITHUB_TOKEN no relanzan el workflow: no hay bucle.
+        run: |
+          if [ -z "$(git status --porcelain -- src/data)" ]; then
+            echo "Sin cambios en los datos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data
+          git commit -m "chore(data): actualizar mercados de Polymarket"
+          # Si la rama está protegida, se despliega igual con los datos nuevos.
+          { git pull --rebase origin main && git push origin HEAD:main; } \
+            || { git rebase --abort 2>/dev/null || true; echo "::warning::No se pudo guardar el commit de datos."; }
+
+      - run: npm ci
+
+      - name: Obtener la ruta base de Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Compilar sitio estático
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_TELEMETRY_DISABLED: 1
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

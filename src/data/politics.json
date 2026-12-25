@@ -1,0 +1,337 @@
+{
+  "updatedAt": "2026-12-25",
+  "summary": "Venezuela cierra 2026 con un gobierno encargado, un diálogo centrado en renovar el Tribunal Supremo y sin fecha oficial para la elección presidencial.",
+  "actors": [
+    {
+      "id": "ejecutivo",
+      "name": "Poder Ejecutivo",
+      "holder": "Delcy Rodríguez, presidenta encargada",
+      "status": "En funciones",
+      "summary": "Juró el 5 de enero de 2026, después de que el Tribunal Supremo le ordenara asumir. Afirma que habrá elecciones, sin fijar fecha.",
+      "sources": [
+        {
+          "name": "RPP",
+          "url": "https://rpp.pe/mundo/actualidad/delcy-rodriguez-juro-como-presidenta-encargada-de-venezuela-noticia-1670382",
+          "type": "prensa"
+        },
+        {
+          "name": "Extra",
+          "url": "https://www.extra.ec/noticia/mundo/maria-corina-machado-reaparece-en-caracas-y-respalda-el-dialogo-en-venezuela-166553.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "asamblea",
+      "name": "Asamblea Nacional",
+      "holder": "Jorge Rodríguez, presidente",
+      "status": "En funciones",
+      "summary": "De mayoría oficialista. Le corresponde escoger a los magistrados del Tribunal Supremo en sesión plenaria.",
+      "sources": [
+        {
+          "name": "RPP",
+          "url": "https://rpp.pe/mundo/actualidad/delcy-rodriguez-juro-como-presidenta-encargada-de-venezuela-noticia-1670382",
+          "type": "prensa"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/venezuela/2026/12/16/el-chavismo-y-la-oposicion-retoman-el-dialogo-en-venezuela-con-la-renovacion-del-tribunal-supremo-como-principal-eje-de-negociacion/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "tsj",
+      "name": "Tribunal Supremo de Justicia",
+      "holder": "32 magistrados principales por designar",
+      "status": "Renovación pendiente",
+      "summary": "Más de mil aspirantes y unas 237 impugnaciones. Al 24 de diciembre, las delegaciones seguían revisando nombres, según información extraoficial.",
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/venezuela/2026/12/24/el-chavismo-y-la-oposicion-avanzan-en-la-mesa-de-dialogo-revisan-los-nombres-del-proximo-tribunal-supremo-de-justicia/",
+          "type": "prensa"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "cne",
+      "name": "Consejo Nacional Electoral",
+      "holder": "Nueva directiva por designar",
+      "status": "Renovación pendiente",
+      "summary": "Su renovación está prevista después de la del Tribunal Supremo. La oposición pide reformar antes la ley de partidos.",
+      "sources": [
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-avanza-hacia-elecciones-presidenciales-pero-sigue-pendiente-la-reforma-electoral/",
+          "type": "prensa"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "oposicion-mesa",
+      "name": "Oposición en la mesa de diálogo",
+      "holder": "Delegación de la Asamblea Nacional de 2015",
+      "status": "En negociación",
+      "summary": "Negocia con el gobierno encargado desde agosto. La quinta ronda se instaló el 16 de diciembre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/",
+          "type": "prensa"
+        },
+        {
+          "name": "Extra",
+          "url": "https://www.extra.ec/noticia/mundo/maria-corina-machado-reaparece-en-caracas-y-respalda-el-dialogo-en-venezuela-166553.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "machado",
+      "name": "María Corina Machado",
+      "holder": "Dirigente opositora",
+      "status": "En Venezuela",
+      "summary": "Regresó tras casi diez meses fuera del país. Pide fijar a la mayor brevedad la fecha de la elección presidencial.",
+      "sources": [
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/maria-corina-machado-regresa-a-venezuela-entre-las-diferencias-de-washington-y-la-presion-por-elecciones/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/19/maria-corina-machado-hay-que-ponerle-una-fecha-precisa-a-la-eleccion-presidencial-a-la-mayor-brevedad/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "diplomacy": [
+    {
+      "id": "eeuu",
+      "counterpart": "Estados Unidos",
+      "status": "Relaciones restablecidas",
+      "summary": "Acuerdo anunciado el 5 de marzo de 2026. La embajada en Caracas reanudó operaciones el 30 de marzo.",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/u-s-and-venezuela-agree-to-reestablish-diplomatic-ties-in-major-shift-after-maduros-ouster",
+          "type": "prensa"
+        },
+        {
+          "name": "Departamento de Estado",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/03/resumption-of-operations-at-u-s-embassy-caracas",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "fmi",
+      "counterpart": "Fondo Monetario Internacional",
+      "status": "Sin programa",
+      "summary": "A octubre de 2026 no constaba una solicitud de financiamiento; se evaluaba una presencia técnica.",
+      "sources": [
+        {
+          "name": "Venezuela Debt Restructuring Tracker",
+          "url": "https://venezuelarestructuring.com/venezuela-debt-restructuring-tracker",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "onu",
+      "counterpart": "Expertos de la ONU",
+      "status": "Seguimiento",
+      "summary": "Pidieron que la ley de amnistía alcance a todas las víctimas de enjuiciamiento ilegal y se base en la justicia transicional.",
+      "sources": [
+        {
+          "name": "ACNUDH",
+          "url": "https://www.ohchr.org/es/press-releases/2026/02/venezuelas-amnesty-law-must-apply-all-unlawfully-prosecuted-victims-and-be",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "captura",
+      "date": "2026-01-03",
+      "category": "Ejecutivo",
+      "title": "Fuerzas de EE. UU. capturan a Nicolás Maduro",
+      "summary": "Maduro y Cilia Flores son capturados en una operación militar estadounidense y trasladados a Estados Unidos. El Tribunal Supremo califica el hecho de «secuestro» y ordena a Delcy Rodríguez asumir como presidenta encargada.",
+      "sources": [
+        {
+          "name": "El Comercio",
+          "url": "https://www.elcomercio.com/actualidad/mundo/tsj-ordena-delcy-rodriguez-asuma-presidencia-encargada-venezuela/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/la-justicia-venezolana-declaro-la-asuncion-de-delcy-rodriguez-como-presidenta-interina-nid04012026",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "juramentacion",
+      "date": "2026-01-05",
+      "category": "Ejecutivo",
+      "title": "Delcy Rodríguez jura como presidenta encargada",
+      "summary": "Toma juramento ante la Asamblea Nacional, que preside su hermano, Jorge Rodríguez.",
+      "sources": [
+        {
+          "name": "RPP",
+          "url": "https://rpp.pe/mundo/actualidad/delcy-rodriguez-juro-como-presidenta-encargada-de-venezuela-noticia-1670382",
+          "type": "prensa"
+        },
+        {
+          "name": "El Comercio",
+          "url": "https://www.elcomercio.com/actualidad/mundo/delcy-rodriguez-jura-presidenta-venezuela-captura-maduro/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "hidrocarburos",
+      "date": "2026-01-29",
+      "category": "Legislación",
+      "title": "Reforma de la Ley Orgánica de Hidrocarburos",
+      "summary": "La Asamblea Nacional aprueba por unanimidad la reforma, que amplía la participación privada y extranjera en el sector petrolero. Se publica en la Gaceta Oficial Extraordinaria N.º 6.978.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://eldiario.com/2026/01/29/an-aprobo-reforma-parcial-ley-organica-de-hidrocarburos/",
+          "type": "prensa"
+        },
+        {
+          "name": "Acceso a la Justicia",
+          "url": "https://accesoalajusticia.org/ley-de-reforma-de-la-ley-organica-de-hidrocarburos/",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "amnistia",
+      "date": "2026-02-19",
+      "category": "Legislación",
+      "title": "Aprobada la Ley de Amnistía",
+      "summary": "La Asamblea la aprueba en segunda discusión y Rodríguez la promulga el mismo día. Expertos de la ONU habían pedido que cubriera a todas las víctimas de enjuiciamiento ilegal.",
+      "sources": [
+        {
+          "name": "CNN en Español",
+          "url": "https://cnnespanol.cnn.com/2026/02/19/venezuela/asamblea-nacional-aprueba-ley-amnistia-presos-politicos-orix",
+          "type": "prensa"
+        },
+        {
+          "name": "Prensa Presidencial",
+          "url": "https://prensapresidencialvenezuela.gob.ve/index.php/2026/02/19/comision-especial-de-la-asamblea-nacional-presento-ley-de-amnistia-para-la-firma-y-promulgacion-por-parte-de-la-presidenta-e-delcy-rodriguez/",
+          "type": "oficial"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "terremoto",
+      "date": "2026-06-24",
+      "category": "Emergencia",
+      "title": "Doble terremoto en el norte del país",
+      "summary": "Dos sismos de magnitud 7,2 y 7,5 golpean sobre todo a La Guaira. El balance oficial del 10 de agosto registraba 6.301 muertes.",
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/venezuela/2026/08/10/venezuela-elevo-a-6301-la-cifra-de-muertos-por-el-doble-terremoto-mientras-avanza-la-remocion-de-escombros/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "dialogo",
+      "date": "2026-08",
+      "category": "Diálogo",
+      "title": "Comienza el diálogo formal entre gobierno y oposición",
+      "summary": "Las conversaciones se abren en el marco del plan de transición impulsado por Estados Unidos.",
+      "sources": [
+        {
+          "name": "Extra",
+          "url": "https://www.extra.ec/noticia/mundo/maria-corina-machado-reaparece-en-caracas-y-respalda-el-dialogo-en-venezuela-166553.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "machado-regreso",
+      "date": "2026-10-26",
+      "category": "Oposición",
+      "title": "María Corina Machado regresa a Venezuela",
+      "summary": "Vuelve después de casi diez meses fuera. La fecha indicada es la de la publicación de la noticia.",
+      "sources": [
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/maria-corina-machado-regresa-a-venezuela-entre-las-diferencias-de-washington-y-la-presion-por-elecciones/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "ronda5",
+      "date": "2026-12-16",
+      "category": "Diálogo",
+      "title": "Quinta ronda de diálogo, centrada en el Tribunal Supremo",
+      "summary": "El objetivo es destrabar la designación de magistrados, paso previo a renovar el Consejo Nacional Electoral.",
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/venezuela/2026/12/16/el-chavismo-y-la-oposicion-retoman-el-dialogo-en-venezuela-con-la-renovacion-del-tribunal-supremo-como-principal-eje-de-negociacion/",
+          "type": "prensa"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "nombres-tsj",
+      "date": "2026-12-24",
+      "category": "Diálogo",
+      "title": "Las delegaciones revisan los nombres del nuevo Tribunal Supremo",
+      "summary": "Según información extraoficial, sigue sin haber anuncio de designaciones ni fecha electoral.",
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/venezuela/2026/12/24/el-chavismo-y-la-oposicion-avanzan-en-la-mesa-de-dialogo-revisan-los-nombres-del-proximo-tribunal-supremo-de-justicia/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ]
+}

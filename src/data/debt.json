@@ -1,0 +1,282 @@
+{
+  "updatedAt": "2026-12-25",
+  "summary": "El Gobierno publicó en noviembre su primer balance completo desde el impago de 2017. La cifra incluye deuda entre entidades públicas, por lo que supera a las estimaciones de deuda externa.",
+  "indicators": [
+    {
+      "id": "total",
+      "label": "Deuda pública total",
+      "value": "237.500 M USD",
+      "note": "Balance oficial del 24 de noviembre de 2026, con cifras al cierre de 2025. Incluye deuda interna del sector público.",
+      "sources": [
+        {
+          "name": "Reuters, vía Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/business/venezuela-reveals-237-5-billion-debt-pile-in-key-step-towards-restructuring/article_45c76735-c2f1-50cc-825a-0935a162fd8a.html",
+          "type": "prensa"
+        },
+        {
+          "name": "El Colombiano",
+          "url": "https://www.elcolombiano.com/negocios/venezuela-deuda-237-mil-millones-dolares-crisis-economica-FE44048973",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pib",
+      "label": "Deuda sobre PIB",
+      "value": "242 %",
+      "note": "Calculada sobre el PIB de 2025.",
+      "sources": [
+        {
+          "name": "Reuters, vía Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/business/venezuela-reveals-237-5-billion-debt-pile-in-key-step-towards-restructuring/article_45c76735-c2f1-50cc-825a-0935a162fd8a.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "externa",
+      "label": "Deuda externa estimada",
+      "value": "150.000–170.000 M USD",
+      "note": "Estimación de analistas de enero de 2026, anterior al balance oficial.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/01/04/venezuelas-billions-in-distressed-debt-who-is-in-line-to-collect.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "mora",
+      "label": "Intereses vencidos de eurobonos",
+      "value": "45.900 M USD",
+      "note": "Forman parte de los 110.100 M USD en eurobonos.",
+      "sources": [
+        {
+          "name": "El Colombiano",
+          "url": "https://www.elcolombiano.com/negocios/venezuela-deuda-237-mil-millones-dolares-crisis-economica-FE44048973",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "charts": [
+    {
+      "id": "tipo",
+      "label": "Por tipo de deuda",
+      "note": "La suma difiere del total oficial por redondeo. Otras fuentes citan 23.600 M USD en laudos.",
+      "items": [
+        {
+          "name": "Financiera comercial (sobre todo eurobonos)",
+          "value": 116.5
+        },
+        {
+          "name": "PDVSA no financiera",
+          "value": 67.3
+        },
+        {
+          "name": "Laudos y sentencias",
+          "value": 26.3
+        },
+        {
+          "name": "Bilateral",
+          "value": 23.3
+        },
+        {
+          "name": "Multilateral",
+          "value": 4.2
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Deuda_p%C3%BAblica_en_Venezuela",
+          "type": "análisis"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/12/plan-venezuela-deshace-deuda-publica-puntos-suspensivos-1/",
+          "type": "análisis"
+        },
+        {
+          "name": "NewsBase",
+          "url": "https://newsbase.com/story/venezuela-puts-public-debt-at-237-5bn-ahead-of-record-restructuring-488131/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "emisor",
+      "label": "Eurobonos por emisor",
+      "note": "Incluye capital e intereses vencidos.",
+      "items": [
+        {
+          "name": "República",
+          "value": 65.0
+        },
+        {
+          "name": "PDVSA",
+          "value": 44.1
+        },
+        {
+          "name": "Elecar",
+          "value": 1.1
+        }
+      ],
+      "sources": [
+        {
+          "name": "NewsBase",
+          "url": "https://newsbase.com/story/venezuela-puts-public-debt-at-237-5bn-ahead-of-record-restructuring-488131/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "bilateral",
+      "label": "Bilateral por país",
+      "note": "Solo los tres principales acreedores bilaterales.",
+      "items": [
+        {
+          "name": "China",
+          "value": 16.9
+        },
+        {
+          "name": "Rusia",
+          "value": 5.1
+        },
+        {
+          "name": "Brasil (BNDES)",
+          "value": 1.1
+        }
+      ],
+      "sources": [
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/12/plan-venezuela-deshace-deuda-publica-puntos-suspensivos-1/",
+          "type": "análisis"
+        },
+        {
+          "name": "NewsBase",
+          "url": "https://newsbase.com/story/venezuela-puts-public-debt-at-237-5bn-ahead-of-record-restructuring-488131/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "bonds": [
+    {
+      "id": "soberanos",
+      "name": "Bonos soberanos",
+      "amount": "65.000 M USD",
+      "status": "En impago",
+      "summary": "En impago desde 2017. Aún no hay oferta de canje ni condiciones publicadas.",
+      "sources": [
+        {
+          "name": "NewsBase",
+          "url": "https://newsbase.com/story/venezuela-puts-public-debt-at-237-5bn-ahead-of-record-restructuring-488131/",
+          "type": "prensa"
+        },
+        {
+          "name": "Intelligence Report",
+          "url": "https://intelligencereport.org/2026/11/26/venezuela-debt-restructuring-237-billion/",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pdvsa",
+      "name": "Bonos de PDVSA",
+      "amount": "44.100 M USD",
+      "status": "En impago",
+      "summary": "Forman parte de la reestructuración anunciada. Los bonos subieron entre 2,25 y 6,4 centavos por dólar tras publicarse el balance.",
+      "sources": [
+        {
+          "name": "NewsBase",
+          "url": "https://newsbase.com/story/venezuela-puts-public-debt-at-237-5bn-ahead-of-record-restructuring-488131/",
+          "type": "prensa"
+        },
+        {
+          "name": "Reuters, vía Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/business/venezuela-reveals-237-5-billion-debt-pile-in-key-step-towards-restructuring/article_45c76735-c2f1-50cc-825a-0935a162fd8a.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pdvsa2020",
+      "name": "PDVSA 2020 (8,5 %)",
+      "amount": "Garantía: 50,1 % de CITGO Holding",
+      "status": "Ejecución suspendida",
+      "summary": "La licencia 5BB de la OFAC aplaza hasta el 22 de enero de 2027 la autorización para ejecutar la garantía.",
+      "sources": [
+        {
+          "name": "OFAC, 10 dic. 2026",
+          "url": "https://ofac.treasury.gov/recent-actions/20261210",
+          "type": "oficial"
+        },
+        {
+          "name": "Two Calendars (Substack)",
+          "url": "https://waldenpondvc.substack.com/p/two-calendars-for-venezuelas-first",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ],
+  "legal": [
+    {
+      "id": "citgo-venta",
+      "name": "Venta de la matriz de CITGO",
+      "court": "Tribunal federal de Delaware",
+      "status": "Cierre pendiente",
+      "summary": "En noviembre de 2025 el tribunal aprobó la oferta de Amber Energy, filial de Elliott, por 5.900 M USD. El cierre exige una licencia de la OFAC, que no consta como concedida.",
+      "sources": [
+        {
+          "name": "Gold Reserve (comunicado)",
+          "url": "https://www.businesswire.com/news/home/20251125582297/en",
+          "type": "parte interesada"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "citgo-apelacion",
+      "name": "Apelación de la venta",
+      "court": "Tribunal de Apelaciones del Tercer Circuito",
+      "status": "Sin fallo conocido",
+      "summary": "Venezuela, Gold Reserve y otras partes impugnan la orden de venta. En la vista oral se discutió si el precio era insuficiente.",
+      "sources": [
+        {
+          "name": "Courthouse News",
+          "url": "https://www.courthousenews.com/venezuela-gold-miners-contest-refiners-parent-sale-at-third-circuit/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "gold-reserve",
+      "name": "Moción de Gold Reserve",
+      "court": "Tribunal federal de Delaware",
+      "status": "En trámite",
+      "summary": "El 30 de noviembre de 2026 pidió anular o modificar la orden y presentó una propuesta de 12.100 M USD. Su réplica se anunció el 21 de diciembre.",
+      "sources": [
+        {
+          "name": "Gold Reserve (comunicado)",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-gold-reserve-files-reply-in-support-of-rule-60-motion-in-citgo-sale-proceedings",
+          "type": "parte interesada"
+        }
+      ],
+      "updatedAt": "2026-12-25"
+    }
+  ]
+}
