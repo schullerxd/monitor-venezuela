@@ -11,6 +11,12 @@
   --track: #dbe7f6;
   --warn-bg: #fff4d9;
   --warn-ink: #6b4700;
+  --land: #d3d9dd;
+  --land-tracked: #a9b4bb;
+  --ocean: #edf1f4;
+  --actor: #5b3fb8;
+  --affected: #d9541e;
+  --beneficiary: #1a9e8f;
 }
 
 :root[data-theme='dark'] {
@@ -24,6 +30,12 @@
   --track: #1c3350;
   --warn-bg: #352a10;
   --warn-ink: #f6d78c;
+  --land: #2d353a;
+  --land-tracked: #4a555c;
+  --ocean: #12171a;
+  --actor: #8f7ae6;
+  --affected: #d9601f;
+  --beneficiary: #22a08a;
 }
 
 @theme inline {

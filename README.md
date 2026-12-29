@@ -14,7 +14,7 @@ La ruta base (`/nombre-del-repo`) se detecta sola. Con una cuenta gratuita, GitH
 | Archivo en `src/data/` | Actualización |
 | --- | --- |
 | `polymarket.json` | Automática, cada 6 horas y en cada push |
-| `politics.json`, `debt.json`, `us-relations.json` | Manual |
+| `politics.json`, `debt.json`, `us-relations.json`, `world.json` | Manual |
 
 Si Polymarket falla, se conserva el JSON anterior y el despliegue continúa. La web muestra un aviso cuando esos datos superan las 24 horas.
 
@@ -25,6 +25,12 @@ Al editar un JSON, cada elemento debe llevar `sources` (nombre, URL y tipo) y `u
 Un evento de las líneas de tiempo puede llevar una foto en el campo opcional `image`; el archivo va en `public/fotos/`. Usa solo imágenes de licencia libre, con autor, licencia y enlace al original, y marca `archive: true` si no es una foto del hecho. Si falta un dato del crédito, la compilación falla.
 
 Las fotos actuales proceden de Wikimedia Commons y se redujeron a 960 px. Cada una conserva su licencia original.
+
+### Globo
+
+`world.json` guarda una acción por país, identificado por su código ISO numérico (`names` traduce el código a nombre). Criterio: acciones de los últimos 12 meses; se prefieren las dirigidas a otro país y, entre ellas, el uso de la fuerza sobre la presión militar, económica o diplomática. A igual gravedad, la más reciente. En `beneficiaries`, `inferred: true` marca lo que es deducción propia y no afirma una fuente.
+
+El mapa procede de Natural Earth (dominio público) a través de `world-atlas`.
 
 GitHub puede retrasar los trabajos programados en horas de mucha carga.
 

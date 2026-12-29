@@ -4,7 +4,8 @@ import { MarketsSection } from '@/components/MarketsSection';
 import { PoliticsSection } from '@/components/PoliticsSection';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { UsRelationsSection } from '@/components/UsRelationsSection';
-import { debt, politics, polymarket, usRelations } from '@/lib/data';
+import { WorldSection } from '@/components/WorldSection';
+import { debt, politics, polymarket, usRelations, world } from '@/lib/data';
 
 export default function Page() {
   return (
@@ -13,8 +14,8 @@ export default function Page() {
         <div>
           <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Monitor Venezuela</h1>
           <p className="mt-3 max-w-2xl text-lg text-pretty text-muted">
-            Política, deuda, mercados de predicción y relación con Estados Unidos. Cada dato enlaza
-            a su fuente e indica cuándo se revisó.
+            Política, deuda, mercados de predicción, relación con Estados Unidos y un globo de
+            conflictos internacionales. Cada dato enlaza a su fuente e indica cuándo se revisó.
           </p>
         </div>
         <ThemeToggle />
@@ -26,6 +27,7 @@ export default function Page() {
           { id: 'deuda', label: 'Deuda y economía', content: <DebtSection data={debt} /> },
           { id: 'mercados', label: 'Mercados', content: <MarketsSection data={polymarket} /> },
           { id: 'eeuu', label: 'Estados Unidos', content: <UsRelationsSection data={usRelations} /> },
+          { id: 'mundo', label: 'Mundo', content: <WorldSection data={world} /> },
         ]}
       />
 

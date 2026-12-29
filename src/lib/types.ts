@@ -88,3 +88,25 @@ export interface UsRelationsData {
   licenses: (Traceable & { number: string; issuedAt: string; title: string; summary: string; sector: string })[];
   timeline: TimelineEvent[];
 }
+
+/** Acción reciente más agresiva de un país. Los países se identifican por su código ISO numérico. */
+export interface WorldCountry extends Traceable {
+  id: string;
+  region: string;
+  /** Uso de la fuerza | Presión militar | Presión económica | Presión diplomática | Represión interna */
+  type: string;
+  /** AAAA-MM-DD, o AAAA-MM si no se conoce el día. */
+  date: string;
+  title: string;
+  summary: string;
+  affected: { country: string; how: string }[];
+  /** inferred: true si es una deducción propia y no lo afirma una fuente. */
+  beneficiaries: { country: string; why: string; inferred: boolean }[];
+}
+
+export interface WorldData {
+  updatedAt: string;
+  summary: string;
+  names: Record<string, string>;
+  countries: WorldCountry[];
+}

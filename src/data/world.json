@@ -1,0 +1,868 @@
+{
+  "updatedAt": "2026-12-29",
+  "summary": "Elige un país para ver su acción reciente más agresiva, a quién afecta y a quién beneficia.",
+  "names": {
+    "124": "Canadá",
+    "156": "China",
+    "158": "Taiwán",
+    "170": "Colombia",
+    "192": "Cuba",
+    "218": "Ecuador",
+    "250": "Francia",
+    "275": "Palestina",
+    "276": "Alemania",
+    "328": "Guyana",
+    "356": "India",
+    "364": "Irán",
+    "376": "Israel",
+    "392": "Japón",
+    "408": "Corea del Norte",
+    "410": "Corea del Sur",
+    "422": "Líbano",
+    "484": "México",
+    "586": "Pakistán",
+    "608": "Filipinas",
+    "616": "Polonia",
+    "643": "Rusia",
+    "682": "Arabia Saudita",
+    "764": "Tailandia",
+    "804": "Ucrania",
+    "826": "Reino Unido",
+    "840": "Estados Unidos",
+    "862": "Venezuela",
+    "887": "Yemen",
+    "076": "Brasil",
+    "032": "Argentina",
+    "004": "Afganistán"
+  },
+  "countries": [
+    {
+      "id": "840",
+      "region": "Américas",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-28",
+      "title": "Ataque aéreo contra objetivos militares en La Habana",
+      "summary": "Fuerzas de EE. UU. bombardearon almacenes militares y un astillero naval en La Habana. Washington afirma que alojaban drones; Cuba niega tener armas ofensivas contra territorio estadounidense. Rusia, China, México y Brasil condenaron el ataque; Colombia y Argentina lo respaldaron.",
+      "affected": [
+        {
+          "country": "192",
+          "how": "Instalaciones militares dañadas y un herido, según el Gobierno cubano."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "840",
+          "why": "Reducir la cooperación militar de La Habana con China y Rusia sería una ganancia estratégica para Washington, según un análisis.",
+          "inferred": false
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+          "type": "prensa"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+          "type": "prensa"
+        },
+        {
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/russia-china-condemn-us-strike-cuba-argentina-colombia-cheer/",
+          "type": "prensa"
+        },
+        {
+          "name": "Local 10",
+          "url": "https://www.local10.com/news/world/2026/12/28/diaz-canel-reports-1-injured-during-us-strike-in-havana/",
+          "type": "prensa"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/us-strikes-cuba-what-washington-wants-what-comes-next-and-what-to-watch-5104429",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "192",
+      "region": "Américas",
+      "type": "Represión interna",
+      "date": "2026-12-28",
+      "title": "Detención de opositores tras el ataque de EE. UU.",
+      "summary": "Medios opositores informaron de la detención de Manuel Cuesta Morúa, vigilancia a activistas y cortes de internet. A finales de noviembre, una organización de derechos humanos contaba al menos 1.360 presos políticos. No se encontró una acción reciente contra otro país.",
+      "affected": [
+        {
+          "country": "192",
+          "how": "Opositores y activistas dentro de la isla."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "192",
+          "why": "El Gobierno limita la protesta interna mientras afronta la presión de EE. UU.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349386-detencion-opositores-vigilancia-policial-cuba-tras",
+          "type": "parte interesada"
+        },
+        {
+          "name": "Voz",
+          "url": "https://voz.us/en/world/261209/1001245/cuba-sets-a-new-record-of-1-360-political-prisoners-and-persecutes-those-who-distribute-fo.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "862",
+      "region": "Américas",
+      "type": "Presión diplomática",
+      "date": "2026-09",
+      "title": "Anuncia que no acatará el fallo de la CIJ sobre el Esequibo",
+      "summary": "Caracas reiteró que no cumplirá lo que decida la Corte Internacional de Justicia sobre el territorio que administra Guyana. Participó en las audiencias de mayo, pero rechaza la jurisdicción del tribunal. No se encontró una operación militar reciente en la zona.",
+      "affected": [
+        {
+          "country": "328",
+          "how": "Administra el territorio en disputa y pide que se cumpla el fallo."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "De Último Minuto",
+          "url": "https://deultimominuto.com/en/international/venezuela-reiterates-to-guyana-that-it-will-not-abide-by-the-ruling-issued-by-the-icj-regarding-the-essequibo/",
+          "type": "prensa"
+        },
+        {
+          "name": "News Room Guyana",
+          "url": "https://newsroom.gy/2026/05/06/though-participating-venezuela-continues-to-reject-icjs-authority-in-border-case-with-guyana/",
+          "type": "prensa"
+        },
+        {
+          "name": "Modern Diplomacy",
+          "url": "https://moderndiplomacy.eu/2026/12/13/essequibo-dispute-explained-icj-guyana-venezuela-oil/",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "170",
+      "region": "Américas",
+      "type": "Presión económica",
+      "date": "2026-02-01",
+      "title": "Aranceles del 30 % y corte de la venta de electricidad a Ecuador",
+      "summary": "Bogotá respondió a los aranceles ecuatorianos con la misma tasa y suspendió la exportación de energía, que justificó por el riesgo de El Niño. Dentro del país, el Gobierno de De la Espriella ha bombardeado a grupos armados; el ataque de diciembre en Antioquia dejó 20 muertos.",
+      "affected": [
+        {
+          "country": "218",
+          "how": "Exportaciones gravadas y pérdida del suministro eléctrico colombiano."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "El Colombiano",
+          "url": "https://www.elcolombiano.com/negocios/arancel-30-porcienciento-colombia-a-ecuador-y-suspension-venta-energia-FA32763237",
+          "type": "prensa"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/02/02/pese-a-esfuerzos-diplomaticos-empezaron-a-cobrar-aranceles-del-30-en-la-frontera-entre-colombia-y-ecuador-asi-esta-la-situacion/",
+          "type": "prensa"
+        },
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026/12/11/colombia-airstrike-leaves-20-farc-dissidents-dead-president-says/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "218",
+      "region": "Américas",
+      "type": "Presión económica",
+      "date": "2026-05-01",
+      "title": "Aranceles del 100 % a los productos colombianos",
+      "summary": "Quito elevó por etapas un arancel «de seguridad» que empezó en el 30 %, alegando falta de cooperación en la frontera. Un medio informa que se retiró en junio y que ambos gobiernos preparan una reunión para febrero de 2027. En marzo, Ecuador también bombardeó con EE. UU. un presunto campamento en su propio territorio.",
+      "affected": [
+        {
+          "country": "170",
+          "how": "Sus exportaciones a Ecuador quedaron gravadas."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/9/ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia",
+          "type": "prensa"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://riotimesonline.com/ecuador-colombia-binational-cabinet-border-security-february-2027",
+          "type": "prensa"
+        },
+        {
+          "name": "Task & Purpose",
+          "url": "https://taskandpurpose.com/news/us-ecuador-drug-strike/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "076",
+      "region": "Américas",
+      "type": "Presión económica",
+      "date": "2026-08-14",
+      "title": "Abre el proceso para posibles represalias comerciales a EE. UU.",
+      "summary": "Brasil inició consultas bajo su ley de reciprocidad tras los aranceles estadounidenses del 25 %. Al 16 de diciembre no había aplicado ninguna medida.",
+      "affected": [
+        {
+          "country": "840",
+          "how": "Sus bienes y servicios podrían recibir restricciones; por ahora no hay ninguna en vigor."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/8/14/brazil-begins-exploring-retaliatory-options-to-new-us-tariffs",
+          "type": "prensa"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-digital-tax-us-tariff-retaliation-options/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "032",
+      "region": "Américas",
+      "type": "Presión diplomática",
+      "date": "2026-04-02",
+      "title": "Expulsa al principal diplomático de Irán",
+      "summary": "Buenos Aires dio 48 horas al encargado de negocios iraní para salir del país, días después de declarar terrorista a la Guardia Revolucionaria. Teherán había calificado esa decisión de «ofensa imperdonable».",
+      "affected": [
+        {
+          "country": "364",
+          "how": "Pierde a su máximo representante en Argentina."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "376",
+          "why": "Su canciller celebró la expulsión, que refuerza el aislamiento diplomático de Irán.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/world/international-relations/government-expels-irans-top-diplomat-in-argentina",
+          "type": "prensa"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/argentina-says-irans-top-diplomat-has-been-expelled-from-the-country/",
+          "type": "prensa"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/argentina-expels-iran-diplomat-persona-non-grata-2026/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "484",
+      "region": "Américas",
+      "type": "Presión económica",
+      "date": "2026-01-01",
+      "title": "Aranceles de hasta el 50 % a países sin tratado comercial",
+      "summary": "La medida abarca más de 1.400 productos, como acero, automóviles y textiles, y recae sobre todo en Asia. México la presenta como política industrial. China abrió una investigación comercial en respuesta.",
+      "affected": [
+        {
+          "country": "156",
+          "how": "Las importaciones mexicanas de los productos gravados cayeron 28,4 % entre enero y mayo."
+        },
+        {
+          "country": "410",
+          "how": "Caída del 22 % en el mismo periodo."
+        },
+        {
+          "country": "356",
+          "how": "Caída del 12,3 %."
+        },
+        {
+          "country": "764",
+          "how": "Caída del 6,3 %."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "484",
+          "why": "Algunos fabricantes locales celebraron la protección, aunque pagan más por sus insumos.",
+          "inferred": false
+        },
+        {
+          "country": "840",
+          "why": "La medida responde a su interés en frenar la entrada de productos asiáticos a Norteamérica.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mexico News Daily",
+          "url": "https://mexiconewsdaily.com/news/asian-imports-hit-new-tariff-down/",
+          "type": "prensa"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3335962/mexico-lawmakers-approve-tariff-increase-chinese-and-other-asian-imports",
+          "type": "prensa"
+        },
+        {
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/business/article/how-lego-got-swept-up-in-us-mexico-trade-frictions/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "124",
+      "region": "Américas",
+      "type": "Presión económica",
+      "date": "2026-09-08",
+      "title": "Contraaranceles a 27.600 millones de dólares canadienses en bienes de EE. UU.",
+      "summary": "Ottawa aplicó tasas del 15 %, 25 % y 50 % en respuesta a los aranceles estadounidenses de agosto. El 18 de diciembre, el primer ministro Carney dijo que un acuerdo para reducirlos estaba cerca.",
+      "affected": [
+        {
+          "country": "840",
+          "how": "Exportadores de acero, lácteos, electrodomésticos y electrónica, entre otros."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "124",
+          "why": "Los productores canadienses compiten con importaciones más caras, aunque los consumidores pagan más.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Blakes",
+          "url": "https://www.blakes.com/insights/canada-imposes-counter-tariffs-on-27-6-billion-of-u-s-imports-effective-september-8-2026/",
+          "type": "análisis"
+        },
+        {
+          "name": "Dentons",
+          "url": "https://www.dentons.com/en/insights/newsletters/2026/september/9/trump-2-0-navigating-change-in-canada/canadas-september-2026-counter-tariffs-on-us-goods",
+          "type": "análisis"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/canada-nearing-tariff-reduction-deal-021716659.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "643",
+      "region": "Europa y Rusia",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-27",
+      "title": "Oleada de ataques en Ucrania tras la tregua de Navidad",
+      "summary": "Los bombardeos causaron al menos 12 muertes en varias regiones, incluida Kiev; el recuento varía según el medio. Forman parte de la invasión iniciada en 2022. Rusia acusa a Ucrania de haber violado la tregua.",
+      "affected": [
+        {
+          "country": "804",
+          "how": "Al menos 12 muertos en un día y daños en viviendas."
+        },
+        {
+          "country": "616",
+          "how": "Un dron ruso cayó en su territorio el 26 de diciembre, sin heridos."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "408",
+          "why": "Habría ingresado hasta 14.400 millones de dólares por armas y tropas enviadas a Rusia, según un centro de estudios surcoreano.",
+          "inferred": false
+        }
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+          "type": "prensa"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+          "type": "prensa"
+        },
+        {
+          "name": "U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-26/poland-says-russian-drone-crashed-on-its-territory",
+          "type": "prensa"
+        },
+        {
+          "name": "Defense Mirror",
+          "url": "https://defensemirror.com/news/41330/North_Korea_May_Have_Earned__14_4B_from_Arms__Troop_Supply_to_Russia",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "804",
+      "region": "Europa y Rusia",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-19",
+      "title": "Ataque con drones a la refinería rusa de Ilsky",
+      "summary": "El Estado Mayor ucraniano confirmó el ataque a la planta, en Krasnodar. Imágenes de satélite muestran al menos dos depósitos destruidos. Ucrania lo enmarca en su defensa frente a la invasión rusa.",
+      "affected": [
+        {
+          "country": "643",
+          "how": "Daños en una refinería atacada nueve veces en 2026, según Ucrania."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "804",
+          "why": "Busca reducir el combustible disponible para las fuerzas rusas; el efecto real no está claro.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
+          "type": "prensa"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/21/55638_drone_attack_destroys_least_two.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "826",
+      "region": "Europa y Rusia",
+      "type": "Presión militar",
+      "date": "2026-06-14",
+      "title": "Aborda un petrolero de la «flota fantasma» rusa",
+      "summary": "Comandos británicos tomaron el control del Smyrtos en el canal de la Mancha, el primer abordaje de este tipo del Reino Unido. En diciembre, Londres y París acordaron con otros países intensificar estas operaciones.",
+      "affected": [
+        {
+          "country": "643",
+          "how": "Se dificulta el transporte de su petróleo sancionado."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "804",
+          "why": "Menos ingresos petroleros para financiar la guerra rusa, objetivo declarado por Londres.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Gobierno británico",
+          "url": "https://www.gov.uk/government/news/uk-forces-intercept-russian-shadow-fleet-vessel-for-the-first-time-in-blow-to-putins-war-chest",
+          "type": "oficial"
+        },
+        {
+          "name": "USNI News",
+          "url": "https://news.usni.org/2026/06/15/u-k-forces-seize-russian-shadow-tanker-in-english-channel",
+          "type": "prensa"
+        },
+        {
+          "name": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "250",
+      "region": "Europa y Rusia",
+      "type": "Presión militar",
+      "date": "2026-03-20",
+      "title": "Aborda en el Mediterráneo un petrolero vinculado a Rusia",
+      "summary": "La Marina francesa interceptó el Deyna, sospechoso de pertenecer a la «flota fantasma» rusa. En octubre abordó otro petrolero, el DF Peak, al sur de Reunión; no se encontró confirmación de que ese barco tuviera relación con Rusia.",
+      "affected": [
+        {
+          "country": "643",
+          "how": "Se dificulta el transporte de su petróleo sancionado."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "804",
+          "why": "Menos ingresos petroleros para financiar la guerra rusa.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/03/20/french-navy-boards-tanker-in-mediterranean-suspected-of-being-part-of-russias-shadow-fleet",
+          "type": "prensa"
+        },
+        {
+          "name": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/10/french-navy-intercepts-and-boards-shadow-fleet-tanker-df-peak-south-of-reunion/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "276",
+      "region": "Europa y Rusia",
+      "type": "Presión militar",
+      "date": "2026-12",
+      "title": "Prepara inteligencia para ataques ucranianos dentro de Rusia",
+      "summary": "Según la prensa, el servicio exterior alemán (BND) se dispone a facilitar datos de objetivos en territorio ruso. Berlín también acelera la entrega de misiles antiaéreos tras los daños en su embajada en Kiev.",
+      "affected": [
+        {
+          "country": "643",
+          "how": "Podría recibir ataques más precisos en su territorio."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "804",
+          "why": "Recibe inteligencia y defensa antiaérea.",
+          "inferred": false
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+          "type": "prensa"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "156",
+      "region": "Asia y Medio Oriente",
+      "type": "Presión militar",
+      "date": "2026-12-23",
+      "title": "Operación marítima de control al este de Taiwán",
+      "summary": "China desplegó una operación de «aplicación de la ley» en aguas donde Taiwán le niega jurisdicción. Pekín la presenta como respuesta a las conversaciones de límites entre Japón y Filipinas. EE. UU. la calificó de coercitiva y desestabilizadora.",
+      "affected": [
+        {
+          "country": "158",
+          "how": "Pidió a los barcos no obedecer las órdenes chinas."
+        },
+        {
+          "country": "392",
+          "how": "Pekín rechaza su negociación de límites con Filipinas."
+        },
+        {
+          "country": "608",
+          "how": "Pekín rechaza su negociación de límites con Japón."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "156",
+          "why": "Afianza en la práctica su reclamo de jurisdicción en la zona.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
+          "type": "prensa"
+        },
+        {
+          "name": "AMTI, CSIS",
+          "url": "https://amti.csis.org/as-tokyo-and-manila-talk-boundaries-beijing-breaks-them/",
+          "type": "análisis"
+        },
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202612280006",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "392",
+      "region": "Asia y Medio Oriente",
+      "type": "Presión militar",
+      "date": "2026-12-11",
+      "title": "Prueba en el mar misiles antibuque de largo alcance",
+      "summary": "El Ministerio de Defensa informó de seis lanzamientos del Tipo 12 mejorado cerca de Iwo Jima. No fue un ataque: Tokio presenta su rearme como disuasión. Pekín lo critica como «remilitarización».",
+      "affected": [
+        {
+          "country": "156",
+          "how": "El rearme japonés busca disuadirla, sobre todo en torno a Taiwán."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "The Defense News",
+          "url": "https://www.thedefensenews.com/news-details/Japan-Completes-Six-Ship-Launched-Tests-of-Upgraded-Type-12-Long-Range-Anti-Ship-Missile/",
+          "type": "prensa"
+        },
+        {
+          "name": "Janes",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/japan-moves-upgraded-type-12-missile-towards-development-completion",
+          "type": "análisis"
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/06/30/2003859966",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "408",
+      "region": "Asia y Medio Oriente",
+      "type": "Presión militar",
+      "date": "2026-12-16",
+      "title": "Lanza un misil balístico al mar",
+      "summary": "Fue la tercera jornada de lanzamientos en unos siete días, un día después de prometer que ampliaría su arsenal nuclear. Pionyang lo atribuye a amenazas de EE. UU.",
+      "affected": [
+        {
+          "country": "410",
+          "how": "Reforzó la vigilancia y declaró estar lista para responder."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-16/north-korea-again-launches-ballistic-missile-toward-the-sea",
+          "type": "prensa"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/north-korea/north-korea-fires-ballistic-missile-sea-third-weapons-test-week-rcna614885",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "356",
+      "region": "Asia y Medio Oriente",
+      "type": "Presión diplomática",
+      "date": "2026-09-01",
+      "title": "Rechaza un fallo sobre el agua que comparte con Pakistán",
+      "summary": "Un tribunal de arbitraje dictaminó que el Tratado de las Aguas del Indo sigue vigente. India no lo reconoce y mantiene suspendido el acuerdo desde abril de 2025. El 15 de septiembre también chocaron buques de guerra de ambos países, que se culpan mutuamente.",
+      "affected": [
+        {
+          "country": "586",
+          "how": "Depende de los ríos regulados por el tratado."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "356",
+          "why": "Gana margen para sus proyectos en el río Chenab.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "War Watch Live",
+          "url": "https://warwatchlive.com/analysis/kashmir-loc-2026.html",
+          "type": "análisis"
+        },
+        {
+          "name": "AFP, en Terra Daily",
+          "url": "https://www.terradaily.com/afp/260604104748.h4fwbyvn.html",
+          "type": "prensa"
+        },
+        {
+          "name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/09/indian-pakistani-naval-vessels-collide-in-arabian-sea-prompting-diplomatic-tensions/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "586",
+      "region": "Asia y Medio Oriente",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-23",
+      "title": "Bombardeo en la provincia afgana de Paktika",
+      "summary": "Pakistán dice haber matado a entre 19 y 21 combatientes. La misión de la ONU confirmó ocho civiles muertos y 19 heridos. Islamabad acusa a Kabul de albergar a grupos armados, algo que el Gobierno talibán niega.",
+      "affected": [
+        {
+          "country": "004",
+          "how": "Ocho civiles muertos, según la ONU."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/diplomacy/india-condemns-fresh-pakistani-airstrikes-in-afghanistan-un-mission-confirms-8-killed",
+          "type": "prensa"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/pakistan/pakistan-dismisses-indias-criticism-of-its-afghanistan-strikes-urges-it-to-stop-backing-militancy-3010949",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "376",
+      "region": "Asia y Medio Oriente",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-26",
+      "title": "Mata al jefe militar de Hezbolá cerca de Beirut",
+      "summary": "El ataque a un edificio de viviendas mató a Mohammad Ali Sharaf y a otras dos personas. Al día siguiente hubo más bombardeos en el valle de la Becá. Israel alega una amenaza inmediata; Líbano denuncia una violación de su soberanía. Los ataques en Gaza también continúan.",
+      "affected": [
+        {
+          "country": "422",
+          "how": "Tres muertos en el ataque y nuevos bombardeos."
+        },
+        {
+          "country": "275",
+          "how": "Ocho muertos en Gaza el 26 de diciembre, según Defensa Civil."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "376",
+          "why": "Debilita el mando militar de Hezbolá, aunque eleva el riesgo de represalias.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "type": "prensa"
+        },
+        {
+          "name": "Hürriyet Daily News",
+          "url": "https://www.hurriyetdailynews.com/israel-steps-up-strikes-in-lebanon-after-killing-hezbollah-commander-231081",
+          "type": "prensa"
+        },
+        {
+          "name": "U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "364",
+      "region": "Asia y Medio Oriente",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-17",
+      "title": "Ataques a buques en el estrecho de Ormuz",
+      "summary": "Se informó ese día del mayor número de ataques a barcos desde que empezó la guerra con EE. UU. e Israel, en febrero. Irán dice además que varios petroleros chocaron con minas desde el 25 de diciembre, algo que nadie ha confirmado de forma independiente.",
+      "affected": [
+        {
+          "country": "356",
+          "how": "Parte de su suministro de petróleo pasa por el estrecho."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "643",
+          "why": "Habría ganado unos 31.000 millones de euros adicionales en seis meses por el alza de precios, según CREA.",
+          "inferred": false
+        },
+        {
+          "country": "840",
+          "why": "Sus exportadores de gas natural licuado venden más caro, según un análisis.",
+          "inferred": false
+        }
+      ],
+      "sources": [
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/17/oil-prices-jump-more-than-3-as-iran-escalates-attacks-on-tankers-in-gulf-and-strait-of-hormuz/",
+          "type": "prensa"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html",
+          "type": "prensa"
+        },
+        {
+          "name": "CREA",
+          "url": "https://energyandcleanair.org/august-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+          "type": "análisis"
+        },
+        {
+          "name": "Geopolitical Monitor",
+          "url": "https://www.geopoliticalmonitor.com/some-win-some-lose-all-sing-the-blues-global-impacts-of-hormuz-closure/",
+          "type": "análisis"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "682",
+      "region": "Asia y Medio Oriente",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-23",
+      "title": "Campaña aérea contra los hutíes en Yemen",
+      "summary": "Los bombardeos alcanzaron Saná y otras provincias. Los hutíes, por su parte, han atacado instalaciones energéticas saudíes. El 11 de diciembre, un ataque a un centro de detención en Saada dejó al menos 57 muertos según The Guardian; Reuters no pudo verificar la cifra.",
+      "affected": [
+        {
+          "country": "887",
+          "how": "Víctimas civiles y daños en varias provincias."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "Eurasia Review",
+          "url": "https://www.eurasiareview.com/23122026-yemen-saudi-airstrikes-rock-sanaa/",
+          "type": "prensa"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    }
+  ]
+}
