@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:20:24.028Z",
+  "updatedAt": "2026-12-29T17:53:50.726Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -10,9 +10,9 @@
       "id": "1105744",
       "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
       "event": "Venezuela leader end of 2026?",
-      "yes": 99.4,
-      "no": 0.6,
-      "volumeUsd": 7280082,
+      "yes": 99.5,
+      "no": 0.5,
+      "volumeUsd": 7293123,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-leader-end-of-2026"
     },
@@ -30,9 +30,9 @@
       "id": "2412367",
       "question": "Will Venezuela recognize Israel by December 31?",
       "event": "Which countries will recognize Israel by December 31?",
-      "yes": 1.4,
-      "no": 98.6,
-      "volumeUsd": 415271,
+      "yes": 1.6,
+      "no": 98.4,
+      "volumeUsd": 415368,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/which-countries-will-recognize-israel-by-december-31"
     },
@@ -72,7 +72,7 @@
       "event": "Maduro Prison Time?",
       "yes": 11,
       "no": 89,
-      "volumeUsd": 246863,
+      "volumeUsd": 246876,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
@@ -90,8 +90,8 @@
       "id": "1301552",
       "question": "Venezuela election scheduled by December 31, 2026?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 2.8,
-      "no": 97.2,
+      "yes": 2.5,
+      "no": 97.5,
       "volumeUsd": 234734,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
@@ -102,7 +102,7 @@
       "event": "Delcy Rodríguez out as leader of Venezuela by...?",
       "yes": 0.4,
       "no": 99.6,
-      "volumeUsd": 223260,
+      "volumeUsd": 223272,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/delcy-rodrguez-out-as-leader-of-venezuela-by"
     },
@@ -110,21 +110,11 @@
       "id": "2155243",
       "question": "Will Delcy Rodríguez be the de facto leader of Venezuela at the end of 2026?",
       "event": "Venezuela de facto leader end of 2026?",
-      "yes": 99.7,
-      "no": 0.3,
+      "yes": 99.6,
+      "no": 0.4,
       "volumeUsd": 140125,
       "endDate": "2026-12-31T00:00:00Z",
       "url": "https://polymarket.com/event/venezuela-de-facto-leader-end-of-2026"
-    },
-    {
-      "id": "1097730",
-      "question": "Maduro guilty of all counts?",
-      "event": "Maduro guilty of all counts?",
-      "yes": 12,
-      "no": 88,
-      "volumeUsd": 136549,
-      "endDate": "2028-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/maduro-guilty-of-all-counts"
     },
     {
       "id": "1116062",
@@ -132,16 +122,26 @@
       "event": "Will Trump endorse María Corina Machado for Venezuela president in 2026?",
       "yes": 0.4,
       "no": 99.6,
-      "volumeUsd": 136496,
+      "volumeUsd": 137451,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-trump-endorse-mara-corina-machado-for-venezuela-president-in-2026-314"
+    },
+    {
+      "id": "1097730",
+      "question": "Maduro guilty of all counts?",
+      "event": "Maduro guilty of all counts?",
+      "yes": 12,
+      "no": 88,
+      "volumeUsd": 136559,
+      "endDate": "2028-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/maduro-guilty-of-all-counts"
     },
     {
       "id": "1098289",
       "question": "Will Nicolás Maduro be sentenced to less than 20 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 11.1,
-      "no": 88.9,
+      "yes": 11.2,
+      "no": 88.8,
       "volumeUsd": 130422,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -160,8 +160,8 @@
       "id": "1098291",
       "question": "Will Nicolás Maduro be sentenced to between 40 and 60 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 4.2,
-      "no": 95.8,
+      "yes": 4.1,
+      "no": 95.9,
       "volumeUsd": 32682,
       "endDate": "2027-12-31T00:00:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -170,8 +170,8 @@
       "id": "1126855",
       "question": "Will Venezuelan crude oil production reach 1.4m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 1.4,
-      "no": 98.6,
+      "yes": 1.6,
+      "no": 98.4,
       "volumeUsd": 20617,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -187,11 +187,21 @@
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
     {
+      "id": "6280839",
+      "question": "Will Delcy Rodríguez win the next Venezuelan presidential election?",
+      "event": "Next Venezuelan Presidential Election Winner",
+      "yes": 2.9,
+      "no": 97.1,
+      "volumeUsd": 14938,
+      "endDate": "2030-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
+    },
+    {
       "id": "1126852",
       "question": "Will Venezuelan crude oil production reach 1.2m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 30,
-      "no": 70,
+      "yes": 31.5,
+      "no": 68.5,
       "volumeUsd": 13158,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -200,8 +210,8 @@
       "id": "1126856",
       "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2.2,
-      "no": 97.8,
+      "yes": 2.1,
+      "no": 97.9,
       "volumeUsd": 11203,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -220,8 +230,8 @@
       "id": "1126853",
       "question": "Will Venezuelan crude oil production reach 1.3m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 4.5,
-      "no": 95.5,
+      "yes": 4.6,
+      "no": 95.4,
       "volumeUsd": 9072,
       "endDate": "2027-02-28T00:00:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -230,9 +240,9 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 34.5,
-      "no": 65.5,
-      "volumeUsd": 3595,
+      "yes": 38.5,
+      "no": 61.5,
+      "volumeUsd": 3600,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
@@ -277,22 +287,12 @@
       "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by"
     },
     {
-      "id": "6280844",
-      "question": "Will Jorge Rodríguez win the next Venezuelan presidential election?",
-      "event": "Next Venezuelan Presidential Election Winner",
-      "yes": 2.9,
-      "no": 97.1,
-      "volumeUsd": 1014,
-      "endDate": "2030-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
-    },
-    {
       "id": "8059818",
       "question": "Will Trump say \"Venezuela\" during the Shield of the Americas dinner?",
       "event": "What will Trump say during the Shield of the Americas dinner?",
-      "yes": 19,
-      "no": 81,
-      "volumeUsd": 833,
+      "yes": 12.5,
+      "no": 87.5,
+      "volumeUsd": 887,
       "endDate": "2026-12-30T04:59:00Z",
       "url": "https://polymarket.com/event/what-will-trump-say-during-the-shield-of-the-americas-dinner"
     },
