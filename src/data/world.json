@@ -8,6 +8,7 @@
     "170": "Colombia",
     "192": "Cuba",
     "218": "Ecuador",
+    "246": "Finlandia",
     "250": "Francia",
     "275": "Palestina",
     "276": "Alemania",
@@ -33,8 +34,7 @@
     "887": "Yemen",
     "076": "Brasil",
     "032": "Argentina",
-    "004": "Afganistán",
-    "246": "Finlandia"
+    "004": "Afganistán"
   },
   "countries": [
     {
@@ -816,17 +816,27 @@
       "id": "682",
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
-      "date": "2026-12-23",
-      "title": "Campaña aérea contra los hutíes en Yemen",
-      "summary": "Los bombardeos alcanzaron Saná y otras provincias. Los hutíes, por su parte, han atacado instalaciones energéticas saudíes. El 11 de diciembre, un ataque a un centro de detención en Saada dejó al menos 57 muertos según The Guardian; Reuters no pudo verificar la cifra.",
+      "date": "2026-12-28",
+      "title": "Ataque atribuido a Riad en el puerto yemení de Moca",
+      "summary": "Las autoridades hutíes dicen que un bombardeo saudí mató al menos a 28 personas; ni Reuters ni AP pudieron verificar la cifra. Un cargo del Gobierno yemení respaldado por Riad afirma que el objetivo eran hutíes armados, no civiles. Forma parte de una campaña aérea que también ha alcanzado Saná. Los hutíes, por su parte, han atacado instalaciones energéticas saudíes.",
       "affected": [
         {
           "country": "887",
-          "how": "Víctimas civiles y daños en varias provincias."
+          "how": "Al menos 28 muertos y 12 heridos en Moca, según las autoridades hutíes."
         }
       ],
       "beneficiaries": [],
       "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455792/yemens-houthis-say-saudi-airstrike-kills-28-in-mocha",
+          "type": "prensa"
+        },
+        {
+          "name": "KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/",
+          "type": "prensa"
+        },
         {
           "name": "Eurasia Review",
           "url": "https://www.eurasiareview.com/23122026-yemen-saudi-airstrikes-rock-sanaa/",
