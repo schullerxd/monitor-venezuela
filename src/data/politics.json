@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-29",
   "summary": "Venezuela cierra 2026 con un gobierno encargado, un diálogo centrado en renovar el Tribunal Supremo y sin fecha oficial para la elección presidencial.",
   "actors": [
     {
@@ -47,20 +47,25 @@
       "name": "Tribunal Supremo de Justicia",
       "holder": "32 magistrados principales por designar",
       "status": "Renovación pendiente",
-      "summary": "Más de mil aspirantes y unas 237 impugnaciones. Al 24 de diciembre, las delegaciones seguían revisando nombres, según información extraoficial.",
+      "summary": "El 28 de diciembre, el Comité de Postulaciones entregó al Poder Ciudadano una lista de 680 aspirantes. Antes excluyó a 128 de los 274 impugnados. La Asamblea Nacional hará la designación final.",
       "sources": [
         {
-          "name": "Infobae",
-          "url": "https://www.infobae.com/venezuela/2026/12/24/el-chavismo-y-la-oposicion-avanzan-en-la-mesa-de-dialogo-revisan-los-nombres-del-proximo-tribunal-supremo-de-justicia/",
+          "name": "Noticia al Minuto",
+          "url": "https://noticiaalminuto.com/abre-lapso-para-objeciones-comite-de-postulaciones-judiciales-entrega-al-poder-ciudadano-lista-de-680-aspirantes-al-tsj/",
+          "type": "prensa"
+        },
+        {
+          "name": "Finanzas Digital",
+          "url": "https://finanzasdigital.com/comite-de-postulaciones-entrega-al-poder-ciudadano-expedientes-de-postulados-al-tsj/",
           "type": "prensa"
         },
         {
           "name": "El Diario",
-          "url": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/",
+          "url": "https://eldiario.com/2026/12/18/exclusion-aspirantes-judiciales/",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-29"
     },
     {
       "id": "cne",
@@ -425,6 +430,26 @@
         "license": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:TSJ_-_Caracas,_2010.JPG"
       }
+    },
+    {
+      "id": "lista-tsj",
+      "date": "2026-12-28",
+      "category": "Tribunal Supremo",
+      "title": "El Poder Ciudadano recibe la lista de 680 aspirantes",
+      "summary": "El Comité de Postulaciones Judiciales entrega los expedientes. Según su presidente, el Poder Ciudadano tiene diez días para revisarlos y presentar objeciones.",
+      "sources": [
+        {
+          "name": "Noticia al Minuto",
+          "url": "https://noticiaalminuto.com/abre-lapso-para-objeciones-comite-de-postulaciones-judiciales-entrega-al-poder-ciudadano-lista-de-680-aspirantes-al-tsj/",
+          "type": "prensa"
+        },
+        {
+          "name": "Finanzas Digital",
+          "url": "https://finanzasdigital.com/comite-de-postulaciones-entrega-al-poder-ciudadano-expedientes-de-postulados-al-tsj/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
     }
   ]
 }

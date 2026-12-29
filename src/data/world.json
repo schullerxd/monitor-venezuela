@@ -33,7 +33,8 @@
     "887": "Yemen",
     "076": "Brasil",
     "032": "Argentina",
-    "004": "Afganistán"
+    "004": "Afganistán",
+    "246": "Finlandia"
   },
   "countries": [
     {
@@ -88,33 +89,37 @@
     {
       "id": "192",
       "region": "Américas",
-      "type": "Represión interna",
+      "type": "Presión diplomática",
       "date": "2026-12-28",
-      "title": "Detención de opositores tras el ataque de EE. UU.",
-      "summary": "Medios opositores informaron de la detención de Manuel Cuesta Morúa, vigilancia a activistas y cortes de internet. A finales de noviembre, una organización de derechos humanos contaba al menos 1.360 presos políticos. No se encontró una acción reciente contra otro país.",
+      "title": "Rompe relaciones diplomáticas con Estados Unidos",
+      "summary": "La Habana respondió al ataque estadounidense con la ruptura de relaciones, restablecidas en 2015. Ordenó la salida de los diplomáticos de EE. UU. y suspendió los vuelos de devolución de migrantes. Dentro de la isla, medios opositores informaron de la detención de Manuel Cuesta Morúa y de vigilancia a activistas.",
       "affected": [
         {
-          "country": "192",
-          "how": "Opositores y activistas dentro de la isla."
+          "country": "840",
+          "how": "Debe retirar a sus diplomáticos y pierde los vuelos de devolución de migrantes."
         }
       ],
-      "beneficiaries": [
-        {
-          "country": "192",
-          "why": "El Gobierno limita la protesta interna mientras afronta la presión de EE. UU.",
-          "inferred": true
-        }
-      ],
+      "beneficiaries": [],
       "sources": [
+        {
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991",
+          "type": "prensa"
+        },
+        {
+          "name": "NBC Miami",
+          "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/",
+          "type": "prensa"
+        },
+        {
+          "name": "La República",
+          "url": "https://www.larepublica.co/globoeconomia/cuba-rompe-relaciones-con-ee-uu-suspende-de-vuelos-y-devolucion-de-migrantes-4555144",
+          "type": "prensa"
+        },
         {
           "name": "CiberCuba",
           "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349386-detencion-opositores-vigilancia-policial-cuba-tras",
           "type": "parte interesada"
-        },
-        {
-          "name": "Voz",
-          "url": "https://voz.us/en/world/261209/1001245/cuba-sets-a-new-record-of-1-360-political-prisoners-and-persecutes-those-who-distribute-fo.html",
-          "type": "prensa"
         }
       ],
       "updatedAt": "2026-12-29"
@@ -384,13 +389,17 @@
       "id": "643",
       "region": "Europa y Rusia",
       "type": "Uso de la fuerza",
-      "date": "2026-12-27",
-      "title": "Oleada de ataques en Ucrania tras la tregua de Navidad",
-      "summary": "Los bombardeos causaron al menos 12 muertes en varias regiones, incluida Kiev; el recuento varía según el medio. Forman parte de la invasión iniciada en 2022. Rusia acusa a Ucrania de haber violado la tregua.",
+      "date": "2026-12-28",
+      "title": "Nuevos ataques en Ucrania y apagones en Kiev",
+      "summary": "Los bombardeos causaron al menos ocho muertes, según Al Jazeera; un recuento de la emisora ucraniana Suspilne eleva la cifra a 14 en 24 horas. El día anterior murieron al menos 12 personas. Los ataques forman parte de la invasión iniciada en 2022. Putin admitió además que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
       "affected": [
         {
           "country": "804",
-          "how": "Al menos 12 muertos en un día y daños en viviendas."
+          "how": "Al menos ocho muertos y cortes de electricidad en Kiev."
+        },
+        {
+          "country": "246",
+          "how": "Derribó un misil de crucero ruso que entró en su espacio aéreo."
         },
         {
           "country": "616",
@@ -406,13 +415,28 @@
       ],
       "sources": [
         {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+          "type": "prensa"
+        },
+        {
+          "name": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/",
+          "type": "prensa"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+          "type": "prensa"
+        },
+        {
           "name": "France 24",
           "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
           "type": "prensa"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
           "type": "prensa"
         },
         {
@@ -432,31 +456,36 @@
       "id": "804",
       "region": "Europa y Rusia",
       "type": "Uso de la fuerza",
-      "date": "2026-12-19",
-      "title": "Ataque con drones a la refinería rusa de Ilsky",
-      "summary": "El Estado Mayor ucraniano confirmó el ataque a la planta, en Krasnodar. Imágenes de satélite muestran al menos dos depósitos destruidos. Ucrania lo enmarca en su defensa frente a la invasión rusa.",
+      "date": "2026-12-28",
+      "title": "Ataque a una planta aeronáutica en Smolensk",
+      "summary": "El Estado Mayor ucraniano confirmó el ataque a la fábrica, que según Kiev produce misiles usados contra Ucrania. El gobernador ruso informó de daños en una instalación industrial, sin heridos. Esa noche, drones ucranianos dejaron 15 heridos en el sur de Rusia, según autoridades locales. Ucrania enmarca los ataques en su defensa frente a la invasión rusa.",
       "affected": [
         {
           "country": "643",
-          "how": "Daños en una refinería atacada nueve veces en 2026, según Ucrania."
+          "how": "Daños en una instalación industrial y 15 heridos en el sur del país, según autoridades rusas."
         }
       ],
       "beneficiaries": [
         {
           "country": "804",
-          "why": "Busca reducir el combustible disponible para las fuerzas rusas; el efecto real no está claro.",
+          "why": "Busca reducir la producción rusa de misiles; el alcance de los daños no está claro.",
           "inferred": true
         }
       ],
       "sources": [
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
+          "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
           "type": "prensa"
         },
         {
-          "name": "LB.ua",
-          "url": "https://en.lb.ua/news/2026/12/21/55638_drone_attack_destroys_least_two.html",
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html",
+          "type": "prensa"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
           "type": "prensa"
         }
       ],

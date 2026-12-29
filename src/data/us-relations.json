@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-29",
   "summary": "Washington y Caracas restablecieron relaciones en marzo. El programa de sanciones sigue vigente, con licencias generales que autorizan actividades concretas.",
   "sanctions": [
     {
@@ -544,6 +544,31 @@
         "license": "dominio público",
         "url": "https://commons.wikimedia.org/wiki/File:U_S_Charg%C3%A9_d%E2%80%99Affaires_John_Barrett_addresses_the_crew_of_the_San_Antonio-class_amphibious_transport_dock_ship_USS_Fort_Lauderdale_(9797323).jpg"
       }
+    },
+    {
+      "id": "cuba-silencio",
+      "date": "2026-12-28",
+      "category": "Diplomacia",
+      "title": "Caracas no se pronuncia sobre el ataque de EE. UU. a Cuba",
+      "summary": "Al 29 de diciembre, ni Delcy Rodríguez ni la Cancillería habían emitido una declaración pública. El embajador cubano en Caracas afirma que el Gobierno le transmitió su condena y que espera un pronunciamiento oficial.",
+      "sources": [
+        {
+          "name": "TalCual",
+          "url": "https://talcualdigital.com/noticias/delcy-rodriguez-calla-ante-bombardeo-a-cuba-pese-a-decadas-de-alianza/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Jornada",
+          "url": "https://www.jornada.com.mx/2026/12/29/politica/011n1pol?partner=rss",
+          "type": "prensa"
+        },
+        {
+          "name": "El Nacional",
+          "url": "https://www.elnacional.com/2026/12/embajador-de-cuba-sobre-la-posicion-de-delcy-rodriguez-tras-el-ataque-de-ee-uu-por-supuesto-que-es-de-condena/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
     }
   ]
 }
