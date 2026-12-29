@@ -51,6 +51,9 @@ jobs:
 
       - run: npm ci
 
+      # Si un dato está mal formado, no se publica y sigue en línea la versión anterior.
+      - run: npm test
+
       - name: Obtener la ruta base de Pages
         id: pages
         uses: actions/configure-pages@v6

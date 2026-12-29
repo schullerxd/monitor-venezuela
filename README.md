@@ -14,9 +14,11 @@ La ruta base (`/nombre-del-repo`) se detecta sola. Con una cuenta gratuita, GitH
 | Archivo en `src/data/` | Actualización |
 | --- | --- |
 | `polymarket.json` | Automática, cada 6 horas y en cada push |
-| `politics.json`, `debt.json`, `us-relations.json`, `world.json` | Manual |
+| `politics.json`, `debt.json`, `us-relations.json`, `world.json` | Diaria, con una tarea programada de Claude que publica sin revisión; también a mano |
 
 Si Polymarket falla, se conserva el JSON anterior y el despliegue continúa. La web muestra un aviso cuando esos datos superan las 24 horas.
+
+La tarea diaria sigue las reglas de [ACTUALIZACION.md](ACTUALIZACION.md): cámbialas ahí. Para deshacer una actualización, revierte su commit (`datos: …`) en `main`. `npm test` comprueba los datos antes de cada despliegue; si algo está mal formado, sigue en línea la versión anterior.
 
 Al editar un JSON, cada elemento debe llevar `sources` (nombre, URL y tipo) y `updatedAt`. Si faltan, la compilación falla.
 
@@ -40,6 +42,6 @@ GitHub puede retrasar los trabajos programados en horas de mucha carga.
 npm ci
 npm run dev         # http://localhost:3000
 npm run fetch-data  # actualiza polymarket.json
-npm test            # pruebas del script de datos
+npm test            # pruebas del script y comprobación de los datos
 npm run build       # genera out/
 ```
