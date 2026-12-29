@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:10:31.466Z",
+  "updatedAt": "2026-12-29T13:20:24.028Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -170,8 +170,8 @@
       "id": "1126855",
       "question": "Will Venezuelan crude oil production reach 1.4m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 1.6,
-      "no": 98.4,
+      "yes": 1.4,
+      "no": 98.6,
       "volumeUsd": 20617,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -190,8 +190,8 @@
       "id": "1126852",
       "question": "Will Venezuelan crude oil production reach 1.2m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 29.5,
-      "no": 70.5,
+      "yes": 30,
+      "no": 70,
       "volumeUsd": 13158,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -200,8 +200,8 @@
       "id": "1126856",
       "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 1.9,
-      "no": 98.1,
+      "yes": 2.2,
+      "no": 97.8,
       "volumeUsd": 11203,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -280,8 +280,8 @@
       "id": "6280844",
       "question": "Will Jorge Rodríguez win the next Venezuelan presidential election?",
       "event": "Next Venezuelan Presidential Election Winner",
-      "yes": 2.8,
-      "no": 97.2,
+      "yes": 2.9,
+      "no": 97.1,
       "volumeUsd": 1014,
       "endDate": "2030-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
@@ -290,8 +290,8 @@
       "id": "8059818",
       "question": "Will Trump say \"Venezuela\" during the Shield of the Americas dinner?",
       "event": "What will Trump say during the Shield of the Americas dinner?",
-      "yes": 18,
-      "no": 82,
+      "yes": 19,
+      "no": 81,
       "volumeUsd": 833,
       "endDate": "2026-12-30T04:59:00Z",
       "url": "https://polymarket.com/event/what-will-trump-say-during-the-shield-of-the-americas-dinner"
