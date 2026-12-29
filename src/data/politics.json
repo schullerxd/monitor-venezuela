@@ -179,182 +179,6 @@
   ],
   "timeline": [
     {
-      "id": "captura",
-      "date": "2026-01-03",
-      "category": "Ejecutivo",
-      "title": "Fuerzas de EE. UU. capturan a Nicolás Maduro",
-      "summary": "Maduro y Cilia Flores son capturados en una operación militar estadounidense y trasladados a Estados Unidos. El Tribunal Supremo califica el hecho de «secuestro» y ordena a Delcy Rodríguez asumir como presidenta encargada.",
-      "sources": [
-        {
-          "name": "El Comercio",
-          "url": "https://www.elcomercio.com/actualidad/mundo/tsj-ordena-delcy-rodriguez-asuma-presidencia-encargada-venezuela/",
-          "type": "prensa"
-        },
-        {
-          "name": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/la-justicia-venezolana-declaro-la-asuncion-de-delcy-rodriguez-como-presidenta-interina-nid04012026",
-          "type": "prensa"
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "image": {
-        "file": "maduro-2025.webp",
-        "width": 960,
-        "height": 953,
-        "alt": "Nicolás Maduro durante un acto oficial",
-        "caption": "Nicolás Maduro en noviembre de 2025, dos meses antes de su captura.",
-        "archive": true,
-        "author": "Presidencia de Venezuela",
-        "license": "dominio público",
-        "url": "https://commons.wikimedia.org/wiki/File:Nicolas_Maduro_(04-11-2025).jpg"
-      }
-    },
-    {
-      "id": "juramentacion",
-      "date": "2026-01-05",
-      "category": "Ejecutivo",
-      "title": "Delcy Rodríguez jura como presidenta encargada",
-      "summary": "Toma juramento ante la Asamblea Nacional, que preside su hermano, Jorge Rodríguez.",
-      "sources": [
-        {
-          "name": "RPP",
-          "url": "https://rpp.pe/mundo/actualidad/delcy-rodriguez-juro-como-presidenta-encargada-de-venezuela-noticia-1670382",
-          "type": "prensa"
-        },
-        {
-          "name": "El Comercio",
-          "url": "https://www.elcomercio.com/actualidad/mundo/delcy-rodriguez-jura-presidenta-venezuela-captura-maduro/",
-          "type": "prensa"
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "image": {
-        "file": "juramentacion.webp",
-        "width": 960,
-        "height": 640,
-        "alt": "Delcy Rodríguez toma juramento en la Asamblea Nacional",
-        "caption": "Juramentación en la Asamblea Nacional, el 5 de enero de 2026.",
-        "archive": false,
-        "author": "Gobierno de Venezuela",
-        "license": "dominio público",
-        "url": "https://commons.wikimedia.org/wiki/File:Delcy_Rodr%C3%ADguez_is_sworn_in_as_acting_president_of_Venezuela.png"
-      }
-    },
-    {
-      "id": "hidrocarburos",
-      "date": "2026-01-29",
-      "category": "Legislación",
-      "title": "Reforma de la Ley Orgánica de Hidrocarburos",
-      "summary": "La Asamblea Nacional aprueba por unanimidad la reforma, que amplía la participación privada y extranjera en el sector petrolero. Se publica en la Gaceta Oficial Extraordinaria N.º 6.978.",
-      "sources": [
-        {
-          "name": "El Diario",
-          "url": "https://eldiario.com/2026/01/29/an-aprobo-reforma-parcial-ley-organica-de-hidrocarburos/",
-          "type": "prensa"
-        },
-        {
-          "name": "Acceso a la Justicia",
-          "url": "https://accesoalajusticia.org/ley-de-reforma-de-la-ley-organica-de-hidrocarburos/",
-          "type": "análisis"
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "image": {
-        "file": "refineria.webp",
-        "width": 960,
-        "height": 720,
-        "alt": "Tanque de la refinería de Puerto La Cruz visto desde la carretera",
-        "caption": "Refinería de Puerto La Cruz, en julio de 2023.",
-        "archive": true,
-        "author": "Guaiquerí",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Refiner%C3%ADa_de_Puerto_La_Cruz.jpg"
-      }
-    },
-    {
-      "id": "amnistia",
-      "date": "2026-02-19",
-      "category": "Legislación",
-      "title": "Aprobada la Ley de Amnistía",
-      "summary": "La Asamblea la aprueba en segunda discusión y Rodríguez la promulga el mismo día. Expertos de la ONU habían pedido que cubriera a todas las víctimas de enjuiciamiento ilegal.",
-      "sources": [
-        {
-          "name": "CNN en Español",
-          "url": "https://cnnespanol.cnn.com/2026/02/19/venezuela/asamblea-nacional-aprueba-ley-amnistia-presos-politicos-orix",
-          "type": "prensa"
-        },
-        {
-          "name": "Prensa Presidencial",
-          "url": "https://prensapresidencialvenezuela.gob.ve/index.php/2026/02/19/comision-especial-de-la-asamblea-nacional-presento-ley-de-amnistia-para-la-firma-y-promulgacion-por-parte-de-la-presidenta-e-delcy-rodriguez/",
-          "type": "oficial"
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "image": {
-        "file": "palacio-legislativo.webp",
-        "width": 720,
-        "height": 960,
-        "alt": "Fachada del Palacio Federal Legislativo",
-        "caption": "Palacio Federal Legislativo, sede de la Asamblea Nacional, en 2022.",
-        "archive": true,
-        "author": "SantanaZ",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Palacio_Federal_Legislativo,_2022.jpg"
-      }
-    },
-    {
-      "id": "terremoto",
-      "date": "2026-06-24",
-      "category": "Emergencia",
-      "title": "Doble terremoto en el norte del país",
-      "summary": "Dos sismos de magnitud 7,2 y 7,5 golpean sobre todo a La Guaira. El balance oficial del 10 de agosto registraba 6.301 muertes.",
-      "sources": [
-        {
-          "name": "Infobae",
-          "url": "https://www.infobae.com/venezuela/2026/08/10/venezuela-elevo-a-6301-la-cifra-de-muertos-por-el-doble-terremoto-mientras-avanza-la-remocion-de-escombros/",
-          "type": "prensa"
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "image": {
-        "file": "rescate-la-guaira.webp",
-        "width": 960,
-        "height": 640,
-        "alt": "Personas buscan supervivientes entre los escombros de un edificio",
-        "caption": "Búsqueda y rescate en La Guaira, el 28 de junio de 2026.",
-        "archive": false,
-        "author": "Cpl. Daniel Garcia, Marines de EE. UU.",
-        "license": "dominio público",
-        "url": "https://commons.wikimedia.org/wiki/File:LCF-24-_MRF_Search_%26_Resue_in_La_Guaira,_Venezuela_(9784428).jpg"
-      }
-    },
-    {
-      "id": "dialogo",
-      "date": "2026-08",
-      "category": "Diálogo",
-      "title": "Comienza el diálogo formal entre gobierno y oposición",
-      "summary": "Las conversaciones se abren en el marco del plan de transición impulsado por Estados Unidos.",
-      "sources": [
-        {
-          "name": "Extra",
-          "url": "https://www.extra.ec/noticia/mundo/maria-corina-machado-reaparece-en-caracas-y-respalda-el-dialogo-en-venezuela-166553.html",
-          "type": "prensa"
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "image": {
-        "file": "dialogo-junio.webp",
-        "width": 960,
-        "height": 640,
-        "alt": "Jorge Rodríguez y Dinorah Figuera durante su encuentro",
-        "caption": "Jorge Rodríguez y Dinorah Figuera en el primer acercamiento, el 18 de junio de 2026 en Caracas, antes del diálogo formal.",
-        "archive": true,
-        "author": "Prensa de la Asamblea Nacional",
-        "license": "dominio público",
-        "url": "https://commons.wikimedia.org/wiki/File:Jorge_Rodr%C3%ADguez_y_Dinorah_Figuera_en_2026.jpg"
-      }
-    },
-    {
       "id": "machado-regreso",
       "date": "2026-10-25",
       "category": "Oposición",
@@ -384,6 +208,51 @@
         "license": "CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:Maria_Corina_Machado_en_Carabobo,_2026.jpg"
       }
+    },
+    {
+      "id": "esequibo",
+      "date": "2026-11-20",
+      "category": "Diplomacia",
+      "title": "Caracas reitera que no reconoce a la CIJ en el caso del Esequibo",
+      "summary": "Delcy Rodríguez rechaza el laudo de 1899 y pide negociar con Guyana bajo el Acuerdo de Ginebra. Al día siguiente, Guyana descarta un diálogo bilateral.",
+      "sources": [
+        {
+          "name": "El Nacional",
+          "url": "https://www.elnacional.com/2026/11/delcy-rodriguez-reafirma-el-rechazo-de-venezuela-a-la-jurisdiccion-de-la-cij-por-el-esequibo/",
+          "type": "prensa"
+        },
+        {
+          "name": "Agencia Anadolu",
+          "url": "https://www.aa.com.tr/en/americas/venezuela-rejects-icj-jurisdiction-over-essequibo-dispute-calls-for-talks-with-guyana/4132557",
+          "type": "prensa"
+        },
+        {
+          "name": "Jamaica Observer",
+          "url": "https://www.jamaicaobserver.com/2026/11/21/guyana-rules-talks-venezuela-essequibo/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "balance-deuda",
+      "date": "2026-11-24",
+      "category": "Deuda",
+      "title": "El Gobierno publica el balance de la deuda pública",
+      "summary": "La cifra oficial es de 237.500 M USD al cierre de 2025 e incluye deuda interna del sector público.",
+      "sources": [
+        {
+          "name": "Reuters, vía Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/business/venezuela-reveals-237-5-billion-debt-pile-in-key-step-towards-restructuring/article_45c76735-c2f1-50cc-825a-0935a162fd8a.html",
+          "type": "prensa"
+        },
+        {
+          "name": "El Colombiano",
+          "url": "https://www.elcolombiano.com/negocios/venezuela-deuda-237-mil-millones-dolares-crisis-economica-FE44048973",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2026-12-29"
     },
     {
       "id": "ronda5",

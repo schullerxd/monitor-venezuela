@@ -30,7 +30,7 @@ Las fotos actuales proceden de Wikimedia Commons y se redujeron a 960 px. Cada u
 
 ### Globo
 
-`world.json` guarda una acción por país, identificado por su código ISO numérico (`names` traduce el código a nombre). Criterio: acciones de los últimos 12 meses; se prefieren las dirigidas a otro país y, entre ellas, el uso de la fuerza sobre la presión militar, económica o diplomática. A igual gravedad, la más reciente. En `beneficiaries`, `inferred: true` marca lo que es deducción propia y no afirma una fuente.
+`world.json` guarda una acción por país, identificado por su código ISO numérico (`names` traduce el código a nombre). Criterio: acciones de los últimos 3 meses; se prefieren las dirigidas a otro país y, entre ellas, el uso de la fuerza sobre la presión militar, económica o diplomática. A igual gravedad, la más reciente. En `beneficiaries`, `inferred: true` marca lo que es deducción propia y no afirma una fuente.
 
 El mapa procede de Natural Earth (dominio público) a través de `world-atlas`.
 

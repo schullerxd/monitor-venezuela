@@ -128,31 +128,31 @@
       "id": "862",
       "region": "Américas",
       "type": "Presión diplomática",
-      "date": "2026-09",
-      "title": "Anuncia que no acatará el fallo de la CIJ sobre el Esequibo",
-      "summary": "Caracas reiteró que no cumplirá lo que decida la Corte Internacional de Justicia sobre el territorio que administra Guyana. Participó en las audiencias de mayo, pero rechaza la jurisdicción del tribunal. No se encontró una operación militar reciente en la zona.",
+      "date": "2026-11-20",
+      "title": "Reitera que no reconoce a la CIJ en la disputa por el Esequibo",
+      "summary": "Caracas rechazó el laudo de 1899 y la jurisdicción de la Corte Internacional de Justicia sobre el territorio que administra Guyana. Pide una negociación directa bajo el Acuerdo de Ginebra, que Guyana descarta. No se encontró una operación militar reciente en la zona.",
       "affected": [
         {
           "country": "328",
-          "how": "Administra el territorio en disputa y pide que se cumpla el fallo."
+          "how": "Administra el territorio en disputa y espera el fallo del tribunal."
         }
       ],
       "beneficiaries": [],
       "sources": [
         {
-          "name": "De Último Minuto",
-          "url": "https://deultimominuto.com/en/international/venezuela-reiterates-to-guyana-that-it-will-not-abide-by-the-ruling-issued-by-the-icj-regarding-the-essequibo/",
+          "name": "El Nacional",
+          "url": "https://www.elnacional.com/2026/11/delcy-rodriguez-reafirma-el-rechazo-de-venezuela-a-la-jurisdiccion-de-la-cij-por-el-esequibo/",
           "type": "prensa"
         },
         {
-          "name": "News Room Guyana",
-          "url": "https://newsroom.gy/2026/05/06/though-participating-venezuela-continues-to-reject-icjs-authority-in-border-case-with-guyana/",
+          "name": "Agencia Anadolu",
+          "url": "https://www.aa.com.tr/en/americas/venezuela-rejects-icj-jurisdiction-over-essequibo-dispute-calls-for-talks-with-guyana/4132557",
           "type": "prensa"
         },
         {
-          "name": "Modern Diplomacy",
-          "url": "https://moderndiplomacy.eu/2026/12/13/essequibo-dispute-explained-icj-guyana-venezuela-oil/",
-          "type": "análisis"
+          "name": "Jamaica Observer",
+          "url": "https://www.jamaicaobserver.com/2026/11/21/guyana-rules-talks-venezuela-essequibo/",
+          "type": "prensa"
         }
       ],
       "updatedAt": "2026-12-29"
@@ -160,64 +160,31 @@
     {
       "id": "170",
       "region": "Américas",
-      "type": "Presión económica",
-      "date": "2026-02-01",
-      "title": "Aranceles del 30 % y corte de la venta de electricidad a Ecuador",
-      "summary": "Bogotá respondió a los aranceles ecuatorianos con la misma tasa y suspendió la exportación de energía, que justificó por el riesgo de El Niño. Dentro del país, el Gobierno de De la Espriella ha bombardeado a grupos armados; el ataque de diciembre en Antioquia dejó 20 muertos.",
-      "affected": [
-        {
-          "country": "218",
-          "how": "Exportaciones gravadas y pérdida del suministro eléctrico colombiano."
-        }
-      ],
-      "beneficiaries": [],
-      "sources": [
-        {
-          "name": "El Colombiano",
-          "url": "https://www.elcolombiano.com/negocios/arancel-30-porcienciento-colombia-a-ecuador-y-suspension-venta-energia-FA32763237",
-          "type": "prensa"
-        },
-        {
-          "name": "Infobae",
-          "url": "https://www.infobae.com/colombia/2026/02/02/pese-a-esfuerzos-diplomaticos-empezaron-a-cobrar-aranceles-del-30-en-la-frontera-entre-colombia-y-ecuador-asi-esta-la-situacion/",
-          "type": "prensa"
-        },
-        {
-          "name": "QNC News",
-          "url": "https://qncnews.com/2026/12/11/colombia-airstrike-leaves-20-farc-dissidents-dead-president-says/",
-          "type": "prensa"
-        }
-      ],
-      "updatedAt": "2026-12-29"
-    },
-    {
-      "id": "218",
-      "region": "Américas",
-      "type": "Presión económica",
-      "date": "2026-05-01",
-      "title": "Aranceles del 100 % a los productos colombianos",
-      "summary": "Quito elevó por etapas un arancel «de seguridad» que empezó en el 30 %, alegando falta de cooperación en la frontera. Un medio informa que se retiró en junio y que ambos gobiernos preparan una reunión para febrero de 2027. En marzo, Ecuador también bombardeó con EE. UU. un presunto campamento en su propio territorio.",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-27",
+      "title": "Bombardea una carretera atribuida a disidencias de las FARC",
+      "summary": "El presidente De la Espriella ordenó atacar una vía de unos 14 kilómetros en el Naya, entre Cauca y Valle. Según el Gobierno, servía para el tráfico de cocaína y la minería ilegal. No se encontró un balance de víctimas ni una acción reciente contra otro país.",
       "affected": [
         {
           "country": "170",
-          "how": "Sus exportaciones a Ecuador quedaron gravadas."
+          "how": "Ataque dentro de su propio territorio, en una zona con comunidades rurales."
         }
       ],
       "beneficiaries": [],
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/4/9/ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia",
+          "name": "Vanguardia",
+          "url": "https://vanguardia.com/colombia/2026/12/27/presidente-ordena-bombardear-via-ilegal-de-las-disidencias-en-el-naya-cauca",
           "type": "prensa"
         },
         {
-          "name": "Rio Times",
-          "url": "https://riotimesonline.com/ecuador-colombia-binational-cabinet-border-security-february-2027",
+          "name": "El Tiempo",
+          "url": "https://www.eltiempo.com/colombia/cali/hoy-esa-peticion-comienza-a-hacerse-realidad-gobernadora-dilian-francisca-toro-celebra-bombardeo-en-el-naya-3612132",
           "type": "prensa"
         },
         {
-          "name": "Task & Purpose",
-          "url": "https://taskandpurpose.com/news/us-ecuador-drug-strike/",
+          "name": "El Nacional",
+          "url": "https://www.elnacional.com/2026/12/de-la-espriella-ordeno-bombardear-una-carretera-presuntamente-construida-por-disidencias/",
           "type": "prensa"
         }
       ],
@@ -227,25 +194,35 @@
       "id": "076",
       "region": "Américas",
       "type": "Presión económica",
-      "date": "2026-08-14",
-      "title": "Abre el proceso para posibles represalias comerciales a EE. UU.",
-      "summary": "Brasil inició consultas bajo su ley de reciprocidad tras los aranceles estadounidenses del 25 %. Al 16 de diciembre no había aplicado ninguna medida.",
+      "date": "2026-12-16",
+      "title": "Aplica medidas antidumping al acero de China y Rusia",
+      "summary": "El comité de comercio exterior fijó recargos por hasta cinco años al alambrón de acero al carbono. El de China es de 543,90 dólares por tonelada; el de Rusia varía según la empresa.",
       "affected": [
         {
-          "country": "840",
-          "how": "Sus bienes y servicios podrían recibir restricciones; por ahora no hay ninguna en vigor."
-        }
-      ],
-      "beneficiaries": [],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/8/14/brazil-begins-exploring-retaliatory-options-to-new-us-tariffs",
-          "type": "prensa"
+          "country": "156",
+          "how": "Sus exportadores pagan 543,90 dólares más por tonelada."
         },
         {
-          "name": "Rio Times",
-          "url": "https://www.riotimesonline.com/brazil-digital-tax-us-tariff-retaliation-options/",
+          "country": "643",
+          "how": "Sus exportadores pagan entre 105,76 y 600,70 dólares más por tonelada."
+        }
+      ],
+      "beneficiaries": [
+        {
+          "country": "076",
+          "why": "Sus fabricantes de acero compiten con importaciones más caras.",
+          "inferred": true
+        }
+      ],
+      "sources": [
+        {
+          "name": "Efficienza, texto de la Resolución Gecex 1.000",
+          "url": "https://efficienza.com.br/resolucao-gecex-no-1-000-de-16-de-dezembro-de-2026/",
+          "type": "análisis"
+        },
+        {
+          "name": "Atlas Público",
+          "url": "https://atlaspublico.com.br/noticias/gecex-aplica-direito-antidumping-definitivo-ao-fio-maquina-112185",
           "type": "prensa"
         }
       ],
@@ -254,37 +231,31 @@
     {
       "id": "032",
       "region": "Américas",
-      "type": "Presión diplomática",
-      "date": "2026-04-02",
-      "title": "Expulsa al principal diplomático de Irán",
-      "summary": "Buenos Aires dio 48 horas al encargado de negocios iraní para salir del país, días después de declarar terrorista a la Guardia Revolucionaria. Teherán había calificado esa decisión de «ofensa imperdonable».",
+      "type": "Presión económica",
+      "date": "2026-12-16",
+      "title": "Diputados aprueba sanciones por explotar recursos en las Malvinas",
+      "summary": "El proyecto, impulsado por el Gobierno, prevé multas, inhabilitaciones y penas de prisión. Apunta a proyectos petroleros como Sea Lion. Falta el voto del Senado, por lo que aún no es ley.",
       "affected": [
         {
-          "country": "364",
-          "how": "Pierde a su máximo representante en Argentina."
+          "country": "826",
+          "how": "Administra las islas; las empresas que operan allí podrían ser sancionadas."
         }
       ],
-      "beneficiaries": [
-        {
-          "country": "376",
-          "why": "Su canciller celebró la expulsión, que refuerza el aislamiento diplomático de Irán.",
-          "inferred": true
-        }
-      ],
+      "beneficiaries": [],
       "sources": [
         {
-          "name": "Buenos Aires Herald",
-          "url": "https://buenosairesherald.com/world/international-relations/government-expels-irans-top-diplomat-in-argentina",
+          "name": "Perfil",
+          "url": "https://perfil.com/politica/ley-malvinas-el-proyecto-oficialista-logro-media-sancion-138-votos-a-favor-y-110-en-contra-y-pasa-al-senado-aDLs73m5lbcE",
           "type": "prensa"
         },
         {
-          "name": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/argentina-says-irans-top-diplomat-has-been-expelled-from-the-country/",
+          "name": "Ámbito",
+          "url": "https://www.ambito.com/politica/ley-malvinas-todos-los-cambios-y-que-cedio-el-gobierno-conseguir-los-votos-y-aprobar-el-proyecto-diputados-n6356808",
           "type": "prensa"
         },
         {
-          "name": "Rio Times",
-          "url": "https://www.riotimesonline.com/argentina-expels-iran-diplomat-persona-non-grata-2026/",
+          "name": "AP, en Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/diputados-argentinos-aprueban-proyecto-ley-045142934.html",
           "type": "prensa"
         }
       ],
@@ -294,33 +265,16 @@
       "id": "484",
       "region": "Américas",
       "type": "Presión económica",
-      "date": "2026-01-01",
-      "title": "Aranceles de hasta el 50 % a países sin tratado comercial",
-      "summary": "La medida abarca más de 1.400 productos, como acero, automóviles y textiles, y recae sobre todo en Asia. México la presenta como política industrial. China abrió una investigación comercial en respuesta.",
+      "date": "2026-11-27",
+      "title": "Descarta retirar los aranceles a productos chinos",
+      "summary": "La presidenta Sheinbaum dijo que por ahora no los reducirá. México aplica desde enero tasas de hasta el 50 % a países sin tratado comercial y las presenta como política industrial.",
       "affected": [
         {
           "country": "156",
-          "how": "Las importaciones mexicanas de los productos gravados cayeron 28,4 % entre enero y mayo."
-        },
-        {
-          "country": "410",
-          "how": "Caída del 22 % en el mismo periodo."
-        },
-        {
-          "country": "356",
-          "how": "Caída del 12,3 %."
-        },
-        {
-          "country": "764",
-          "how": "Caída del 6,3 %."
+          "how": "Sus productos siguen gravados."
         }
       ],
       "beneficiaries": [
-        {
-          "country": "484",
-          "why": "Algunos fabricantes locales celebraron la protección, aunque pagan más por sus insumos.",
-          "inferred": false
-        },
         {
           "country": "840",
           "why": "La medida responde a su interés en frenar la entrada de productos asiáticos a Norteamérica.",
@@ -329,18 +283,13 @@
       ],
       "sources": [
         {
-          "name": "Mexico News Daily",
-          "url": "https://mexiconewsdaily.com/news/asian-imports-hit-new-tariff-down/",
+          "name": "El Informador",
+          "url": "https://www.informador.mx/economia/sheinbaum-ve-muy-dificil-modificar-aranceles-a-china-busca-exportar-mas-20261127-0091.html",
           "type": "prensa"
         },
         {
-          "name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3335962/mexico-lawmakers-approve-tariff-increase-chinese-and-other-asian-imports",
-          "type": "prensa"
-        },
-        {
-          "name": "CTV News",
-          "url": "https://www.ctvnews.ca/business/article/how-lego-got-swept-up-in-us-mexico-trade-frictions/",
+          "name": "Excélsior",
+          "url": "https://www.excelsior.com.mx/nacional/sheinbaum-descarta-retirar-reducir-aranceles-china",
           "type": "prensa"
         }
       ],
@@ -350,37 +299,36 @@
       "id": "124",
       "region": "Américas",
       "type": "Presión económica",
-      "date": "2026-09-08",
-      "title": "Contraaranceles a 27.600 millones de dólares canadienses en bienes de EE. UU.",
-      "summary": "Ottawa aplicó tasas del 15 %, 25 % y 50 % en respuesta a los aranceles estadounidenses de agosto. El 18 de diciembre, el primer ministro Carney dijo que un acuerdo para reducirlos estaba cerca.",
+      "date": "2026-12-01",
+      "title": "Sanciona a 41 entidades vinculadas a los misiles rusos",
+      "summary": "Ottawa anunció medidas contra 41 entidades y una persona relacionadas con la producción de misiles de Rusia. En diciembre también sancionó a cinco personas y dos entidades de Irán.",
       "affected": [
         {
-          "country": "840",
-          "how": "Exportadores de acero, lácteos, electrodomésticos y electrónica, entre otros."
+          "country": "643",
+          "how": "Entidades de su programa de misiles quedan sancionadas."
+        },
+        {
+          "country": "364",
+          "how": "Cinco personas y dos entidades sancionadas en diciembre."
         }
       ],
       "beneficiaries": [
         {
-          "country": "124",
-          "why": "Los productores canadienses compiten con importaciones más caras, aunque los consumidores pagan más.",
+          "country": "804",
+          "why": "Las sanciones buscan dificultar la producción de los misiles usados en su contra.",
           "inferred": true
         }
       ],
       "sources": [
         {
-          "name": "Blakes",
-          "url": "https://www.blakes.com/insights/canada-imposes-counter-tariffs-on-27-6-billion-of-u-s-imports-effective-september-8-2026/",
-          "type": "análisis"
+          "name": "Gobierno de Canadá, sobre Rusia",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
+          "type": "oficial"
         },
         {
-          "name": "Dentons",
-          "url": "https://www.dentons.com/en/insights/newsletters/2026/september/9/trump-2-0-navigating-change-in-canada/canadas-september-2026-counter-tariffs-on-us-goods",
-          "type": "análisis"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/canada-nearing-tariff-reduction-deal-021716659.html",
-          "type": "prensa"
+          "name": "Gobierno de Canadá, sobre Irán",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-additional-sanctions-against-iranian-individuals-and-entities.html",
+          "type": "oficial"
         }
       ],
       "updatedAt": "2026-12-29"
@@ -494,32 +442,32 @@
     {
       "id": "826",
       "region": "Europa y Rusia",
-      "type": "Presión militar",
-      "date": "2026-06-14",
-      "title": "Aborda un petrolero de la «flota fantasma» rusa",
-      "summary": "Comandos británicos tomaron el control del Smyrtos en el canal de la Mancha, el primer abordaje de este tipo del Reino Unido. En diciembre, Londres y París acordaron con otros países intensificar estas operaciones.",
+      "type": "Presión económica",
+      "date": "2026-12-02",
+      "title": "Sanciona a 17 objetivos vinculados a Rusia",
+      "summary": "El paquete incluye a los responsables de la red de satélites Rassvet. En diciembre, Londres y París acordaron además con otros países intensificar los abordajes a la «flota fantasma» rusa.",
       "affected": [
         {
           "country": "643",
-          "how": "Se dificulta el transporte de su petróleo sancionado."
+          "how": "Empresas de su sector espacial y de suministro militar quedan sancionadas."
         }
       ],
       "beneficiaries": [
         {
           "country": "804",
-          "why": "Menos ingresos petroleros para financiar la guerra rusa, objetivo declarado por Londres.",
+          "why": "Las sanciones buscan limitar los recursos militares rusos.",
           "inferred": true
         }
       ],
       "sources": [
         {
-          "name": "Gobierno británico",
-          "url": "https://www.gov.uk/government/news/uk-forces-intercept-russian-shadow-fleet-vessel-for-the-first-time-in-blow-to-putins-war-chest",
-          "type": "oficial"
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/uk-announces-sanctions-against-russian-090000997.html",
+          "type": "prensa"
         },
         {
-          "name": "USNI News",
-          "url": "https://news.usni.org/2026/06/15/u-k-forces-seize-russian-shadow-tanker-in-english-channel",
+          "name": "European Pravda",
+          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/2/7251233/",
           "type": "prensa"
         },
         {
@@ -534,9 +482,9 @@
       "id": "250",
       "region": "Europa y Rusia",
       "type": "Presión militar",
-      "date": "2026-03-20",
-      "title": "Aborda en el Mediterráneo un petrolero vinculado a Rusia",
-      "summary": "La Marina francesa interceptó el Deyna, sospechoso de pertenecer a la «flota fantasma» rusa. En octubre abordó otro petrolero, el DF Peak, al sur de Reunión; no se encontró confirmación de que ese barco tuviera relación con Rusia.",
+      "date": "2026-10-12",
+      "title": "Aborda en el Índico un petrolero vinculado a Rusia",
+      "summary": "La Marina francesa inspeccionó el DF Peak a unas 450 millas náuticas al sur de Reunión por dudas sobre su bandera. Macron dijo que se sospecha que navegaba con bandera falsa. El barco fue escoltado a Reunión.",
       "affected": [
         {
           "country": "643",
@@ -552,8 +500,13 @@
       ],
       "sources": [
         {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/10/13/french-navy-boards-russia-linked-tanker-in-indian-ocean-a93956",
+          "type": "prensa"
+        },
+        {
           "name": "Euronews",
-          "url": "https://euronews.com/2026/03/20/french-navy-boards-tanker-in-mediterranean-suspected-of-being-part-of-russias-shadow-fleet",
+          "url": "https://www.euronews.com/2026/10/12/french-navy-intercepts-and-boards-shadow-fleet-ship-macron-says",
           "type": "prensa"
         },
         {
@@ -709,37 +662,31 @@
     {
       "id": "356",
       "region": "Asia y Medio Oriente",
-      "type": "Presión diplomática",
-      "date": "2026-09-01",
-      "title": "Rechaza un fallo sobre el agua que comparte con Pakistán",
-      "summary": "Un tribunal de arbitraje dictaminó que el Tratado de las Aguas del Indo sigue vigente. India no lo reconoce y mantiene suspendido el acuerdo desde abril de 2025. El 15 de septiembre también chocaron buques de guerra de ambos países, que se culpan mutuamente.",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-17",
+      "title": "Guardias fronterizos matan a un pakistaní en la frontera",
+      "summary": "India afirma que era un intruso armado que disparó contra una patrulla. Pakistán dice que era un agricultor desarmado. Ambos países convocaron a diplomáticos del otro para protestar.",
       "affected": [
         {
           "country": "586",
-          "how": "Depende de los ríos regulados por el tratado."
+          "how": "Un ciudadano muerto y una protesta formal ante India."
         }
       ],
-      "beneficiaries": [
-        {
-          "country": "356",
-          "why": "Gana margen para sus proyectos en el río Chenab.",
-          "inferred": true
-        }
-      ],
+      "beneficiaries": [],
       "sources": [
         {
-          "name": "War Watch Live",
-          "url": "https://warwatchlive.com/analysis/kashmir-loc-2026.html",
-          "type": "análisis"
-        },
-        {
-          "name": "AFP, en Terra Daily",
-          "url": "https://www.terradaily.com/afp/260604104748.h4fwbyvn.html",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
           "type": "prensa"
         },
         {
-          "name": "The Diplomat",
-          "url": "https://thediplomat.com/2026/09/indian-pakistani-naval-vessels-collide-in-arabian-sea-prompting-diplomatic-tensions/",
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/pakistan-india-summoned-diplomats-border-firing-punjab/62080804-fc62-11f1-80de-af242cb53285_story.html",
+          "type": "prensa"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/12/20/india-summons-pakistan-diplomat-after-intruder-attacks-bsf-patrol-along-punjab-border.html",
           "type": "prensa"
         }
       ],

@@ -22,8 +22,8 @@ Reglas para quien actualiza `src/data/` (la tarea programada o una persona). Los
 - Español neutral y claro, frases cortas, sin adjetivos valorativos ni copiar frases de los medios. Se nombra a los actores igual que en los datos actuales.
 - Cada elemento modificado lleva `sources` y `updatedAt` con la fecha del día. Los no revisados conservan su fecha.
 - Tipos de fuente: `oficial`, `prensa`, `análisis`, `mercado`, `parte interesada`.
-- En las cronologías se añaden los hechos nuevos y no se borran los anteriores. Si cambian los textos `summary` de una sección, deben seguir siendo ciertos.
-- En `world.json` hay una sola acción por país. Se sustituye si hay otra más grave o igual de grave y más reciente, y también si la actual tiene más de 12 meses. No se añaden ni quitan países. Un país nuevo entre los afectados necesita su nombre en `names`.
+- En las cronologías se añaden los hechos nuevos y se borran los de más de 3 meses. Si cambian los textos `summary` de una sección, deben seguir siendo ciertos.
+- En `world.json` hay una sola acción por país. Se sustituye si hay otra más grave o igual de grave y más reciente, y también si la actual tiene más de 3 meses. Si no hay ninguna acción de los últimos 3 meses, se quita el país; puede volver cuando la haya. No se añaden otros países nuevos. Un país nuevo entre los afectados necesita su nombre en `names`.
 - `beneficiaries` queda vacío si no hay una ventaja clara. Lo que no diga una fuente lleva `inferred: true`.
 - Máximo cinco cambios de contenido por día en los datos de Venezuela y los que hagan falta en el globo.
 - No se añaden fotos.

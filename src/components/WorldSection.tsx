@@ -73,7 +73,7 @@ export function WorldSection({ data }: { data: WorldData }) {
         <summary className="font-medium text-ink">Cómo elegimos la acción de cada país</summary>
         <div className="mt-2 space-y-2 leading-relaxed">
           <p>
-            Buscamos hechos de los últimos 12 meses y damos prioridad a los dirigidos a otro país. Entre ellos,
+            Buscamos hechos de los últimos 3 meses y damos prioridad a los dirigidos a otro país. Entre ellos,
             el uso de la fuerza pesa más que la presión militar, económica o diplomática. A igual gravedad,
             mostramos el más reciente. Es una selección editorial, no una lista completa, y no juzga si la
             acción estaba justificada.
