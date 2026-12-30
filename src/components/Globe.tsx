@@ -171,10 +171,8 @@ export function Globe({ data, selected, onSelect }: {
     return inside ? [{ id, x: xy[0], y: xy[1], text: data.names[id] }] : [];
   });
   const origin = points.get(selected.id);
-  const arcs = [
-    ...selected.beneficiaries.map((b) => ({ id: b.country, color: 'var(--beneficiary)', dash: '3 6' })),
-    ...selected.affected.map((a) => ({ id: a.country, color: 'var(--affected)', dash: undefined })),
-  ].filter((a) => a.id !== selected.id);
+  // Una línea significa causa directa: solo hacia los afectados y con autoría confirmada.
+  const targets = selected.attributed ? selected.affected.filter((a) => a.country !== selected.id) : [];
   const hoveredPoint = hovered && !roles.has(hovered) ? points.get(hovered) : undefined;
   const hoveredXy = hoveredPoint && isVisible(hoveredPoint) ? projection(hoveredPoint) : null;
 
@@ -211,16 +209,15 @@ export function Globe({ data, selected, onSelect }: {
             );
           })}
           <g pointerEvents="none">
-            {origin && arcs.map((a) => {
-              const end = points.get(a.id);
+            {origin && targets.map((a) => {
+              const end = points.get(a.country);
               return end && (
                 <path
-                  key={a.id}
+                  key={a.country}
                   d={path({ type: 'LineString', coordinates: [origin, end] }) ?? undefined}
                   fill="none"
-                  stroke={a.color}
+                  stroke="var(--affected)"
                   strokeWidth={2.5}
-                  strokeDasharray={a.dash}
                   strokeLinecap="round"
                 />
               );
@@ -244,7 +241,7 @@ export function Globe({ data, selected, onSelect }: {
       </div>
 
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-        <Key color="var(--actor)" text="Actúa" />
+        <Key color="var(--actor)" text={selected.attributed ? 'Actúa' : 'País de la noticia'} />
         <Key color="var(--affected)" text="Afectado" />
         <Key color="var(--beneficiary)" text="Beneficiado" />
         <Key color="var(--land-tracked)" text="Con datos" />

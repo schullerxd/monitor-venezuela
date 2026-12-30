@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29",
-  "summary": "Elige un país para ver su acción reciente más agresiva, a quién afecta y a quién beneficia.",
+  "updatedAt": "2026-12-30",
+  "summary": "Elige un país para ver la noticia reciente más grave en la que está implicado, a quién afecta y a quién beneficia.",
   "names": {
     "124": "Canadá",
     "156": "China",
@@ -21,6 +21,7 @@
     "410": "Corea del Sur",
     "422": "Líbano",
     "484": "México",
+    "512": "Omán",
     "586": "Pakistán",
     "608": "Filipinas",
     "616": "Polonia",
@@ -44,6 +45,7 @@
       "date": "2026-12-28",
       "title": "Ataque aéreo contra objetivos militares en La Habana",
       "summary": "Fuerzas de EE. UU. bombardearon almacenes militares y un astillero naval en La Habana. Washington afirma que alojaban drones; Cuba niega tener armas ofensivas contra territorio estadounidense. Rusia, China, México y Brasil condenaron el ataque; Colombia y Argentina lo respaldaron.",
+      "attributed": true,
       "affected": [
         {
           "country": "192",
@@ -93,6 +95,7 @@
       "date": "2026-12-28",
       "title": "Rompe relaciones diplomáticas con Estados Unidos",
       "summary": "La Habana respondió al ataque estadounidense con la ruptura de relaciones, restablecidas en 2015. Ordenó la salida de los diplomáticos de EE. UU. y suspendió los vuelos de devolución de migrantes. Dentro de la isla, medios opositores informaron de la detención de Manuel Cuesta Morúa y de vigilancia a activistas.",
+      "attributed": true,
       "affected": [
         {
           "country": "840",
@@ -131,6 +134,7 @@
       "date": "2026-11-20",
       "title": "Reitera que no reconoce a la CIJ en la disputa por el Esequibo",
       "summary": "Caracas rechazó el laudo de 1899 y la jurisdicción de la Corte Internacional de Justicia sobre el territorio que administra Guyana. Pide una negociación directa bajo el Acuerdo de Ginebra, que Guyana descarta. No se encontró una operación militar reciente en la zona.",
+      "attributed": true,
       "affected": [
         {
           "country": "328",
@@ -164,6 +168,7 @@
       "date": "2026-12-27",
       "title": "Bombardea una carretera atribuida a disidencias de las FARC",
       "summary": "El presidente De la Espriella ordenó atacar una vía de unos 14 kilómetros en el Naya, entre Cauca y Valle. Según el Gobierno, servía para el tráfico de cocaína y la minería ilegal. No se encontró un balance de víctimas ni una acción reciente contra otro país.",
+      "attributed": true,
       "affected": [
         {
           "country": "170",
@@ -197,6 +202,7 @@
       "date": "2026-12-16",
       "title": "Aplica medidas antidumping al acero de China y Rusia",
       "summary": "El comité de comercio exterior fijó recargos por hasta cinco años al alambrón de acero al carbono. El de China es de 543,90 dólares por tonelada; el de Rusia varía según la empresa.",
+      "attributed": true,
       "affected": [
         {
           "country": "156",
@@ -235,6 +241,7 @@
       "date": "2026-12-16",
       "title": "Diputados aprueba sanciones por explotar recursos en las Malvinas",
       "summary": "El proyecto, impulsado por el Gobierno, prevé multas, inhabilitaciones y penas de prisión. Apunta a proyectos petroleros como Sea Lion. Falta el voto del Senado, por lo que aún no es ley.",
+      "attributed": true,
       "affected": [
         {
           "country": "826",
@@ -268,6 +275,7 @@
       "date": "2026-11-27",
       "title": "Descarta retirar los aranceles a productos chinos",
       "summary": "La presidenta Sheinbaum dijo que por ahora no los reducirá. México aplica desde enero tasas de hasta el 50 % a países sin tratado comercial y las presenta como política industrial.",
+      "attributed": true,
       "affected": [
         {
           "country": "156",
@@ -302,6 +310,7 @@
       "date": "2026-12-01",
       "title": "Sanciona a 41 entidades vinculadas a los misiles rusos",
       "summary": "Ottawa anunció medidas contra 41 entidades y una persona relacionadas con la producción de misiles de Rusia. En diciembre también sancionó a cinco personas y dos entidades de Irán.",
+      "attributed": true,
       "affected": [
         {
           "country": "643",
@@ -340,6 +349,7 @@
       "date": "2026-12-28",
       "title": "Nuevos ataques en Ucrania y apagones en Kiev",
       "summary": "Los bombardeos causaron al menos ocho muertes, según Al Jazeera; un recuento de la emisora ucraniana Suspilne eleva la cifra a 14 en 24 horas. El día anterior murieron al menos 12 personas. Los ataques forman parte de la invasión iniciada en 2022. Putin admitió además que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
+      "attributed": true,
       "affected": [
         {
           "country": "804",
@@ -407,6 +417,7 @@
       "date": "2026-12-28",
       "title": "Ataque a una planta aeronáutica en Smolensk",
       "summary": "El Estado Mayor ucraniano confirmó el ataque a la fábrica, que según Kiev produce misiles usados contra Ucrania. El gobernador ruso informó de daños en una instalación industrial, sin heridos. Esa noche, drones ucranianos dejaron 15 heridos en el sur de Rusia, según autoridades locales. Ucrania enmarca los ataques en su defensa frente a la invasión rusa.",
+      "attributed": true,
       "affected": [
         {
           "country": "643",
@@ -446,6 +457,7 @@
       "date": "2026-12-02",
       "title": "Sanciona a 17 objetivos vinculados a Rusia",
       "summary": "El paquete incluye a los responsables de la red de satélites Rassvet. En diciembre, Londres y París acordaron además con otros países intensificar los abordajes a la «flota fantasma» rusa.",
+      "attributed": true,
       "affected": [
         {
           "country": "643",
@@ -485,6 +497,7 @@
       "date": "2026-10-12",
       "title": "Aborda en el Índico un petrolero vinculado a Rusia",
       "summary": "La Marina francesa inspeccionó el DF Peak a unas 450 millas náuticas al sur de Reunión por dudas sobre su bandera. Macron dijo que se sospecha que navegaba con bandera falsa. El barco fue escoltado a Reunión.",
+      "attributed": true,
       "affected": [
         {
           "country": "643",
@@ -524,6 +537,7 @@
       "date": "2026-12",
       "title": "Prepara inteligencia para ataques ucranianos dentro de Rusia",
       "summary": "Según la prensa, el servicio exterior alemán (BND) se dispone a facilitar datos de objetivos en territorio ruso. Berlín también acelera la entrega de misiles antiaéreos tras los daños en su embajada en Kiev.",
+      "attributed": true,
       "affected": [
         {
           "country": "643",
@@ -558,6 +572,7 @@
       "date": "2026-12-23",
       "title": "Operación marítima de control al este de Taiwán",
       "summary": "China desplegó una operación de «aplicación de la ley» en aguas donde Taiwán le niega jurisdicción. Pekín la presenta como respuesta a las conversaciones de límites entre Japón y Filipinas. EE. UU. la calificó de coercitiva y desestabilizadora.",
+      "attributed": true,
       "affected": [
         {
           "country": "158",
@@ -605,6 +620,7 @@
       "date": "2026-12-11",
       "title": "Prueba en el mar misiles antibuque de largo alcance",
       "summary": "El Ministerio de Defensa informó de seis lanzamientos del Tipo 12 mejorado cerca de Iwo Jima. No fue un ataque: Tokio presenta su rearme como disuasión. Pekín lo critica como «remilitarización».",
+      "attributed": true,
       "affected": [
         {
           "country": "156",
@@ -638,6 +654,7 @@
       "date": "2026-12-16",
       "title": "Lanza un misil balístico al mar",
       "summary": "Fue la tercera jornada de lanzamientos en unos siete días, un día después de prometer que ampliaría su arsenal nuclear. Pionyang lo atribuye a amenazas de EE. UU.",
+      "attributed": true,
       "affected": [
         {
           "country": "410",
@@ -666,6 +683,7 @@
       "date": "2026-12-17",
       "title": "Guardias fronterizos matan a un pakistaní en la frontera",
       "summary": "India afirma que era un intruso armado que disparó contra una patrulla. Pakistán dice que era un agricultor desarmado. Ambos países convocaron a diplomáticos del otro para protestar.",
+      "attributed": true,
       "affected": [
         {
           "country": "586",
@@ -699,6 +717,7 @@
       "date": "2026-12-23",
       "title": "Bombardeo en la provincia afgana de Paktika",
       "summary": "Pakistán dice haber matado a entre 19 y 21 combatientes. La misión de la ONU confirmó ocho civiles muertos y 19 heridos. Islamabad acusa a Kabul de albergar a grupos armados, algo que el Gobierno talibán niega.",
+      "attributed": true,
       "affected": [
         {
           "country": "004",
@@ -727,6 +746,7 @@
       "date": "2026-12-26",
       "title": "Mata al jefe militar de Hezbolá cerca de Beirut",
       "summary": "El ataque a un edificio de viviendas mató a Mohammad Ali Sharaf y a otras dos personas. Al día siguiente hubo más bombardeos en el valle de la Becá. Israel alega una amenaza inmediata; Líbano denuncia una violación de su soberanía. Los ataques en Gaza también continúan.",
+      "attributed": true,
       "affected": [
         {
           "country": "422",
@@ -767,13 +787,30 @@
       "id": "364",
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
-      "date": "2026-12-17",
-      "title": "Ataques a buques en el estrecho de Ormuz",
-      "summary": "Se informó ese día del mayor número de ataques a barcos desde que empezó la guerra con EE. UU. e Israel, en febrero. Irán dice además que varios petroleros chocaron con minas desde el 25 de diciembre, algo que nadie ha confirmado de forma independiente.",
+      "date": "2026-12-29",
+      "title": "Petroleros alcanzados en el estrecho de Ormuz",
+      "summary": "Entre el 28 y el 29 de diciembre, varios petroleros fueron alcanzados en el estrecho y cerca de la costa de Omán; un tripulante resultó herido. No consta quién lo hizo. El organismo marítimo británico (UKMTO) habla de proyectiles de origen desconocido. Irán sostiene que algunos barcos chocaron con minas en rutas que no había autorizado.",
+      "attributed": false,
       "affected": [
         {
+          "country": "512",
+          "how": "Varios de los ataques ocurrieron junto a su costa."
+        },
+        {
+          "country": "156",
+          "how": "Es el mayor comprador del petróleo que cruza el estrecho."
+        },
+        {
           "country": "356",
-          "how": "Parte de su suministro de petróleo pasa por el estrecho."
+          "how": "Antes de la guerra, cerca de la mitad del crudo que importaba pasaba por allí."
+        },
+        {
+          "country": "410",
+          "how": "Antes de la guerra, alrededor del 68 % de su crudo importado pasaba por allí."
+        },
+        {
+          "country": "392",
+          "how": "Importa de Oriente Medio casi todo su crudo, en gran parte por esta ruta."
         }
       ],
       "beneficiaries": [
@@ -790,14 +827,34 @@
       ],
       "sources": [
         {
-          "name": "Political.org",
-          "url": "https://political.org/2026/12/17/oil-prices-jump-more-than-3-as-iran-escalates-attacks-on-tankers-in-gulf-and-strait-of-hormuz/",
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235",
+          "type": "prensa"
+        },
+        {
+          "name": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/",
           "type": "prensa"
         },
         {
           "name": "Business Standard",
           "url": "https://business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html",
           "type": "prensa"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/1919557",
+          "type": "prensa"
+        },
+        {
+          "name": "S&P Global",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/080526-factbox-after-hormuz-bab-al-mandab-disruptions-deepen-concerns-for-india-china",
+          "type": "análisis"
+        },
+        {
+          "name": "IISD",
+          "url": "https://www.iisd.org/articles/policy-analysis/how-hormuz-blockade-hit-asia",
+          "type": "análisis"
         },
         {
           "name": "CREA",
@@ -810,15 +867,16 @@
           "type": "análisis"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "682",
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
       "date": "2026-12-28",
-      "title": "Ataque atribuido a Riad en el puerto yemení de Moca",
+      "title": "Bombardeo en el puerto yemení de Moca",
       "summary": "Las autoridades hutíes dicen que un bombardeo saudí mató al menos a 28 personas; ni Reuters ni AP pudieron verificar la cifra. Un cargo del Gobierno yemení respaldado por Riad afirma que el objetivo eran hutíes armados, no civiles. Forma parte de una campaña aérea que también ha alcanzado Saná. Los hutíes, por su parte, han atacado instalaciones energéticas saudíes.",
+      "attributed": false,
       "affected": [
         {
           "country": "887",
@@ -848,7 +906,7 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     }
   ]
 }

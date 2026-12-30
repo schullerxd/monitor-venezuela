@@ -45,10 +45,17 @@ export function WorldSection({ data }: { data: WorldData }) {
           <h3 className="text-2xl font-semibold">{data.names[selected.id]}</h3>
           <p className="mt-2 flex flex-wrap items-center gap-2 text-sm text-muted">
             <Status>{selected.type}</Status>
+            {!selected.attributed && <Status>Autoría sin confirmar</Status>}
             <time dateTime={selected.date}>{formatDate(selected.date)}</time>
           </p>
           <h4 className="mt-4 text-lg font-semibold text-balance">{selected.title}</h4>
           <p className="mt-2 text-sm leading-relaxed">{selected.summary}</p>
+
+          {!selected.attributed && (
+            <p className="mt-3 border-l-2 border-line pl-3 text-sm text-muted">
+              No está confirmado quién lo hizo. El mapa resalta el país de la noticia, sin unirlo con otros.
+            </p>
+          )}
 
           <PartyList
             title="Afectados"
@@ -70,13 +77,18 @@ export function WorldSection({ data }: { data: WorldData }) {
       </div>
 
       <details className="mt-8 max-w-3xl text-sm text-muted">
-        <summary className="font-medium text-ink">Cómo elegimos la acción de cada país</summary>
+        <summary className="font-medium text-ink">Cómo elegimos la noticia de cada país</summary>
         <div className="mt-2 space-y-2 leading-relaxed">
           <p>
             Buscamos hechos de los últimos 3 meses y damos prioridad a los dirigidos a otro país. Entre ellos,
             el uso de la fuerza pesa más que la presión militar, económica o diplomática. A igual gravedad,
             mostramos el más reciente. Es una selección editorial, no una lista completa, y no juzga si la
             acción estaba justificada.
+          </p>
+          <p>
+            Las líneas del mapa unen a quien actúa con los países a los que afecta directamente. Si no está
+            confirmado quién lo hizo, no hay líneas: solo se resalta el país de la noticia. Los beneficiados
+            nunca llevan línea, porque una ventaja no implica relación con el hecho.
           </p>
           <p>
             «Beneficiado» significa que el país obtiene alguna ventaja, no que haya participado. «Deducción

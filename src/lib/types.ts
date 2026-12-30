@@ -99,6 +99,8 @@ export interface WorldCountry extends Traceable {
   date: string;
   title: string;
   summary: string;
+  /** false si no está confirmado quién lo hizo: se resalta el país, sin líneas hacia los afectados. */
+  attributed: boolean;
   affected: { country: string; how: string }[];
   /** inferred: true si es una deducción propia y no lo afirma una fuente. */
   beneficiaries: { country: string; why: string; inferred: boolean }[];

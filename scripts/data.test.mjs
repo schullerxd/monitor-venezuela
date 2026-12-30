@@ -53,6 +53,7 @@ test('world.json: países, regiones y categorías conocidos', () => {
   for (const c of countries) {
     assert.ok(REGIONS.includes(c.region), `${c.id}: región «${c.region}»`);
     assert.ok(ACTION_TYPES.includes(c.type), `${c.id}: tipo «${c.type}»`);
+    assert.equal(typeof c.attributed, 'boolean', `${c.id}: falta attributed`);
     assert.ok(c.affected.length > 0, `${c.id}: sin afectados`);
     for (const id of [c.id, ...c.affected.map((a) => a.country), ...c.beneficiaries.map((b) => b.country)]) {
       assert.ok(names[id], `${c.id}: falta el nombre de ${id}`);
