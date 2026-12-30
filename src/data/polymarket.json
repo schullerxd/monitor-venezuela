@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:26:17.678Z",
+  "updatedAt": "2026-12-30T06:54:30.123Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -90,8 +90,8 @@
       "id": "1301552",
       "question": "Venezuela election scheduled by December 31, 2026?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 2.6,
-      "no": 97.4,
+      "yes": 2.5,
+      "no": 97.5,
       "volumeUsd": 235048,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
@@ -140,8 +140,8 @@
       "id": "1098289",
       "question": "Will Nicolás Maduro be sentenced to less than 20 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 10.9,
-      "no": 89.1,
+      "yes": 10.6,
+      "no": 89.4,
       "volumeUsd": 130422,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -200,8 +200,8 @@
       "id": "1126856",
       "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2.1,
-      "no": 97.9,
+      "yes": 1.9,
+      "no": 98.1,
       "volumeUsd": 11203,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
