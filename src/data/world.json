@@ -346,14 +346,14 @@
       "id": "643",
       "region": "Europa y Rusia",
       "type": "Uso de la fuerza",
-      "date": "2026-12-28",
-      "title": "Nuevos ataques en Ucrania y apagones en Kiev",
-      "summary": "Los bombardeos causaron al menos ocho muertes, según Al Jazeera; un recuento de la emisora ucraniana Suspilne eleva la cifra a 14 en 24 horas. El día anterior murieron al menos 12 personas. Los ataques forman parte de la invasión iniciada en 2022. Putin admitió además que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
+      "date": "2026-12-30",
+      "title": "Ataques a la red eléctrica de Ucrania antes de la tregua de Año Nuevo",
+      "summary": "Los bombardeos nocturnos causaron al menos un muerto y cortes de luz en Kiev y otras nueve regiones, horas antes de una tregua de 48 horas mediada por EE. UU. En Krivói Rog, un apagón dejó a 223 mineros atrapados bajo tierra; el rescate comenzó poco después. Las autoridades ucranianas contaron ocho muertos en el último día, según The Kyiv Independent. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
       "attributed": true,
       "affected": [
         {
           "country": "804",
-          "how": "Al menos ocho muertos y cortes de electricidad en Kiev."
+          "how": "Al menos un muerto en los ataques nocturnos y cortes de electricidad en diez regiones, incluida Kiev."
         },
         {
           "country": "246",
@@ -374,22 +374,22 @@
       "sources": [
         {
           "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+          "type": "prensa"
+        },
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine",
+          "type": "prensa"
+        },
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070007/",
+          "type": "prensa"
+        },
+        {
+          "name": "Al Jazeera (28 de diciembre)",
           "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
-          "type": "prensa"
-        },
-        {
-          "name": "Euromaidan Press",
-          "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/",
-          "type": "prensa"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
-          "type": "prensa"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
           "type": "prensa"
         },
         {
@@ -408,7 +408,7 @@
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "804",
@@ -788,8 +788,8 @@
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
       "date": "2026-12-29",
-      "title": "Petroleros alcanzados en el estrecho de Ormuz",
-      "summary": "Entre el 28 y el 29 de diciembre, varios petroleros fueron alcanzados en el estrecho y cerca de la costa de Omán; un tripulante resultó herido. No consta quién lo hizo. El organismo marítimo británico (UKMTO) habla de proyectiles de origen desconocido. Irán sostiene que algunos barcos chocaron con minas en rutas que no había autorizado.",
+      "title": "Buques alcanzados en el estrecho de Ormuz y un marinero muerto",
+      "summary": "Entre el 28 y el 29 de diciembre, varios buques fueron alcanzados en el estrecho y cerca de la costa de Omán. India confirmó la muerte de un marinero indio del granelero Ocean Freedom, atacado el día 28. No consta quién lo hizo. El organismo marítimo británico (UKMTO) habla de proyectiles de origen desconocido. Irán sostiene que algunos barcos chocaron con minas en rutas que no había autorizado.",
       "attributed": false,
       "affected": [
         {
@@ -802,7 +802,7 @@
         },
         {
           "country": "356",
-          "how": "Antes de la guerra, cerca de la mitad del crudo que importaba pasaba por allí."
+          "how": "Un marinero muerto. Antes de la guerra, cerca de la mitad del crudo que importaba pasaba por el estrecho."
         },
         {
           "country": "410",
@@ -834,6 +834,16 @@
         {
           "name": "GMA News",
           "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/",
+          "type": "prensa"
+        },
+        {
+          "name": "Oneindia",
+          "url": "https://www.oneindia.com/india/mea-condemns-strait-of-hormuz-ship-attack-after-indian-seafarer-dies-16-others-safe-8303595.html",
+          "type": "prensa"
+        },
+        {
+          "name": "The Rio Times",
+          "url": "https://www.riotimesonline.com/indian-sailor-killed-drone-attack-antigua-flagged-ship-ocean-freedom",
           "type": "prensa"
         },
         {
