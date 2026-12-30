@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:31:31.526Z",
+  "updatedAt": "2026-12-30T06:26:17.678Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -10,9 +10,9 @@
       "id": "1105744",
       "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
       "event": "Venezuela leader end of 2026?",
-      "yes": 99.6,
-      "no": 0.4,
-      "volumeUsd": 7298182,
+      "yes": 99.7,
+      "no": 0.3,
+      "volumeUsd": 7309402,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-leader-end-of-2026"
     },
@@ -62,7 +62,7 @@
       "event": "Will the U.S. invade Venezuela by...?",
       "yes": 0.2,
       "no": 99.8,
-      "volumeUsd": 319798,
+      "volumeUsd": 319802,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-the-us-invade-venezuela-in-2025"
     },
@@ -70,8 +70,8 @@
       "id": "1098292",
       "question": "Will Nicolás Maduro be sentenced to at least 60 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 11,
-      "no": 89,
+      "yes": 11.5,
+      "no": 88.5,
       "volumeUsd": 246876,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -90,9 +90,9 @@
       "id": "1301552",
       "question": "Venezuela election scheduled by December 31, 2026?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 2.3,
-      "no": 97.7,
-      "volumeUsd": 234933,
+      "yes": 2.6,
+      "no": 97.4,
+      "volumeUsd": 235048,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
@@ -200,8 +200,8 @@
       "id": "1126856",
       "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2.3,
-      "no": 97.7,
+      "yes": 2.1,
+      "no": 97.9,
       "volumeUsd": 11203,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -210,8 +210,8 @@
       "id": "4155346",
       "question": "Venezuelan oil added to Strategic Petroleum Reserve by December 31?",
       "event": "Venezuelan oil added to Strategic Petroleum Reserve by...?",
-      "yes": 1.1,
-      "no": 98.9,
+      "yes": 1.2,
+      "no": 98.8,
       "volumeUsd": 9352,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuelan-oil-added-to-strategic-petroleum-reserve-byptptpt"
@@ -230,8 +230,8 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 40.5,
-      "no": 59.5,
+      "yes": 44,
+      "no": 56,
       "volumeUsd": 3615,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
@@ -250,8 +250,8 @@
       "id": "6280834",
       "question": "María Corina Machado arrested before 2027?",
       "event": "María Corina Machado arrested before 2027?",
-      "yes": 3.4,
-      "no": 96.6,
+      "yes": 1.4,
+      "no": 98.6,
       "volumeUsd": 3168,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maria-corina-machado-arrested-before-2027"
@@ -277,16 +277,6 @@
       "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by"
     },
     {
-      "id": "8059818",
-      "question": "Will Trump say \"Venezuela\" during the Shield of the Americas dinner?",
-      "event": "What will Trump say during the Shield of the Americas dinner?",
-      "yes": 58,
-      "no": 42,
-      "volumeUsd": 1130,
-      "endDate": "2026-12-30T04:59:00Z",
-      "url": "https://polymarket.com/event/what-will-trump-say-during-the-shield-of-the-americas-dinner"
-    },
-    {
       "id": "6280844",
       "question": "Will Jorge Rodríguez win the next Venezuelan presidential election?",
       "event": "Next Venezuelan Presidential Election Winner",
@@ -303,6 +293,16 @@
       "yes": 5.4,
       "no": 94.6,
       "volumeUsd": 420,
+      "endDate": "2030-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
+    },
+    {
+      "id": "6280846",
+      "question": "Will Manuel Rosales win the next Venezuelan presidential election?",
+      "event": "Next Venezuelan Presidential Election Winner",
+      "yes": 2.8,
+      "no": 97.2,
+      "volumeUsd": 281,
       "endDate": "2030-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     }
