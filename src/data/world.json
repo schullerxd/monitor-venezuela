@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "summary": "Elige un país para ver la noticia reciente más grave en la que está implicado, a quién afecta y a quién beneficia.",
   "names": {
     "124": "Canadá",
@@ -348,7 +348,7 @@
       "type": "Uso de la fuerza",
       "date": "2026-12-30",
       "title": "Ataques a la red eléctrica de Ucrania antes de la tregua de Año Nuevo",
-      "summary": "Los bombardeos nocturnos causaron al menos un muerto y cortes de luz en Kiev y otras nueve regiones, horas antes de una tregua de 48 horas mediada por EE. UU. En Krivói Rog, un apagón dejó a 223 mineros atrapados bajo tierra; el rescate comenzó poco después. Las autoridades ucranianas contaron ocho muertos en el último día, según The Kyiv Independent. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
+      "summary": "Los bombardeos nocturnos causaron al menos un muerto y cortes de luz en Kiev y otras nueve regiones, horas antes de una tregua de 48 horas mediada por EE. UU. En Krivói Rog, un apagón dejó a 223 mineros atrapados bajo tierra; el rescate comenzó poco después. Las autoridades ucranianas contaron ocho muertos en el último día, según The Kyiv Independent. La tregua entró en vigor la noche del 30. Poco antes, un ataque en la ciudad rusa de Lgov, en Kursk, dejó al menos 18 muertos y 40 heridos, según el gobernador regional, que lo atribuyó a Ucrania; no se encontró una respuesta de Kiev. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
       "attributed": true,
       "affected": [
         {
@@ -406,9 +406,24 @@
           "name": "Defense Mirror",
           "url": "https://defensemirror.com/news/41330/North_Korea_May_Have_Earned__14_4B_from_Arms__Troop_Supply_to_Russia",
           "type": "prensa"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+          "type": "prensa"
+        },
+        {
+          "name": "Agencia Anadolu",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/18-killed-in-ukrainian-attack-on-town-of-lgov-in-russias-kursk-region/4175872",
+          "type": "prensa"
+        },
+        {
+          "name": "Kyiv Independent, sobre Lgov",
+          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2026-12-31"
     },
     {
       "id": "804",
