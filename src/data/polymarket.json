@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:25:47.384Z",
+  "updatedAt": "2027-01-01T19:51:58.969Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -67,12 +67,12 @@
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
     {
-      "id": "1126858",
-      "question": "Will Venezuelan crude oil production reach 2m barrels per day in 2026?",
+      "id": "1126855",
+      "question": "Will Venezuelan crude oil production reach 1.4m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 1.5,
-      "no": 98.5,
-      "volumeUsd": 18527,
+      "yes": 1.8,
+      "no": 98.2,
+      "volumeUsd": 20617,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
     },
@@ -80,11 +80,21 @@
       "id": "6255158",
       "question": "Venezuela election scheduled by March 31, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 17,
-      "no": 83,
-      "volumeUsd": 18395,
+      "yes": 11,
+      "no": 89,
+      "volumeUsd": 18823,
       "endDate": "2027-04-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
+    },
+    {
+      "id": "6280839",
+      "question": "Will Delcy Rodríguez win the next Venezuelan presidential election?",
+      "event": "Next Venezuelan Presidential Election Winner",
+      "yes": 2.9,
+      "no": 97.1,
+      "volumeUsd": 14938,
+      "endDate": "2030-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     },
     {
       "id": "1126852",
@@ -120,9 +130,9 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 31,
-      "no": 69,
-      "volumeUsd": 4680,
+      "yes": 34,
+      "no": 66,
+      "volumeUsd": 4826,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
@@ -130,21 +140,11 @@
       "id": "6974734",
       "question": "Venezuela election scheduled by December 31, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 59.5,
-      "no": 40.5,
-      "volumeUsd": 2735,
+      "yes": 58.5,
+      "no": 41.5,
+      "volumeUsd": 2911,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
-    },
-    {
-      "id": "6280842",
-      "question": "Will Donald Trump win the next Venezuelan presidential election?",
-      "event": "Next Venezuelan Presidential Election Winner",
-      "yes": 2.5,
-      "no": 97.5,
-      "volumeUsd": 2612,
-      "endDate": "2030-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     },
     {
       "id": "7668968",
