@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:54:44.945Z",
+  "updatedAt": "2027-01-01T10:25:47.384Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -70,8 +70,8 @@
       "id": "1126858",
       "question": "Will Venezuelan crude oil production reach 2m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2.2,
-      "no": 97.8,
+      "yes": 1.5,
+      "no": 98.5,
       "volumeUsd": 18527,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -80,8 +80,8 @@
       "id": "6255158",
       "question": "Venezuela election scheduled by March 31, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 17.5,
-      "no": 82.5,
+      "yes": 17,
+      "no": 83,
       "volumeUsd": 18395,
       "endDate": "2027-04-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
@@ -100,8 +100,8 @@
       "id": "1126856",
       "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2,
-      "no": 98,
+      "yes": 1.9,
+      "no": 98.1,
       "volumeUsd": 11203,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -120,8 +120,8 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 31.5,
-      "no": 68.5,
+      "yes": 31,
+      "no": 69,
       "volumeUsd": 4680,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
@@ -180,8 +180,8 @@
       "id": "8097634",
       "question": "Will Venezuela be The Economist's Country of the Year for 2027?",
       "event": "Economist Country of the Year 2027?",
-      "yes": 16,
-      "no": 84,
+      "yes": 17.5,
+      "no": 82.5,
       "volumeUsd": 168,
       "endDate": "2028-02-01T04:59:00Z",
       "url": "https://polymarket.com/event/economist-country-of-the-year-2027"
@@ -190,8 +190,8 @@
       "id": "7669028",
       "question": "Nicolás Maduro released from custody by December 31, 2027?",
       "event": "Nicolás Maduro released from custody by...?",
-      "yes": 15,
-      "no": 85,
+      "yes": 15.5,
+      "no": 84.5,
       "volumeUsd": 95,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by"
