@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "summary": "Venezuela cierra 2026 con un gobierno encargado, un diálogo centrado en renovar el Tribunal Supremo y sin fecha oficial para la elección presidencial.",
   "actors": [
     {
@@ -319,6 +319,26 @@
         }
       ],
       "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "mensaje-fin-de-ano",
+      "date": "2026-12-31",
+      "category": "Gobierno",
+      "title": "Delcy Rodríguez da su mensaje de fin de año",
+      "summary": "Dijo que 2026 fue uno de los años más difíciles, pidió unión nacional y defendió el diálogo. Centró el mensaje en la recuperación económica. No mencionó un proceso electoral.",
+      "sources": [
+        {
+          "name": "CNN en Español",
+          "url": "https://cnnespanol.cnn.com/2026/12/31/venezuela/delcy-rodriguez-anios-dificiles-union-problemas-orix",
+          "type": "prensa"
+        },
+        {
+          "name": "Correo del Caroní",
+          "url": "https://correodelcaroni.com/pais-politico/recuperar-sistema-electrico-y-salarios-la-promesa-de-rodriguez-en-mensaje-de-fin-de-ano/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-01"
     }
   ]
 }

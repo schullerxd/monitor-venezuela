@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "summary": "Elige un país para ver la noticia reciente más grave en la que está implicado, a quién afecta y a quién beneficia.",
   "names": {
     "124": "Canadá",
@@ -348,7 +348,7 @@
       "type": "Uso de la fuerza",
       "date": "2026-12-30",
       "title": "Ataques a la red eléctrica de Ucrania antes de la tregua de Año Nuevo",
-      "summary": "Los bombardeos nocturnos causaron al menos un muerto y cortes de luz en Kiev y otras nueve regiones, horas antes de una tregua de 48 horas mediada por EE. UU. En Krivói Rog, un apagón dejó a 223 mineros atrapados bajo tierra; el rescate comenzó poco después. Las autoridades ucranianas contaron ocho muertos en el último día, según The Kyiv Independent. La tregua entró en vigor la noche del 30. Poco antes, un ataque en la ciudad rusa de Lgov, en Kursk, dejó al menos 18 muertos y 40 heridos, según el gobernador regional, que lo atribuyó a Ucrania; no se encontró una respuesta de Kiev. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
+      "summary": "Los bombardeos nocturnos causaron al menos un muerto y cortes de luz en Kiev y otras nueve regiones, horas antes de una tregua de 48 horas mediada por EE. UU. En Krivói Rog, un apagón dejó a 223 mineros atrapados bajo tierra; el rescate comenzó poco después. Las autoridades ucranianas contaron ocho muertos en el último día, según The Kyiv Independent. La tregua entró en vigor la noche del 30. Ya en vigor, ambas partes se acusaron de violarla y siguieron los combates en el frente. Poco antes, un ataque en la ciudad rusa de Lgov, en Kursk, dejó al menos 18 muertos y 40 heridos, según el gobernador regional, que lo atribuyó a Ucrania; no se encontró una respuesta de Kiev. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
       "attributed": true,
       "affected": [
         {
@@ -421,9 +421,19 @@
           "name": "Kyiv Independent, sobre Lgov",
           "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
           "type": "prensa"
+        },
+        {
+          "name": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2027/01/01/new-year-truce-halts-long-range-strikes-on-ukraine-but-not-fighting-at-the-front-and-six-civilians-have-died/",
+          "type": "prensa"
+        },
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-31"
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "804",
@@ -760,7 +770,7 @@
       "type": "Uso de la fuerza",
       "date": "2026-12-26",
       "title": "Mata al jefe militar de Hezbolá cerca de Beirut",
-      "summary": "El ataque a un edificio de viviendas mató a Mohammad Ali Sharaf y a otras dos personas. Al día siguiente hubo más bombardeos en el valle de la Becá. Israel alega una amenaza inmediata; Líbano denuncia una violación de su soberanía. Los ataques en Gaza también continúan.",
+      "summary": "El ataque a un edificio de viviendas mató a Mohammad Ali Sharaf y a otras dos personas. Al día siguiente hubo más bombardeos en el valle de la Becá. Israel alega una amenaza inmediata; Líbano denuncia una violación de su soberanía. El 1 de enero, ataques israelíes en Gaza mataron al menos a nueve personas, según responsables sanitarios palestinos; otros recuentos llegan a 14. Israel afirma que atacó a milicianos de Hamás.",
       "attributed": true,
       "affected": [
         {
@@ -769,7 +779,7 @@
         },
         {
           "country": "275",
-          "how": "Ocho muertos en Gaza el 26 de diciembre, según Defensa Civil."
+          "how": "Al menos nueve muertos en Gaza el 1 de enero, según responsables sanitarios palestinos."
         }
       ],
       "beneficiaries": [
@@ -794,17 +804,32 @@
           "name": "U.S. News",
           "url": "https://www.usnews.com/news/world/articles/2026-12-26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say",
           "type": "prensa"
+        },
+        {
+          "name": "Irish Times",
+          "url": "https://irishtimes.com/world/middle-east/2027/01/01/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say",
+          "type": "prensa"
+        },
+        {
+          "name": "U.S. News, sobre Gaza el 1 de enero",
+          "url": "https://www.usnews.com/news/world/articles/2027-01-01/israeli-strikes-kill-14-palestinians-and-other-mideast-news",
+          "type": "prensa"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://rte.ie/news/2027/0101/1604450-gaza-middle-east",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "364",
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
-      "date": "2026-12-29",
-      "title": "Buques alcanzados en el estrecho de Ormuz y un marinero muerto",
-      "summary": "Entre el 28 y el 29 de diciembre, varios buques fueron alcanzados en el estrecho y cerca de la costa de Omán. India confirmó la muerte de un marinero indio del granelero Ocean Freedom, atacado el día 28. No consta quién lo hizo. El organismo marítimo británico (UKMTO) habla de proyectiles de origen desconocido. Irán sostiene que algunos barcos chocaron con minas en rutas que no había autorizado.",
+      "date": "2026-12-31",
+      "title": "Buques alcanzados en Ormuz, con un marinero muerto y desaparecidos",
+      "summary": "Entre el 28 y el 29 de diciembre, varios buques fueron alcanzados en el estrecho y cerca de la costa de Omán. India confirmó la muerte de un marinero indio del granelero Ocean Freedom, atacado el día 28. El 31, un proyectil alcanzó el petrolero Al Faya cuando se dirigía a cruzar el estrecho; según el ministro indio de Navegación, faltan tres tripulantes, dos de ellos indios. No consta quién lo hizo. El organismo marítimo británico (UKMTO) habla de proyectiles de origen desconocido. Irán sostiene que algunos barcos chocaron con minas en rutas que no había autorizado. Su ejército afirma que 13 barcos chocaron con minas en las dos últimas noches del año, sin verificación independiente.",
       "attributed": false,
       "affected": [
         {
@@ -817,7 +842,7 @@
         },
         {
           "country": "356",
-          "how": "Un marinero muerto. Antes de la guerra, cerca de la mitad del crudo que importaba pasaba por el estrecho."
+          "how": "Un marinero muerto y dos desaparecidos. Antes de la guerra, cerca de la mitad del crudo que importaba pasaba por el estrecho."
         },
         {
           "country": "410",
@@ -890,9 +915,24 @@
           "name": "Geopolitical Monitor",
           "url": "https://www.geopoliticalmonitor.com/some-win-some-lose-all-sing-the-blues-global-impacts-of-hormuz-closure/",
           "type": "análisis"
+        },
+        {
+          "name": "Siasat",
+          "url": "https://siasat.com/three-crew-members-missing-after-strike-on-vlcc-mt-al-faya-3611475",
+          "type": "prensa"
+        },
+        {
+          "name": "Public TV English",
+          "url": "https://english.publictv.in/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
+          "type": "prensa"
+        },
+        {
+          "name": "Arab News, sobre las minas",
+          "url": "https://arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "682",
