@@ -1,21 +1,11 @@
 {
-  "updatedAt": "2026-12-31T19:51:00.174Z",
+  "updatedAt": "2027-01-01T06:54:44.945Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
     "type": "mercado"
   },
   "markets": [
-    {
-      "id": "1105744",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "event": "Venezuela leader end of 2026?",
-      "yes": 100,
-      "no": 0,
-      "volumeUsd": 7458928,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026"
-    },
     {
       "id": "1098288",
       "question": "Will Nicolás Maduro be sentenced to no prison time?",
@@ -27,84 +17,14 @@
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
     {
-      "id": "2412367",
-      "question": "Will Venezuela recognize Israel by December 31?",
-      "event": "Which countries will recognize Israel by December 31?",
-      "yes": 2.6,
-      "no": 97.4,
-      "volumeUsd": 416111,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/which-countries-will-recognize-israel-by-december-31"
-    },
-    {
-      "id": "1100291",
-      "question": "Will Venezuela become 51st state?",
-      "event": "Will Venezuela become 51st state?",
-      "yes": 0.1,
-      "no": 99.9,
-      "volumeUsd": 408835,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-venezuela-become-51st-state"
-    },
-    {
-      "id": "1097262",
-      "question": "Cilia Flores released from custody by December 31, 2026?",
-      "event": "Maduro's Wife Cilia Flores released from custody by...?",
-      "yes": 0.2,
-      "no": 99.8,
-      "volumeUsd": 357112,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/cilia-flores-released-from-custody-by"
-    },
-    {
-      "id": "1107737",
-      "question": "Will the U.S. invade Venezuela by December 31, 2026?",
-      "event": "Will the U.S. invade Venezuela by...?",
-      "yes": 0.2,
-      "no": 99.8,
-      "volumeUsd": 319802,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-the-us-invade-venezuela-in-2025"
-    },
-    {
       "id": "1098292",
       "question": "Will Nicolás Maduro be sentenced to at least 60 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 11.5,
-      "no": 88.5,
+      "yes": 12,
+      "no": 88,
       "volumeUsd": 246876,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
-    },
-    {
-      "id": "1301533",
-      "question": "U.S. recognizes Machado as leader of Venezuela by December 31?",
-      "event": "U.S. recognizes Machado as leader of Venezuela by December 31?",
-      "yes": 0.2,
-      "no": 99.8,
-      "volumeUsd": 235210,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/us-recognizes-machado-as-leader-of-venezuela-by-december-31"
-    },
-    {
-      "id": "1114327",
-      "question": "Delcy Rodríguez out as leader of Venezuela by December 31, 2026?",
-      "event": "Delcy Rodríguez out as leader of Venezuela by...?",
-      "yes": 0.1,
-      "no": 99.9,
-      "volumeUsd": 227636,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/delcy-rodrguez-out-as-leader-of-venezuela-by"
-    },
-    {
-      "id": "1116062",
-      "question": "Will Trump endorse María Corina Machado for Venezuela president in 2026?",
-      "event": "Will Trump endorse María Corina Machado for Venezuela president in 2026?",
-      "yes": 0.2,
-      "no": 99.8,
-      "volumeUsd": 137501,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-trump-endorse-mara-corina-machado-for-venezuela-president-in-2026-314"
     },
     {
       "id": "1097730",
@@ -120,8 +40,8 @@
       "id": "1098289",
       "question": "Will Nicolás Maduro be sentenced to less than 20 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 10.5,
-      "no": 89.5,
+      "yes": 10.4,
+      "no": 89.6,
       "volumeUsd": 130422,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
@@ -147,12 +67,12 @@
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
     {
-      "id": "1126855",
-      "question": "Will Venezuelan crude oil production reach 1.4m barrels per day in 2026?",
+      "id": "1126858",
+      "question": "Will Venezuelan crude oil production reach 2m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 1.9,
-      "no": 98.1,
-      "volumeUsd": 20617,
+      "yes": 2.2,
+      "no": 97.8,
+      "volumeUsd": 18527,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
     },
@@ -160,21 +80,11 @@
       "id": "6255158",
       "question": "Venezuela election scheduled by March 31, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 14,
-      "no": 86,
-      "volumeUsd": 17785,
+      "yes": 17.5,
+      "no": 82.5,
+      "volumeUsd": 18395,
       "endDate": "2027-04-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
-    },
-    {
-      "id": "6280839",
-      "question": "Will Delcy Rodríguez win the next Venezuelan presidential election?",
-      "event": "Next Venezuelan Presidential Election Winner",
-      "yes": 2.9,
-      "no": 97.1,
-      "volumeUsd": 14938,
-      "endDate": "2030-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     },
     {
       "id": "1126852",
@@ -190,28 +100,18 @@
       "id": "1126856",
       "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2.1,
-      "no": 97.9,
+      "yes": 2,
+      "no": 98,
       "volumeUsd": 11203,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
     },
     {
-      "id": "4155346",
-      "question": "Venezuelan oil added to Strategic Petroleum Reserve by December 31?",
-      "event": "Venezuelan oil added to Strategic Petroleum Reserve by...?",
-      "yes": 1.3,
-      "no": 98.7,
-      "volumeUsd": 9352,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/venezuelan-oil-added-to-strategic-petroleum-reserve-byptptpt"
-    },
-    {
       "id": "1126853",
       "question": "Will Venezuelan crude oil production reach 1.3m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 3.4,
-      "no": 96.6,
+      "yes": 2.9,
+      "no": 97.1,
       "volumeUsd": 9176,
       "endDate": "2027-02-28T00:00:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -220,41 +120,31 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 32,
-      "no": 68,
-      "volumeUsd": 4258,
+      "yes": 31.5,
+      "no": 68.5,
+      "volumeUsd": 4680,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
-    },
-    {
-      "id": "2685076",
-      "question": "Will Donald Trump visit Venezuela in 2026?",
-      "event": "Which countries will Donald Trump visit in 2026?",
-      "yes": 0.1,
-      "no": 99.9,
-      "volumeUsd": 3422,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/which-countries-will-donald-trump-visit-in-2026"
-    },
-    {
-      "id": "6280834",
-      "question": "María Corina Machado arrested before 2027?",
-      "event": "María Corina Machado arrested before 2027?",
-      "yes": 0.2,
-      "no": 99.8,
-      "volumeUsd": 3168,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/maria-corina-machado-arrested-before-2027"
     },
     {
       "id": "6974734",
       "question": "Venezuela election scheduled by December 31, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 59,
-      "no": 41,
+      "yes": 59.5,
+      "no": 40.5,
       "volumeUsd": 2735,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
+    },
+    {
+      "id": "6280842",
+      "question": "Will Donald Trump win the next Venezuelan presidential election?",
+      "event": "Next Venezuelan Presidential Election Winner",
+      "yes": 2.5,
+      "no": 97.5,
+      "volumeUsd": 2612,
+      "endDate": "2030-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
     },
     {
       "id": "7668968",
@@ -290,8 +180,8 @@
       "id": "8097634",
       "question": "Will Venezuela be The Economist's Country of the Year for 2027?",
       "event": "Economist Country of the Year 2027?",
-      "yes": 18,
-      "no": 82,
+      "yes": 16,
+      "no": 84,
       "volumeUsd": 168,
       "endDate": "2028-02-01T04:59:00Z",
       "url": "https://polymarket.com/event/economist-country-of-the-year-2027"
@@ -300,11 +190,21 @@
       "id": "7669028",
       "question": "Nicolás Maduro released from custody by December 31, 2027?",
       "event": "Nicolás Maduro released from custody by...?",
-      "yes": 14.5,
-      "no": 85.5,
+      "yes": 15,
+      "no": 85,
       "volumeUsd": 95,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by"
+    },
+    {
+      "id": "8090954",
+      "question": "Will the next US-Cuba diplomatic meeting take place in Venezuela by June 30, 2027?",
+      "event": "Where will the next US-Cuba diplomatic meeting take place?",
+      "yes": 2,
+      "no": 98,
+      "volumeUsd": 86,
+      "endDate": "2027-07-01T03:59:00Z",
+      "url": "https://polymarket.com/event/where-will-the-next-us-cuba-diplomatic-meeting-take-place"
     }
   ]
 }
