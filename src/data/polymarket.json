@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:51:58.969Z",
+  "updatedAt": "2027-01-02T06:13:29.277Z",
   "source": {
     "name": "Polymarket (Gamma API)",
     "url": "https://polymarket.com/predictions/venezuela",
@@ -10,9 +10,9 @@
       "id": "1098288",
       "question": "Will Nicolás Maduro be sentenced to no prison time?",
       "event": "Maduro Prison Time?",
-      "yes": 70.5,
-      "no": 29.5,
-      "volumeUsd": 652594,
+      "yes": 67,
+      "no": 33,
+      "volumeUsd": 652766,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
@@ -20,9 +20,9 @@
       "id": "1098292",
       "question": "Will Nicolás Maduro be sentenced to at least 60 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 12,
-      "no": 88,
-      "volumeUsd": 246876,
+      "yes": 24.5,
+      "no": 75.5,
+      "volumeUsd": 247089,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
@@ -30,9 +30,9 @@
       "id": "1097730",
       "question": "Maduro guilty of all counts?",
       "event": "Maduro guilty of all counts?",
-      "yes": 12,
-      "no": 88,
-      "volumeUsd": 136559,
+      "yes": 26.5,
+      "no": 73.5,
+      "volumeUsd": 137069,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-guilty-of-all-counts"
     },
@@ -40,9 +40,9 @@
       "id": "1098289",
       "question": "Will Nicolás Maduro be sentenced to less than 20 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 10.4,
-      "no": 89.6,
-      "volumeUsd": 130422,
+      "yes": 9.1,
+      "no": 90.9,
+      "volumeUsd": 130475,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
     },
@@ -60,11 +60,21 @@
       "id": "1098291",
       "question": "Will Nicolás Maduro be sentenced to between 40 and 60 years in prison?",
       "event": "Maduro Prison Time?",
-      "yes": 4.1,
-      "no": 95.9,
-      "volumeUsd": 32682,
+      "yes": 3.1,
+      "no": 96.9,
+      "volumeUsd": 32735,
       "endDate": "2027-12-31T00:00:00Z",
       "url": "https://polymarket.com/event/maduro-prison-time-527"
+    },
+    {
+      "id": "6255158",
+      "question": "Venezuela election scheduled by March 31, 2027?",
+      "event": "Venezuela presidential election scheduled by...?",
+      "yes": 8.5,
+      "no": 91.5,
+      "volumeUsd": 24419,
+      "endDate": "2027-04-01T03:59:00Z",
+      "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
     {
       "id": "1126855",
@@ -75,16 +85,6 @@
       "volumeUsd": 20617,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
-    },
-    {
-      "id": "6255158",
-      "question": "Venezuela election scheduled by March 31, 2027?",
-      "event": "Venezuela presidential election scheduled by...?",
-      "yes": 11,
-      "no": 89,
-      "volumeUsd": 18823,
-      "endDate": "2027-04-01T03:59:00Z",
-      "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
     {
       "id": "6280839",
@@ -100,19 +100,9 @@
       "id": "1126852",
       "question": "Will Venezuelan crude oil production reach 1.2m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 24.5,
-      "no": 75.5,
-      "volumeUsd": 13214,
-      "endDate": "2027-03-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
-    },
-    {
-      "id": "1126856",
-      "question": "Will Venezuelan crude oil production reach 1.5m barrels per day in 2026?",
-      "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 1.9,
-      "no": 98.1,
-      "volumeUsd": 11203,
+      "yes": 25.5,
+      "no": 74.5,
+      "volumeUsd": 13269,
       "endDate": "2027-03-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
     },
@@ -120,8 +110,8 @@
       "id": "1126853",
       "question": "Will Venezuelan crude oil production reach 1.3m barrels per day in 2026?",
       "event": "Will Venezuelan crude oil production reach __ barrels per day in 2026?",
-      "yes": 2.9,
-      "no": 97.1,
+      "yes": 3,
+      "no": 97,
       "volumeUsd": 9176,
       "endDate": "2027-02-28T00:00:00Z",
       "url": "https://polymarket.com/event/will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026"
@@ -130,9 +120,9 @@
       "id": "6974733",
       "question": "Venezuela election scheduled by June 30, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 34,
-      "no": 66,
-      "volumeUsd": 4826,
+      "yes": 32,
+      "no": 68,
+      "volumeUsd": 5740,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
@@ -140,9 +130,9 @@
       "id": "6974734",
       "question": "Venezuela election scheduled by December 31, 2027?",
       "event": "Venezuela presidential election scheduled by...?",
-      "yes": 58.5,
-      "no": 41.5,
-      "volumeUsd": 2911,
+      "yes": 59.5,
+      "no": 40.5,
+      "volumeUsd": 3007,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/venezuela-presidential-election-scheduled-by"
     },
@@ -160,8 +150,8 @@
       "id": "6280845",
       "question": "Will Henrique Capriles win the next Venezuelan presidential election?",
       "event": "Next Venezuelan Presidential Election Winner",
-      "yes": 5.3,
-      "no": 94.7,
+      "yes": 5.4,
+      "no": 94.6,
       "volumeUsd": 420,
       "endDate": "2030-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/next-venezuelan-presidential-election-winner"
@@ -180,31 +170,31 @@
       "id": "8097634",
       "question": "Will Venezuela be The Economist's Country of the Year for 2027?",
       "event": "Economist Country of the Year 2027?",
-      "yes": 17.5,
-      "no": 82.5,
+      "yes": 16.5,
+      "no": 83.5,
       "volumeUsd": 168,
       "endDate": "2028-02-01T04:59:00Z",
       "url": "https://polymarket.com/event/economist-country-of-the-year-2027"
     },
     {
-      "id": "7669028",
-      "question": "Nicolás Maduro released from custody by December 31, 2027?",
-      "event": "Nicolás Maduro released from custody by...?",
-      "yes": 15.5,
-      "no": 84.5,
-      "volumeUsd": 95,
-      "endDate": "2028-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by"
-    },
-    {
       "id": "8090954",
       "question": "Will the next US-Cuba diplomatic meeting take place in Venezuela by June 30, 2027?",
       "event": "Where will the next US-Cuba diplomatic meeting take place?",
-      "yes": 2,
-      "no": 98,
-      "volumeUsd": 86,
+      "yes": 0.6,
+      "no": 99.4,
+      "volumeUsd": 96,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/where-will-the-next-us-cuba-diplomatic-meeting-take-place"
+    },
+    {
+      "id": "7669028",
+      "question": "Nicolás Maduro released from custody by December 31, 2027?",
+      "event": "Nicolás Maduro released from custody by...?",
+      "yes": 15,
+      "no": 85,
+      "volumeUsd": 95,
+      "endDate": "2028-01-01T04:59:00Z",
+      "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by"
     }
   ]
 }
