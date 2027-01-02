@@ -38,7 +38,8 @@
     "004": "Afganistán",
     "414": "Kuwait",
     "634": "Catar",
-    "784": "Emiratos Árabes Unidos"
+    "784": "Emiratos",
+    "368": "Irak"
   },
   "countries": [
     {
@@ -47,12 +48,12 @@
       "type": "Uso de la fuerza",
       "date": "2027-01-01",
       "title": "Nueva ofensiva aérea contra Irán junto con Israel",
-      "summary": "EE. UU. e Israel volvieron a bombardear Irán, tras meses de relativa calma. Trump alega complots iraníes contra él y otros cargos, y el desarrollo de armas químicas. Medios estatales iraníes cifran los muertos en al menos 37; el balance es preliminar.",
+      "summary": "EE. UU. e Israel volvieron a bombardear Irán, tras meses de relativa calma. Trump alega complots iraníes contra él y otros funcionarios, y el desarrollo de armas químicas. Medios iraníes cifran los muertos entre 42 y 49; no hay balance oficial. Trump dio entre un 50 % y un 70 % de probabilidad a que el líder supremo haya muerto; Irán no lo ha confirmado.",
       "attributed": true,
       "affected": [
         {
           "country": "364",
-          "how": "Bombardeos en Teherán, Mashhad y otras zonas, con al menos 37 muertos según medios estatales iraníes."
+          "how": "Bombardeos en gran parte del país. La Media Luna Roja dice que alcanzaron 27 de sus 31 provincias."
         }
       ],
       "beneficiaries": [],
@@ -71,6 +72,21 @@
           "name": "France 24",
           "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
           "type": "prensa"
+        },
+        {
+          "name": "APA",
+          "url": "https://en.apa.az/asia/us-and-israeli-strikes-on-iran-kill-49-injure-109-545813",
+          "type": "prensa"
+        },
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/us-and-israel-attack-iran-again-everything-we-know",
+          "type": "prensa"
+        },
+        {
+          "name": "La Jornada",
+          "url": "https://www.jornada.com.mx/noticia/2027/01/01/mundo/mojtaba-jamenei-lider-supremo-de-iran-fue-blanco-de-ataques-de-eu-e-israel-reportan-medios",
+          "type": "prensa"
         }
       ],
       "updatedAt": "2027-01-02"
@@ -81,7 +97,7 @@
       "type": "Presión diplomática",
       "date": "2026-12-28",
       "title": "Rompe relaciones diplomáticas con Estados Unidos",
-      "summary": "La Habana respondió al ataque estadounidense con la ruptura de relaciones, restablecidas en 2015. Ordenó la salida de los diplomáticos de EE. UU. y suspendió los vuelos de devolución de migrantes. Dentro de la isla, medios opositores informaron de la detención de Manuel Cuesta Morúa y de vigilancia a activistas.",
+      "summary": "La Habana respondió al ataque estadounidense con la ruptura de relaciones, restablecidas en 2015. Ordenó la salida de los diplomáticos de EE. UU. y suspendió los vuelos de devolución de migrantes. Dentro de la isla, medios opositores informaron de la detención de Manuel Cuesta Morúa y de vigilancia a activistas. El vicecanciller Carlos Fernández de Cossío dijo después que es posible un diálogo serio si EE. UU. respeta a Cuba, mientras aumentaba la presencia militar en La Habana.",
       "attributed": true,
       "affected": [
         {
@@ -110,9 +126,14 @@
           "name": "CiberCuba",
           "url": "https://en.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349386-detencion-opositores-vigilancia-policial-cuba-tras",
           "type": "parte interesada"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "862",
@@ -120,7 +141,7 @@
       "type": "Presión diplomática",
       "date": "2026-11-20",
       "title": "Reitera que no reconoce a la CIJ en la disputa por el Esequibo",
-      "summary": "Caracas rechazó el laudo de 1899 y la jurisdicción de la Corte Internacional de Justicia sobre el territorio que administra Guyana. Pide una negociación directa bajo el Acuerdo de Ginebra, que Guyana descarta. No se encontró una operación militar reciente en la zona.",
+      "summary": "Caracas rechazó el laudo de 1899 y la jurisdicción de la Corte Internacional de Justicia sobre el territorio que administra Guyana. Pide una negociación directa bajo el Acuerdo de Ginebra, que Guyana descarta. La Corte no ha anunciado la fecha del fallo; Guyana lo espera en enero. No se encontró una operación militar reciente en la zona.",
       "attributed": true,
       "affected": [
         {
@@ -144,9 +165,19 @@
           "name": "Jamaica Observer",
           "url": "https://www.jamaicaobserver.com/2026/11/21/guyana-rules-talks-venezuela-essequibo/",
           "type": "prensa"
+        },
+        {
+          "name": "Antigua News",
+          "url": "https://antigua.news/2026/12/30/guyana-essequibo-venezuela-icj-ruling-january-nandlall",
+          "type": "prensa"
+        },
+        {
+          "name": "CIJ, caso 171",
+          "url": "https://www.icj-cij.org/case/171",
+          "type": "oficial"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "170",
@@ -258,37 +289,41 @@
     {
       "id": "484",
       "region": "Américas",
-      "type": "Presión económica",
-      "date": "2026-11-27",
-      "title": "Descarta retirar los aranceles a productos chinos",
-      "summary": "La presidenta Sheinbaum dijo que por ahora no los reducirá. México aplica desde enero tasas de hasta el 50 % a países sin tratado comercial y las presenta como política industrial.",
+      "type": "Presión diplomática",
+      "date": "2026-12-28",
+      "title": "Condena el ataque de EE. UU. a Cuba",
+      "summary": "La presidenta Sheinbaum rechazó el bombardeo de La Habana, disputó sus motivos y pidió la intervención de la ONU. Trump le respondió que se ocupe de los problemas de México y dijo que llevará a tierra la lucha antidrogas. Al día siguiente, ella dijo haber hablado con él sobre reanudar los envíos de petróleo a la isla.",
       "attributed": true,
       "affected": [
         {
-          "country": "156",
-          "how": "Sus productos siguen gravados."
-        }
-      ],
-      "beneficiaries": [
-        {
           "country": "840",
-          "why": "La medida responde a su interés en frenar la entrada de productos asiáticos a Norteamérica.",
-          "inferred": true
+          "how": "México rechaza su ataque y pide que cesen las acciones que amenacen la paz."
         }
       ],
+      "beneficiaries": [],
       "sources": [
         {
-          "name": "El Informador",
-          "url": "https://www.informador.mx/economia/sheinbaum-ve-muy-dificil-modificar-aranceles-a-china-busca-exportar-mas-20261127-0091.html",
+          "name": "Reuters, vía Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/state/mexico-condemns-us-strikes-on-cuba-as-texas-leaders-clash/article_4cde5aee-8dc5-588d-ae6d-9478a4613c12.html",
           "type": "prensa"
         },
         {
-          "name": "Excélsior",
-          "url": "https://www.excelsior.com.mx/nacional/sheinbaum-descarta-retirar-reducir-aranceles-china",
+          "name": "NPR",
+          "url": "https://npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "type": "prensa"
+        },
+        {
+          "name": "NewsNation",
+          "url": "https://www.newsnationnow.com/us-news/immigration/border-coverage/trump-raises-prospect-of-land-operations-in-mexico-as-sheinbaum-condemns-us-strikes-on-cuba/",
+          "type": "prensa"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "124",
@@ -333,18 +368,18 @@
       "id": "643",
       "region": "Europa y Rusia",
       "type": "Uso de la fuerza",
-      "date": "2026-12-30",
-      "title": "Ataques a la red eléctrica de Ucrania antes de la tregua de Año Nuevo",
-      "summary": "Los bombardeos nocturnos causaron al menos un muerto y cortes de luz en Kiev y otras nueve regiones, horas antes de una tregua de 48 horas mediada por EE. UU. En Krivói Rog, un apagón dejó a 223 mineros atrapados bajo tierra; el rescate comenzó poco después. Las autoridades ucranianas contaron ocho muertos en el último día, según The Kyiv Independent. La tregua entró en vigor la noche del 30. Ya en vigor, ambas partes se acusaron de violarla y siguieron los combates en el frente. Poco antes, un ataque en la ciudad rusa de Lgov, en Kursk, dejó al menos 18 muertos y 40 heridos, según el gobernador regional, que lo atribuyó a Ucrania; no se encontró una respuesta de Kiev. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
+      "date": "2027-01-02",
+      "title": "Reanuda los bombardeos sobre Ucrania al expirar la tregua",
+      "summary": "En la madrugada del 2 de enero, Rusia lanzó 107 drones y varios misiles, según la Fuerza Aérea ucraniana, que dice haber neutralizado 92 drones. Un impacto en un edificio de viviendas de Sumy dejó al menos 11 heridos, según los servicios de emergencia. La tregua de 48 horas había terminado la noche anterior, con acusaciones mutuas de violaciones. Los ataques forman parte de la invasión iniciada en 2022. Días antes, Putin admitió que un misil ruso entró en Finlandia y lo atribuyó a un fallo técnico.",
       "attributed": true,
       "affected": [
         {
           "country": "804",
-          "how": "Al menos un muerto en los ataques nocturnos y cortes de electricidad en diez regiones, incluida Kiev."
+          "how": "Al menos 11 heridos en Sumy e impactos en varios puntos del país."
         },
         {
           "country": "246",
-          "how": "Derribó un misil de crucero ruso que entró en su espacio aéreo."
+          "how": "Derribó en diciembre un misil de crucero ruso que entró en su espacio aéreo."
         },
         {
           "country": "616",
@@ -360,18 +395,23 @@
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
-          "type": "prensa"
-        },
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine",
-          "type": "prensa"
-        },
-        {
           "name": "Ukrainska Pravda",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070007/",
+          "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/",
+          "type": "prensa"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html",
+          "type": "prensa"
+        },
+        {
+          "name": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2027/01/02/russia-resumes-missile-and-long-range-drone-strikes-hitting-a-sumy-apartment-block-within-an-hour-of-the-us-hailing-new-year-truces-lull-as-a-notable-milestone/",
+          "type": "prensa"
+        },
+        {
+          "name": "Interfax-Ukraine",
+          "url": "https://interfax.com.ua/news/general/1260988.html",
           "type": "prensa"
         },
         {
@@ -393,34 +433,9 @@
           "name": "Defense Mirror",
           "url": "https://defensemirror.com/news/41330/North_Korea_May_Have_Earned__14_4B_from_Arms__Troop_Supply_to_Russia",
           "type": "prensa"
-        },
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-          "type": "prensa"
-        },
-        {
-          "name": "Agencia Anadolu",
-          "url": "https://www.aa.com.tr/en/russia-ukraine-war/18-killed-in-ukrainian-attack-on-town-of-lgov-in-russias-kursk-region/4175872",
-          "type": "prensa"
-        },
-        {
-          "name": "Kyiv Independent, sobre Lgov",
-          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
-          "type": "prensa"
-        },
-        {
-          "name": "Euromaidan Press",
-          "url": "https://euromaidanpress.com/2027/01/01/new-year-truce-halts-long-range-strikes-on-ukraine-but-not-fighting-at-the-front-and-six-civilians-have-died/",
-          "type": "prensa"
-        },
-        {
-          "name": "RFE/RL",
-          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
-          "type": "prensa"
         }
       ],
-      "updatedAt": "2027-01-01"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "804",
@@ -629,64 +644,64 @@
       "id": "392",
       "region": "Asia y Medio Oriente",
       "type": "Presión militar",
-      "date": "2026-12-11",
-      "title": "Prueba en el mar misiles antibuque de largo alcance",
-      "summary": "El Ministerio de Defensa informó de seis lanzamientos del Tipo 12 mejorado cerca de Iwo Jima. No fue un ataque: Tokio presenta su rearme como disuasión. Pekín lo critica como «remilitarización».",
+      "date": "2026-12-25",
+      "title": "Aprueba un presupuesto de defensa récord",
+      "summary": "El Gabinete aprobó un proyecto de unos 82.000 millones de dólares para el año fiscal 2027, con énfasis en drones, ataque furtivo y defensa marítima. Falta la aprobación del Parlamento. Pekín critica el rearme. El 11 de diciembre, Japón había probado misiles antibuque de largo alcance.",
       "attributed": true,
       "affected": [
         {
           "country": "156",
-          "how": "El rearme japonés busca disuadirla, sobre todo en torno a Taiwán."
+          "how": "Su actividad militar es el motivo citado para el aumento."
         }
       ],
       "beneficiaries": [],
       "sources": [
         {
-          "name": "The Defense News",
-          "url": "https://www.thedefensenews.com/news-details/Japan-Completes-Six-Ship-Launched-Tests-of-Upgraded-Type-12-Long-Range-Anti-Ship-Missile/",
+          "name": "USNI News",
+          "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
           "type": "prensa"
         },
         {
-          "name": "Janes",
-          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/japan-moves-upgraded-type-12-missile-towards-development-completion",
+          "name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare/",
           "type": "análisis"
         },
         {
-          "name": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/front/archives/2026/06/30/2003859966",
+          "name": "Inquirer",
+          "url": "https://globalnation.inquirer.net/353828/japan-approves-82-8b-defense-budget-in-response-to-chinas-activities",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "408",
       "region": "Asia y Medio Oriente",
       "type": "Presión militar",
-      "date": "2026-12-16",
-      "title": "Lanza un misil balístico al mar",
-      "summary": "Fue la tercera jornada de lanzamientos en unos siete días, un día después de prometer que ampliaría su arsenal nuclear. Pionyang lo atribuye a amenazas de EE. UU.",
+      "date": "2026-12-29",
+      "title": "Anuncia unidades de misiles intercontinentales en alerta",
+      "summary": "Kim Jong Un dijo que dos nuevas unidades con misiles intercontinentales móviles entrarán en alerta de combate en enero. Días antes, el partido acordó seguir ampliando el arsenal nuclear. No hay verificación independiente de que las unidades estén operativas.",
       "attributed": true,
       "affected": [
         {
-          "country": "410",
-          "how": "Reforzó la vigilancia y declaró estar lista para responder."
+          "country": "840",
+          "how": "Su territorio queda al alcance de este tipo de misiles."
         }
       ],
       "beneficiaries": [],
       "sources": [
         {
-          "name": "U.S. News",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-16/north-korea-again-launches-ballistic-missile-toward-the-sea",
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
           "type": "prensa"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/world/north-korea/north-korea-fires-ballistic-missile-sea-third-weapons-test-week-rcna614885",
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "356",
@@ -757,7 +772,7 @@
       "type": "Uso de la fuerza",
       "date": "2027-01-01",
       "title": "Bombardea Irán junto con EE. UU. y apunta a sus dirigentes",
-      "summary": "Israel atacó mandos militares, lanzaderas de misiles y defensas antiaéreas en Irán, y confirmó que intentó matar al líder supremo, Mojtaba Jamenei, cuya suerte no estaba confirmada. El 1 de enero, ataques israelíes en Gaza mataron además al menos a 18 personas, según responsables sanitarios palestinos.",
+      "summary": "Israel atacó mandos militares, lanzaderas de misiles y defensas antiaéreas en Irán. El Ejército confirmó que atacó al líder supremo, Mojtaba Jamenei, y trata de determinar si murió; Irán no lo ha confirmado. El 1 de enero, ataques israelíes en Gaza mataron además al menos a 18 personas, según responsables sanitarios palestinos.",
       "attributed": true,
       "affected": [
         {
@@ -795,6 +810,11 @@
           "name": "LBC",
           "url": "https://www.lbc.co.uk/article/israel-gaza-strikes-kill-eisenkot-5HjdqBh_2/",
           "type": "prensa"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/es/medio-oriente/20270102-en-directo-israel-confirma-que-atac%C3%B3-al-l%C3%ADder-supremo-iran%C3%AD-y-busca-determinar-si-muri%C3%B3",
+          "type": "prensa"
         }
       ],
       "updatedAt": "2027-01-02"
@@ -805,7 +825,7 @@
       "type": "Uso de la fuerza",
       "date": "2027-01-02",
       "title": "Lanza misiles y drones contra Israel y países del Golfo",
-      "summary": "Irán respondió a los bombardeos de EE. UU. e Israel con oleadas de misiles y drones. La Guardia Revolucionaria afirma haber atacado instalaciones militares en Israel, Arabia Saudita, Emiratos, Catar y Kuwait, sin verificación independiente. Varios países informaron de interceptaciones.",
+      "summary": "Irán respondió a los bombardeos de EE. UU. e Israel con oleadas de misiles y drones. La Guardia Revolucionaria afirma haber atacado bases y otras instalaciones militares en Israel, Arabia Saudita, Emiratos, Catar y Kuwait, sin verificación independiente. Jordania derribó misiles en su espacio aéreo. Además, drones alcanzaron la embajada de EE. UU. en Riad, según diplomáticos occidentales; no hay versión oficial.",
       "attributed": true,
       "affected": [
         {
@@ -850,6 +870,21 @@
           "name": "The Times of Israel",
           "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
           "type": "prensa"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+          "type": "prensa"
+        },
+        {
+          "name": "Ahram Online",
+          "url": "https://english.ahram.org.eg/NewsContent/2/8/587164/World/Region/US-embassy-in-Riyadh-hit-by-drones-Western-diploma.aspx",
+          "type": "prensa"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/drones-strike-us-embassy-in-saudi-capital-riyadh-3-times-diplomats-3235732",
+          "type": "prensa"
         }
       ],
       "updatedAt": "2027-01-02"
@@ -860,7 +895,7 @@
       "type": "Uso de la fuerza",
       "date": "2026-12-28",
       "title": "Bombardeo en el puerto yemení de Moca",
-      "summary": "Las autoridades hutíes dicen que un bombardeo saudí mató al menos a 28 personas; ni Reuters ni AP pudieron verificar la cifra. Un cargo del Gobierno yemení respaldado por Riad afirma que el objetivo eran hutíes armados, no civiles. Forma parte de una campaña aérea que también ha alcanzado Saná. Los hutíes, por su parte, han atacado instalaciones energéticas saudíes.",
+      "summary": "Las autoridades hutíes dicen que un bombardeo saudí mató al menos a 28 personas; ni Reuters ni AP pudieron verificar la cifra. Un cargo del Gobierno yemení respaldado por Riad afirma que el objetivo eran hutíes armados, no civiles. Forma parte de una campaña aérea que también ha alcanzado Saná. Los hutíes, por su parte, han atacado instalaciones energéticas saudíes. El 1 de enero, otro bombardeo atribuido a Riad mató a 11 personas en viviendas de una fábrica de cemento en Amran, según las autoridades hutíes.",
       "attributed": false,
       "affected": [
         {
@@ -889,9 +924,96 @@
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
           "type": "prensa"
+        },
+        {
+          "name": "AP, vía Local 10",
+          "url": "https://local10.com/news/world/2027/01/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news",
+          "type": "prensa"
+        },
+        {
+          "name": "Periskopi",
+          "url": "https://periskopi.com/en/2027/1/reports-toll-strike-yemen-factory-workers-housing",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "887",
+      "region": "Asia y Medio Oriente",
+      "type": "Uso de la fuerza",
+      "date": "2026-12-30",
+      "title": "Los hutíes reivindican ataques contra Arabia Saudita",
+      "summary": "El grupo hutí, que controla Saná, dijo haber atacado una central eléctrica en Riad, los puertos de Yeda y Jazán y el aeropuerto de Abha, en respuesta a los bombardeos saudíes. Riad no ha confirmado esos impactos.",
+      "attributed": true,
+      "affected": [
+        {
+          "country": "682",
+          "how": "Infraestructura eléctrica, portuaria y aérea señalada como objetivo."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "The Times of Israel",
+          "url": "https://timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia",
+          "type": "prensa"
+        },
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia",
+          "type": "prensa"
+        },
+        {
+          "name": "WOL",
+          "url": "https://www.wol.com/2026/12/30/houthis-claim-four-attacks-on-saudi-infrastructure-vow-to-continue-strikes/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "368",
+      "region": "Asia y Medio Oriente",
+      "type": "Uso de la fuerza",
+      "date": "2027-01-02",
+      "title": "Bombardeos contra milicias y drones contra la embajada de EE. UU.",
+      "summary": "Ataques aéreos contra las Fuerzas de Movilización Popular, cercanas a Irán, dejaron al menos 10 muertos, según las milicias. Drones atacaron además la embajada de EE. UU. en Bagdad y el aeropuerto de Erbil. No consta quién lo hizo: la alianza chií en el poder culpa a EE. UU. e Israel, que no han reconocido operaciones en Irak. El primer ministro condenó los bombardeos.",
+      "attributed": false,
+      "affected": [
+        {
+          "country": "368",
+          "how": "Al menos 10 muertos y 10 heridos, según las milicias."
+        },
+        {
+          "country": "840",
+          "how": "Su embajada en Bagdad fue atacada con drones."
+        }
+      ],
+      "beneficiaries": [],
+      "sources": [
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces",
+          "type": "prensa"
+        },
+        {
+          "name": "Rudaw",
+          "url": "https://rudaw.net/english/categories/iraq/1080875/iraqi-pm-condemns-deadly-strikes-vows-iraq-will-not-become-battleground-for-settling",
+          "type": "prensa"
+        },
+        {
+          "name": "964media",
+          "url": "https://en.964media.com/58079/",
+          "type": "prensa"
+        },
+        {
+          "name": "News of Bahrain",
+          "url": "https://www.newsofbahrain.com/en/article/five-drone-attacks-target-us-embassy-in-baghdad-erbil-airport-hit-four-times",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
     }
   ]
 }

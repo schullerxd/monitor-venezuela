@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29",
-  "summary": "Washington y Caracas restablecieron relaciones en marzo. El programa de sanciones sigue vigente, con licencias generales que autorizan actividades concretas.",
+  "updatedAt": "2027-01-02",
+  "summary": "Washington y Caracas restablecieron relaciones en marzo. EE. UU. dice esperar elecciones tras la renovación del Tribunal Supremo y del Consejo Electoral. El programa de sanciones sigue vigente, con licencias generales que autorizan actividades concretas.",
   "sanctions": [
     {
       "id": "programa",
@@ -392,7 +392,7 @@
       "date": "2026-12-28",
       "category": "Diplomacia",
       "title": "Caracas no se pronuncia sobre el ataque de EE. UU. a Cuba",
-      "summary": "Al 29 de diciembre, ni Delcy Rodríguez ni la Cancillería habían emitido una declaración pública. El embajador cubano en Caracas afirma que el Gobierno le transmitió su condena y que espera un pronunciamiento oficial.",
+      "summary": "Al 29 de diciembre, ni Delcy Rodríguez ni la Cancillería habían emitido una declaración pública. Ella tampoco lo mencionó en su mensaje de fin de año. El embajador cubano en Caracas afirma que el Gobierno le transmitió su condena y que espera un pronunciamiento oficial.",
       "sources": [
         {
           "name": "TalCual",
@@ -408,9 +408,59 @@
           "name": "El Nacional",
           "url": "https://www.elnacional.com/2026/12/embajador-de-cuba-sobre-la-posicion-de-delcy-rodriguez-tras-el-ataque-de-ee-uu-por-supuesto-que-es-de-condena/",
           "type": "prensa"
+        },
+        {
+          "name": "Naiz",
+          "url": "https://www.naiz.eus/info/noticia/20270101/delcy-rodriguez-no-menciona-el-secuestro-de-maduro-ni-el-ataque-a-cuba-en-fin-de-ano",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "tps-corte",
+      "date": "2026-12-11",
+      "category": "Migración",
+      "title": "La Corte Suprema frena la restitución del TPS",
+      "summary": "La jueza Elena Kagan suspendió de forma provisional un fallo que habría devuelto la protección temporal a unos 600.000 venezolanos. No es una decisión sobre el fondo del caso.",
+      "sources": [
+        {
+          "name": "U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-11/supreme-court-maintains-trump-decision-to-end-venezuelan-deportation-protections-for-now",
+          "type": "prensa"
+        },
+        {
+          "name": "MundoNow",
+          "url": "https://www.mundonow.com/en/supreme-court-pauses-venezuela-tps-ruling/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "rubio-vacancia",
+      "date": "2026-12-16",
+      "category": "Diplomacia",
+      "title": "Rubio espera que Rodríguez declare la vacancia",
+      "summary": "El secretario de Estado dijo que, con un nuevo Tribunal Supremo y un nuevo Consejo Electoral, EE. UU. espera que se declare la vacancia de la presidencia. Eso abriría un plazo de seis meses para votar. No hay un calendario acordado.",
+      "sources": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-las-elecciones-en-venezuela-nuestra-expectativa-es-que-delcy-declare-la-vacancia-nid17122026/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/16/marco-rubio-espera-que-delcy-rodriguez-declare-la-vacancia-y-haya-presidenciales-con-nuevo-cne-video/",
+          "type": "prensa"
+        },
+        {
+          "name": "NTN24",
+          "url": "https://www.ntn24.com/noticias-actualidad/nuestra-expectativa-es-que-delcy-declare-la-vacancia-de-la-presidencia-que-determinara-elecciones-en-6-meses-marco-rubio-674411",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
     }
   ]
 }

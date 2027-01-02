@@ -1,6 +1,6 @@
 {
   "updatedAt": "2027-01-02",
-  "summary": "Venezuela empieza 2027 con un gobierno encargado, un diálogo centrado en renovar el Tribunal Supremo y sin fecha oficial para la elección presidencial.",
+  "summary": "Venezuela empieza 2027 con un gobierno encargado, más de 200 presos políticos excarcelados tras el indulto de diciembre, el nuevo Tribunal Supremo pendiente y sin fecha oficial para la elección presidencial.",
   "actors": [
     {
       "id": "ejecutivo",
@@ -47,7 +47,7 @@
       "name": "Tribunal Supremo de Justicia",
       "holder": "32 magistrados principales por designar",
       "status": "Renovación pendiente",
-      "summary": "El 28 de diciembre, el Comité de Postulaciones entregó al Poder Ciudadano una lista de 680 aspirantes. Antes excluyó a 128 de los 274 impugnados. La Asamblea Nacional hará la designación final.",
+      "summary": "El 28 de diciembre, el Comité de Postulaciones entregó al Poder Ciudadano una lista de 680 aspirantes, tras excluir a 128 de los 274 impugnados. La Asamblea Nacional prevé hacer la designación final en enero.",
       "sources": [
         {
           "name": "Noticia al Minuto",
@@ -63,9 +63,19 @@
           "name": "El Diario",
           "url": "https://eldiario.com/2026/12/18/exclusion-aspirantes-judiciales/",
           "type": "prensa"
+        },
+        {
+          "name": "Al Navío",
+          "url": "https://alnavio.es/asamblea-nacional-designara-a-los-nuevos-magistrados-del-tsj-en-enero-de-2027/",
+          "type": "prensa"
+        },
+        {
+          "name": "Noticia al Minuto, sobre el plazo",
+          "url": "https://noticiaalminuto.com/an-designara-en-enero-2027-nuevos-magistrados-del-tsj/",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "cne",
@@ -92,7 +102,7 @@
       "name": "Oposición en la mesa de diálogo",
       "holder": "Delegación de la Asamblea Nacional de 2015",
       "status": "En negociación",
-      "summary": "Negocia con el gobierno encargado desde agosto. La quinta ronda se instaló el 16 de diciembre.",
+      "summary": "Negocia con el gobierno encargado desde agosto. Su jefa, Dinorah Figuera, afirma que el nuevo Tribunal Supremo se designará a comienzos de 2027.",
       "sources": [
         {
           "name": "El Diario",
@@ -103,9 +113,14 @@
           "name": "Extra",
           "url": "https://www.extra.ec/noticia/mundo/maria-corina-machado-reaparece-en-caracas-y-respalda-el-dialogo-en-venezuela-166553.html",
           "type": "prensa"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2027/01/01/dinorah-figuera-aseguro-que-la-designacion-del-nuevo-tsj-se-concretara-a-comienzos-de-2027/",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "machado",
@@ -127,6 +142,31 @@
         {
           "name": "Contrapunto",
           "url": "https://contrapunto.com/nacional/politica/maria-corina-machado-convoco-a-una-movilizacion-el-23ene-para-exigir-fecha-de-la-eleccion-presidencial/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "maduro",
+      "name": "Nicolás Maduro",
+      "holder": "Expresidente, detenido en Nueva York",
+      "status": "Pendiente de juicio",
+      "summary": "Capturado por fuerzas de EE. UU. el 3 de enero de 2026. Enfrenta cargos de narcoterrorismo, tráfico de cocaína y armas y, desde octubre, de conspiración para cometer tortura. Se declara no culpable. El juicio está fijado para el 1 de junio de 2027.",
+      "sources": [
+        {
+          "name": "Jurist",
+          "url": "https://www.jurist.org/news/2026/07/new-york-court-sets-june-1-trial-date-for-venezuelan-president-nicolas-maduro/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/10/08/que-dice-la-acusacion-de-eeuu-contra-nicolas-maduro-y-cilia-flores-por-tortura-y-violaciones-de-los-ddhh/",
+          "type": "prensa"
+        },
+        {
+          "name": "Telemundo",
+          "url": "https://www.telemundo47.com/noticias/local/nicolas-maduro-cilia-flores-comparecen-corte-ny-cargos-tortura/2660316/",
           "type": "prensa"
         }
       ],
@@ -157,29 +197,92 @@
       "id": "fmi",
       "counterpart": "Fondo Monetario Internacional",
       "status": "Sin programa",
-      "summary": "A octubre de 2026 no constaba una solicitud de financiamiento; se evaluaba una presencia técnica.",
+      "summary": "Reanudó relaciones con Venezuela en abril de 2026 y confirmó que abrirá una oficina en Caracas en el primer semestre de 2027. En mayo dijo que el país no había pedido financiamiento.",
       "sources": [
         {
           "name": "Venezuela Debt Restructuring Tracker",
           "url": "https://venezuelarestructuring.com/venezuela-debt-restructuring-tracker",
           "type": "análisis"
+        },
+        {
+          "name": "FMI, 14 de mayo de 2026",
+          "url": "https://www.imf.org/en/news/articles/2026/05/14/tr051426-imf-regular-briefing-may-14-2026",
+          "type": "oficial"
+        },
+        {
+          "name": "El Espectador",
+          "url": "https://www.elespectador.com/economia/fmi-abrira-una-oficina-en-venezuela-en-2027-y-ampliara-su-cooperacion-con-caracas/",
+          "type": "prensa"
+        },
+        {
+          "name": "El Pitazo",
+          "url": "https://elpitazo.net/politica/fmi-instalara-oficina-en-caracas-en-2027-tras-reanudar-su-relacion-con-venezuela/",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "onu",
-      "counterpart": "Expertos de la ONU",
+      "counterpart": "ONU · Derechos humanos",
       "status": "Seguimiento",
-      "summary": "Pidieron que la ley de amnistía alcance a todas las víctimas de enjuiciamiento ilegal y se base en la justicia transicional.",
+      "summary": "En octubre, el Consejo de Derechos Humanos prorrogó dos años la misión de determinación de hechos y el mandato del Alto Comisionado. En diciembre, Volker Türk destacó más de mil excarcelaciones y dijo que cientos siguen detenidos arbitrariamente.",
       "sources": [
         {
-          "name": "ACNUDH",
-          "url": "https://www.ohchr.org/es/press-releases/2026/02/venezuelas-amnesty-law-must-apply-all-unlawfully-prosecuted-victims-and-be",
-          "type": "oficial"
+          "name": "TalCual",
+          "url": "https://talcualdigital.com/noticias/onu-extiende-trabajo-de-la-mision-y-la-oficina-del-alto-comisionado-sobre-venezuela/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/09/volker-turk-recordo-que-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "ue",
+      "counterpart": "Unión Europea",
+      "status": "Sanciones prorrogadas",
+      "summary": "Extendió hasta el 31 de enero de 2027 las sanciones y el embargo de armas, que vencían el 10. Las medidas individuales alcanzan a unas 70 personas, entre ellas Delcy Rodríguez.",
+      "sources": [
+        {
+          "name": "El Nacional",
+          "url": "https://www.elnacional.com/2026/12/la-union-europea-prorroga-hasta-el-31-de-enero-de-2027-las-sanciones-contra-delcy-rodriguez/",
+          "type": "prensa"
+        },
+        {
+          "name": "Correo del Caroní",
+          "url": "https://correodelcaroni.com/pais-politico/union-europea-prorroga-hasta-el-31-de-enero-de-2027-las-sanciones-contra-delcy-rodriguez/",
+          "type": "prensa"
+        },
+        {
+          "name": "Analítica",
+          "url": "https://www.analitica.com/actualidad-internacional/ue-prorroga-hasta-enero-las-sanciones-contra-venezuela/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "cij",
+      "counterpart": "Corte Internacional de Justicia",
+      "status": "Fallo pendiente",
+      "summary": "Las audiencias sobre el Esequibo terminaron el 11 de mayo. La Corte no ha anunciado la fecha del fallo; Guyana lo espera en enero. Venezuela no reconoce su jurisdicción.",
+      "sources": [
+        {
+          "name": "CIJ, caso 171",
+          "url": "https://www.icj-cij.org/case/171",
+          "type": "oficial"
+        },
+        {
+          "name": "Antigua News",
+          "url": "https://antigua.news/2026/12/30/guyana-essequibo-venezuela-icj-ruling-january-nandlall",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
     }
   ],
   "timeline": [
@@ -365,6 +468,66 @@
         {
           "name": "Pauta",
           "url": "https://www.pauta.cl/actualidad/2027/01/01/comienza-el-ano-de-la-liberacion-machado-convoca-a-nuevas-manifestaciones-por-elecciones-en-venezuela.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "indulto",
+      "date": "2026-12-14",
+      "category": "Derechos humanos",
+      "title": "Delcy Rodríguez indulta a más de mil personas",
+      "summary": "El decreto alcanza a procesados y condenados por hechos políticos, incluidos militares. Foro Penal había verificado 249 excarcelaciones al 22 de diciembre y calculaba que quedaban 94 presos políticos. Organizaciones de derechos humanos pidieron publicar la lista completa.",
+      "sources": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/delcy-rodriguez-firmo-un-decreto-para-indultar-a-mas-de-1000-presos-politicos-reconciliacion-nid14122026/",
+          "type": "prensa"
+        },
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/militares-estan-entre-los-primeros-liberados-por-indulto-de-delcy-rodriguez-que-reconoce-fallas-en-el-sistema-judicial/",
+          "type": "prensa"
+        },
+        {
+          "name": "La Patilla",
+          "url": "https://lapatilla.com/2026/12/22/foro-penal-249-excarcelaciones-presos-politicos-indulto/",
+          "type": "prensa"
+        },
+        {
+          "name": "Foro Penal",
+          "url": "https://foropenal.com/articulo/foro-penal-contabiliza-249-excarcelaciones-de-presos-politicos-tras-indultos",
+          "type": "análisis"
+        },
+        {
+          "name": "La Silla Rota",
+          "url": "https://lasillarota.com/mundo/2026/12/15/dudas-en-venezuela-sobre-el-indulto-a-presos-politicos-541816.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "acreedores",
+      "date": "2026-12-16",
+      "category": "Deuda",
+      "title": "Los acreedores piden negociar la deuda",
+      "summary": "Un comité de 54 instituciones, con unos 26.300 M USD en bonos (cerca del 41 % del valor nominal), pide abrir conversaciones. Las sanciones de EE. UU. aún impiden negociar directamente.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/es/minuto-a-minuto/20261217-un-grupo-de-acreedores-de-venezuela-abierto-a-negociar-la-reestructuraci%C3%B3n-de-la-deuda-externa",
+          "type": "prensa"
+        },
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/los-acreedores-de-venezuela-con-bonos-de-us26000-millones-solicitan-negociaciones-sobre-la-deuda/",
+          "type": "prensa"
+        },
+        {
+          "name": "The Rio Times",
+          "url": "https://www.riotimesonline.com/venezuela-bondholders-press-debt-talks-2026/",
           "type": "prensa"
         }
       ],

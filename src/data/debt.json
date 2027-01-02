@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25",
-  "summary": "El Gobierno publicó en noviembre su primer balance completo desde el impago de 2017. La cifra incluye deuda entre entidades públicas, por lo que supera a las estimaciones de deuda externa.",
+  "updatedAt": "2027-01-02",
+  "summary": "El Gobierno publicó en noviembre su primer balance completo desde el impago de 2017 y los acreedores piden negociar. La cifra oficial incluye deuda entre entidades públicas. La inflación se ha moderado, pero sigue muy alta, y el bolívar perdió más de dos tercios de su valor en 2026.",
   "indicators": [
     {
       "id": "total",
@@ -62,6 +62,97 @@
         }
       ],
       "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "inflacion",
+      "label": "Inflación interanual",
+      "value": "306,8 %",
+      "note": "A noviembre de 2026, según el BCV. La mensual fue de 3,7 %, la menor en 26 meses, y la acumulada del año, de 258,2 %.",
+      "sources": [
+        {
+          "name": "El Universal",
+          "url": "https://www.eluniversal.com/economia/246538/bcv-reporta-inflacion-de-37-en-noviembre-la-cifra-mas-baja-en-26-meses",
+          "type": "prensa"
+        },
+        {
+          "name": "Finanzas Digital",
+          "url": "https://finanzasdigital.com/inflacion-venezuela-noviembre-2026/",
+          "type": "prensa"
+        },
+        {
+          "name": "Descifrado",
+          "url": "https://www.descifrado.com/2026/12/02/bcv-reporta-una-inflacion-de-37-en-noviembre-y-un-acumulado-de-25823-en-lo-que-va-de-2026/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "cambio",
+      "label": "Dólar oficial (BCV)",
+      "value": "950,65 Bs",
+      "note": "Al 30 de diciembre de 2026. Subió 218,9 % en el año y el bolívar perdió 68,6 % de su valor.",
+      "sources": [
+        {
+          "name": "El Pitazo",
+          "url": "https://elpitazo.net/economia/dolar-oficial-subio-2189-en-2026-y-cierra-el-ano-en-950-bolivares/",
+          "type": "prensa"
+        },
+        {
+          "name": "Efecto Cocuyo",
+          "url": "https://efectococuyo.com/economia/dolar-bcv-supera-los-bs-950-a-dos-dias-de-finalizar-2026-y-acumula-un-alza-de-mas-de-218/",
+          "type": "prensa"
+        },
+        {
+          "name": "Finanzas Digital",
+          "url": "https://finanzasdigital.com/el-bolivar-pierde-valor-frente-al-dolar-2026/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "petroleo",
+      "label": "Producción de petróleo",
+      "value": "1,15 M barriles/día",
+      "note": "Noviembre de 2026, según las fuentes secundarias de la OPEP. El Gobierno reportó 1,25 millones.",
+      "sources": [
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/produccion-petrolera-de-venezuela-cae-a-114-millones-de-bpd-segun-opep-mientras-pdvsa-reporta-un-aumento/",
+          "type": "prensa"
+        },
+        {
+          "name": "Banca y Negocios",
+          "url": "https://www.bancaynegocios.com/con-fuerte-caida-de-precios-venezuela-reporto-a-la-opep-produccion-de-1-247-000-barriles-diarios-en-noviembre/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "salario",
+      "label": "Salario mínimo",
+      "value": "130 Bs",
+      "note": "Sin cambios desde 2022. Con bonos, que no cuentan para prestaciones, el ingreso ronda los 240 USD al mes. Para 2027 se anunciaron ajustes trimestrales, sin monto.",
+      "sources": [
+        {
+          "name": "Verifica Venezuela",
+          "url": "https://verificavenezuela.org/noticia/delcy-anuncio-aumento-del-salario-minimo-para-enero-es-enganoso-ofrecio-mejoras-salariales-en-2027-sin-dar-cifra-fecha-ni-monto",
+          "type": "análisis"
+        },
+        {
+          "name": "El Pitazo",
+          "url": "https://elpitazo.net/economia/salario-minimo-y-bonos-que-dijo-jorge-rodriguez-sobre-los-ingresos-para-2027/",
+          "type": "prensa"
+        },
+        {
+          "name": "Noticia al Minuto",
+          "url": "https://noticiaalminuto.com/el-aumento-salarial-anunciado-para-2027-mas-dudas-que-certezas-y-mas-resignacion-que-esperanza-que-dice-la-gente/",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
     }
   ],
   "charts": [
@@ -176,7 +267,7 @@
       "name": "Bonos soberanos",
       "amount": "65.000 M USD",
       "status": "En impago",
-      "summary": "En impago desde 2017. Aún no hay oferta de canje ni condiciones publicadas.",
+      "summary": "En impago desde 2017. El 16 de diciembre, un comité con cerca del 41 % de los bonos pidió abrir negociaciones. Aún no hay oferta de canje y las sanciones impiden negociar directamente.",
       "sources": [
         {
           "name": "NewsBase",
@@ -187,9 +278,19 @@
           "name": "Intelligence Report",
           "url": "https://intelligencereport.org/2026/11/26/venezuela-debt-restructuring-237-billion/",
           "type": "análisis"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/es/minuto-a-minuto/20261217-un-grupo-de-acreedores-de-venezuela-abierto-a-negociar-la-reestructuraci%C3%B3n-de-la-deuda-externa",
+          "type": "prensa"
+        },
+        {
+          "name": "The Rio Times",
+          "url": "https://www.riotimesonline.com/venezuela-bondholders-press-debt-talks-2026/",
+          "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "pdvsa",
@@ -253,30 +354,40 @@
       "name": "Apelación de la venta",
       "court": "Tribunal de Apelaciones del Tercer Circuito",
       "status": "Sin fallo conocido",
-      "summary": "Venezuela, Gold Reserve y otras partes impugnan la orden de venta. En la vista oral se discutió si el precio era insuficiente.",
+      "summary": "Venezuela, Gold Reserve y otras partes impugnan la orden de venta. En la vista oral del 21 de octubre se discutió si el precio era insuficiente. No consta fallo.",
       "sources": [
         {
           "name": "Courthouse News",
           "url": "https://www.courthousenews.com/venezuela-gold-miners-contest-refiners-parent-sale-at-third-circuit/",
           "type": "prensa"
+        },
+        {
+          "name": "Sovereign Creditor Review",
+          "url": "https://www.sovereigncreditorreview.com/the-daily-docket-friday-23-october-citgo-appeal-awaits-ruling-licence-still-needed/",
+          "type": "análisis"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "gold-reserve",
       "name": "Moción de Gold Reserve",
       "court": "Tribunal federal de Delaware",
       "status": "En trámite",
-      "summary": "El 30 de noviembre de 2026 pidió anular o modificar la orden y presentó una propuesta de 12.100 M USD. Su réplica se anunció el 21 de diciembre.",
+      "summary": "El 30 de noviembre de 2026 pidió anular o modificar la orden y presentó una propuesta de 12.100 M USD. Amber Energy y otros acreedores se oponen. La empresa presentó su réplica en diciembre; no consta fecha de decisión.",
       "sources": [
         {
           "name": "Gold Reserve (comunicado)",
           "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-gold-reserve-files-reply-in-support-of-rule-60-motion-in-citgo-sale-proceedings",
           "type": "parte interesada"
+        },
+        {
+          "name": "Gold Reserve (respuestas a la moción)",
+          "url": "https://www.marketminute.com/article/bizwire-2026-12-15-gold-reserve-provides-update-on-responses-filed-to-its-rule-60-motion-new-121-billion-bid-in-citgo-sale-proceedings",
+          "type": "parte interesada"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
     }
   ]
 }
