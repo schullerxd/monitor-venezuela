@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "summary": "Elige un país para ver la noticia reciente más grave en la que está implicado, a quién afecta y a quién beneficia.",
   "names": {
     "124": "Canadá",
@@ -35,58 +35,45 @@
     "887": "Yemen",
     "076": "Brasil",
     "032": "Argentina",
-    "004": "Afganistán"
+    "004": "Afganistán",
+    "414": "Kuwait",
+    "634": "Catar",
+    "784": "Emiratos Árabes Unidos"
   },
   "countries": [
     {
       "id": "840",
       "region": "Américas",
       "type": "Uso de la fuerza",
-      "date": "2026-12-28",
-      "title": "Ataque aéreo contra objetivos militares en La Habana",
-      "summary": "Fuerzas de EE. UU. bombardearon almacenes militares y un astillero naval en La Habana. Washington afirma que alojaban drones; Cuba niega tener armas ofensivas contra territorio estadounidense. Rusia, China, México y Brasil condenaron el ataque; Colombia y Argentina lo respaldaron.",
+      "date": "2027-01-01",
+      "title": "Nueva ofensiva aérea contra Irán junto con Israel",
+      "summary": "EE. UU. e Israel volvieron a bombardear Irán, tras meses de relativa calma. Trump alega complots iraníes contra él y otros cargos, y el desarrollo de armas químicas. Medios estatales iraníes cifran los muertos en al menos 37; el balance es preliminar.",
       "attributed": true,
       "affected": [
         {
-          "country": "192",
-          "how": "Instalaciones militares dañadas y un herido, según el Gobierno cubano."
+          "country": "364",
+          "how": "Bombardeos en Teherán, Mashhad y otras zonas, con al menos 37 muertos según medios estatales iraníes."
         }
       ],
-      "beneficiaries": [
-        {
-          "country": "840",
-          "why": "Reducir la cooperación militar de La Habana con China y Rusia sería una ganancia estratégica para Washington, según un análisis.",
-          "inferred": false
-        }
-      ],
+      "beneficiaries": [],
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-          "type": "prensa"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
           "type": "prensa"
         },
         {
-          "name": "Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/28/russia-china-condemn-us-strike-cuba-argentina-colombia-cheer/",
+          "name": "CNN",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
           "type": "prensa"
         },
         {
-          "name": "Local 10",
-          "url": "https://www.local10.com/news/world/2026/12/28/diaz-canel-reports-1-injured-during-us-strike-in-havana/",
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
           "type": "prensa"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/us-strikes-cuba-what-washington-wants-what-comes-next-and-what-to-watch-5104429",
-          "type": "análisis"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "192",
@@ -165,35 +152,35 @@
       "id": "170",
       "region": "Américas",
       "type": "Uso de la fuerza",
-      "date": "2026-12-27",
-      "title": "Bombardea una carretera atribuida a disidencias de las FARC",
-      "summary": "El presidente De la Espriella ordenó atacar una vía de unos 14 kilómetros en el Naya, entre Cauca y Valle. Según el Gobierno, servía para el tráfico de cocaína y la minería ilegal. No se encontró un balance de víctimas ni una acción reciente contra otro país.",
+      "date": "2027-01-01",
+      "title": "Bombardea a un grupo armado en La Guajira, con decenas de muertos",
+      "summary": "La Fuerza Aérea atacó de madrugada a las Autodefensas Conquistadoras de la Sierra Nevada. El presidente De la Espriella cifró los muertos en al menos 31, en un balance preliminar del Gobierno.",
       "attributed": true,
       "affected": [
         {
           "country": "170",
-          "how": "Ataque dentro de su propio territorio, en una zona con comunidades rurales."
+          "how": "Al menos 31 muertos en su propio territorio, según el Gobierno."
         }
       ],
       "beneficiaries": [],
       "sources": [
         {
-          "name": "Vanguardia",
-          "url": "https://vanguardia.com/colombia/2026/12/27/presidente-ordena-bombardear-via-ilegal-de-las-disidencias-en-el-naya-cauca",
+          "name": "CNN en Español",
+          "url": "https://cnnespanol.cnn.com/2027/01/01/colombia/espriella-bombardeo-ola-violencia-atentados-orix",
           "type": "prensa"
         },
         {
-          "name": "El Tiempo",
-          "url": "https://www.eltiempo.com/colombia/cali/hoy-esa-peticion-comienza-a-hacerse-realidad-gobernadora-dilian-francisca-toro-celebra-bombardeo-en-el-naya-3612132",
+          "name": "Semana",
+          "url": "https://semana.com/nacion/barranquilla/articulo/abelardo-de-la-espriella-confirma-que-bombardeo-en-la-guajira-deja-preliminarmente-29-muertos/202743",
           "type": "prensa"
         },
         {
-          "name": "El Nacional",
-          "url": "https://www.elnacional.com/2026/12/de-la-espriella-ordeno-bombardear-una-carretera-presuntamente-construida-por-disidencias/",
+          "name": "Infobae",
+          "url": "https://www.infobae.com/america/the-new-york-times/2027/01/02/hay-al-menos-31-muertos-en-un-ataque-aereo-a-paramilitares-en-colombia/",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "076",
@@ -768,41 +755,35 @@
       "id": "376",
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
-      "date": "2026-12-26",
-      "title": "Mata al jefe militar de Hezbolá cerca de Beirut",
-      "summary": "El ataque a un edificio de viviendas mató a Mohammad Ali Sharaf y a otras dos personas. Al día siguiente hubo más bombardeos en el valle de la Becá. Israel alega una amenaza inmediata; Líbano denuncia una violación de su soberanía. El 1 de enero, ataques israelíes en Gaza mataron al menos a nueve personas, según responsables sanitarios palestinos; otros recuentos llegan a 14. Israel afirma que atacó a milicianos de Hamás.",
+      "date": "2027-01-01",
+      "title": "Bombardea Irán junto con EE. UU. y apunta a sus dirigentes",
+      "summary": "Israel atacó mandos militares, lanzaderas de misiles y defensas antiaéreas en Irán, y confirmó que intentó matar al líder supremo, Mojtaba Jamenei, cuya suerte no estaba confirmada. El 1 de enero, ataques israelíes en Gaza mataron además al menos a 18 personas, según responsables sanitarios palestinos.",
       "attributed": true,
       "affected": [
         {
-          "country": "422",
-          "how": "Tres muertos en el ataque y nuevos bombardeos."
+          "country": "364",
+          "how": "Ataques contra mandos e instalaciones militares."
         },
         {
           "country": "275",
-          "how": "Al menos nueve muertos en Gaza el 1 de enero, según responsables sanitarios palestinos."
+          "how": "Al menos 18 muertos en Gaza el 1 de enero, según responsables sanitarios palestinos."
         }
       ],
-      "beneficiaries": [
-        {
-          "country": "376",
-          "why": "Debilita el mando militar de Hezbolá, aunque eleva el riesgo de represalias.",
-          "inferred": true
-        }
-      ],
+      "beneficiaries": [],
       "sources": [
         {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
+          "type": "prensa"
+        },
+        {
+          "name": "L'Orient-Le Jour",
+          "url": "https://today.lorientlejour.com/article/1559357/us-israel-strike-iran-explosions-heard-in-tehran-isfahan-and-mashhad-live.html",
+          "type": "prensa"
+        },
+        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
-          "type": "prensa"
-        },
-        {
-          "name": "Hürriyet Daily News",
-          "url": "https://www.hurriyetdailynews.com/israel-steps-up-strikes-in-lebanon-after-killing-hezbollah-commander-231081",
-          "type": "prensa"
-        },
-        {
-          "name": "U.S. News",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
           "type": "prensa"
         },
         {
@@ -811,128 +792,67 @@
           "type": "prensa"
         },
         {
-          "name": "U.S. News, sobre Gaza el 1 de enero",
-          "url": "https://www.usnews.com/news/world/articles/2027-01-01/israeli-strikes-kill-14-palestinians-and-other-mideast-news",
-          "type": "prensa"
-        },
-        {
-          "name": "RTÉ",
-          "url": "https://rte.ie/news/2027/0101/1604450-gaza-middle-east",
+          "name": "LBC",
+          "url": "https://www.lbc.co.uk/article/israel-gaza-strikes-kill-eisenkot-5HjdqBh_2/",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2027-01-01"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "364",
       "region": "Asia y Medio Oriente",
       "type": "Uso de la fuerza",
-      "date": "2026-12-31",
-      "title": "Buques alcanzados en Ormuz, con un marinero muerto y desaparecidos",
-      "summary": "Entre el 28 y el 29 de diciembre, varios buques fueron alcanzados en el estrecho y cerca de la costa de Omán. India confirmó la muerte de un marinero indio del granelero Ocean Freedom, atacado el día 28. El 31, un proyectil alcanzó el petrolero Al Faya cuando se dirigía a cruzar el estrecho; según el ministro indio de Navegación, faltan tres tripulantes, dos de ellos indios. No consta quién lo hizo. El organismo marítimo británico (UKMTO) habla de proyectiles de origen desconocido. Irán sostiene que algunos barcos chocaron con minas en rutas que no había autorizado. Su ejército afirma que 13 barcos chocaron con minas en las dos últimas noches del año, sin verificación independiente.",
-      "attributed": false,
+      "date": "2027-01-02",
+      "title": "Lanza misiles y drones contra Israel y países del Golfo",
+      "summary": "Irán respondió a los bombardeos de EE. UU. e Israel con oleadas de misiles y drones. La Guardia Revolucionaria afirma haber atacado instalaciones militares en Israel, Arabia Saudita, Emiratos, Catar y Kuwait, sin verificación independiente. Varios países informaron de interceptaciones.",
+      "attributed": true,
       "affected": [
         {
-          "country": "512",
-          "how": "Varios de los ataques ocurrieron junto a su costa."
+          "country": "376",
+          "how": "Salvas de misiles balísticos que obligaron a buscar refugio en gran parte del país."
         },
         {
-          "country": "156",
-          "how": "Es el mayor comprador del petróleo que cruza el estrecho."
+          "country": "682",
+          "how": "Dice haber interceptado misiles balísticos dirigidos a Al Kharj."
         },
         {
-          "country": "356",
-          "how": "Un marinero muerto y dos desaparecidos. Antes de la guerra, cerca de la mitad del crudo que importaba pasaba por el estrecho."
+          "country": "414",
+          "how": "Sus defensas antiaéreas respondieron a ataques con misiles."
         },
         {
-          "country": "410",
-          "how": "Antes de la guerra, alrededor del 68 % de su crudo importado pasaba por allí."
+          "country": "634",
+          "how": "Interceptó ataques aéreos; un primer balance no registra víctimas en zonas residenciales."
         },
         {
-          "country": "392",
-          "how": "Importa de Oriente Medio casi todo su crudo, en gran parte por esta ruta."
+          "country": "784",
+          "how": "Figura entre los objetivos que declara la Guardia Revolucionaria."
         }
       ],
-      "beneficiaries": [
-        {
-          "country": "643",
-          "why": "Habría ganado unos 31.000 millones de euros adicionales en seis meses por el alza de precios, según CREA.",
-          "inferred": false
-        },
-        {
-          "country": "840",
-          "why": "Sus exportadores de gas natural licuado venden más caro, según un análisis.",
-          "inferred": false
-        }
-      ],
+      "beneficiaries": [],
       "sources": [
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235",
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968",
           "type": "prensa"
         },
         {
-          "name": "GMA News",
-          "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/",
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
           "type": "prensa"
         },
         {
-          "name": "Oneindia",
-          "url": "https://www.oneindia.com/india/mea-condemns-strait-of-hormuz-ship-attack-after-indian-seafarer-dies-16-others-safe-8303595.html",
+          "name": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/667396/world/iran-attacks-seven-countries-following-renewed-us-israeli-strikes",
           "type": "prensa"
         },
         {
-          "name": "The Rio Times",
-          "url": "https://www.riotimesonline.com/indian-sailor-killed-drone-attack-antigua-flagged-ship-ocean-freedom",
-          "type": "prensa"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html",
-          "type": "prensa"
-        },
-        {
-          "name": "Dawn",
-          "url": "https://www.dawn.com/news/1919557",
-          "type": "prensa"
-        },
-        {
-          "name": "S&P Global",
-          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/080526-factbox-after-hormuz-bab-al-mandab-disruptions-deepen-concerns-for-india-china",
-          "type": "análisis"
-        },
-        {
-          "name": "IISD",
-          "url": "https://www.iisd.org/articles/policy-analysis/how-hormuz-blockade-hit-asia",
-          "type": "análisis"
-        },
-        {
-          "name": "CREA",
-          "url": "https://energyandcleanair.org/august-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
-          "type": "análisis"
-        },
-        {
-          "name": "Geopolitical Monitor",
-          "url": "https://www.geopoliticalmonitor.com/some-win-some-lose-all-sing-the-blues-global-impacts-of-hormuz-closure/",
-          "type": "análisis"
-        },
-        {
-          "name": "Siasat",
-          "url": "https://siasat.com/three-crew-members-missing-after-strike-on-vlcc-mt-al-faya-3611475",
-          "type": "prensa"
-        },
-        {
-          "name": "Public TV English",
-          "url": "https://english.publictv.in/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/",
-          "type": "prensa"
-        },
-        {
-          "name": "Arab News, sobre las minas",
-          "url": "https://arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2027-01-01"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "682",

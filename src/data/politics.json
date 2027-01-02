@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01",
-  "summary": "Venezuela cierra 2026 con un gobierno encargado, un diálogo centrado en renovar el Tribunal Supremo y sin fecha oficial para la elección presidencial.",
+  "updatedAt": "2027-01-02",
+  "summary": "Venezuela empieza 2027 con un gobierno encargado, un diálogo centrado en renovar el Tribunal Supremo y sin fecha oficial para la elección presidencial.",
   "actors": [
     {
       "id": "ejecutivo",
@@ -112,7 +112,7 @@
       "name": "María Corina Machado",
       "holder": "Dirigente opositora",
       "status": "En Venezuela",
-      "summary": "Regresó tras casi diez meses fuera del país. Pide fijar a la mayor brevedad la fecha de la elección presidencial.",
+      "summary": "Regresó tras casi diez meses fuera del país. Convoca a movilizarse el 23 de enero para exigir la fecha de la elección presidencial.",
       "sources": [
         {
           "name": "Bloomberg Línea",
@@ -120,12 +120,17 @@
           "type": "prensa"
         },
         {
-          "name": "La Patilla",
-          "url": "https://lapatilla.com/2026/12/19/maria-corina-machado-hay-que-ponerle-una-fecha-precisa-a-la-eleccion-presidencial-a-la-mayor-brevedad/",
+          "name": "El Independiente",
+          "url": "https://www.elindependiente.com/internacional/2027/01/01/maria-corina-machado-proclama-2027-como-el-ano-de-la-liberacion-de-venezuela-y-convoca-marchas-para-el-23-de-enero/",
+          "type": "prensa"
+        },
+        {
+          "name": "Contrapunto",
+          "url": "https://contrapunto.com/nacional/politica/maria-corina-machado-convoco-a-una-movilizacion-el-23ene-para-exigir-fecha-de-la-eleccion-presidencial/",
           "type": "prensa"
         }
       ],
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-02"
     }
   ],
   "diplomacy": [
@@ -339,6 +344,31 @@
         }
       ],
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "convocatoria-23-enero",
+      "date": "2027-01-01",
+      "category": "Oposición",
+      "title": "Machado convoca a movilizarse el 23 de enero",
+      "summary": "En su mensaje de Año Nuevo pide protestas dentro y fuera del país para exigir la fecha de la elección presidencial. Advierte que hay «fuerzas oscuras» que buscan frenar el calendario electoral.",
+      "sources": [
+        {
+          "name": "El Independiente",
+          "url": "https://www.elindependiente.com/internacional/2027/01/01/maria-corina-machado-proclama-2027-como-el-ano-de-la-liberacion-de-venezuela-y-convoca-marchas-para-el-23-de-enero/",
+          "type": "prensa"
+        },
+        {
+          "name": "Contrapunto",
+          "url": "https://contrapunto.com/nacional/politica/maria-corina-machado-convoco-a-una-movilizacion-el-23ene-para-exigir-fecha-de-la-eleccion-presidencial/",
+          "type": "prensa"
+        },
+        {
+          "name": "Pauta",
+          "url": "https://www.pauta.cl/actualidad/2027/01/01/comienza-el-ano-de-la-liberacion-machado-convoca-a-nuevas-manifestaciones-por-elecciones-en-venezuela.html",
+          "type": "prensa"
+        }
+      ],
+      "updatedAt": "2027-01-02"
     }
   ]
 }
